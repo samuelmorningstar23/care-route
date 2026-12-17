@@ -29,7 +29,7 @@ export function TopBar() {
       <a className="skip" href="#main">{t("skip")}</a>
       <div className="top-row">
         <nav className="topnav" aria-label="CareRoute">
-          <Link to="/" className="home-mark" aria-label="CareRoute">
+          <Link to="/" state={{ fresh: Date.now() }} className="home-mark" aria-label="CareRoute">
             <svg viewBox="0 0 40 28" width="40" height="28" aria-hidden="true"><rect x="1" y="1" width="38" height="20" rx="3" fill="#FFCC00" /><rect x="3.5" y="3.5" width="33" height="15" rx="1.5" fill="none" stroke="#000" strokeWidth="1.5" /><rect x="8" y="21" width="3" height="6" fill="#FFCC00" /><rect x="29" y="21" width="3" height="6" fill="#FFCC00" /><path d="M11 11h18" stroke="#000" strokeWidth="3" /><circle cx="11" cy="11" r="3" /><circle cx="20" cy="11" r="3" /><circle cx="29" cy="11" r="3" /></svg>
             <span>CareRoute</span>
           </Link>

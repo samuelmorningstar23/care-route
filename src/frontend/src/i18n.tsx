@@ -38,10 +38,11 @@ export function useTables(codes: string[]): Record<string, Table | null> {
   return out;
 }
 
-type Ctx = { lang: Lang; setLang: (l: Lang) => void; t: (k: string, vars?: Record<string, string | number>) => string };
+type Ctx = { lang: Lang; setLang: (l: Lang) => void; followLang: (l: Lang | null) => void; t: (k: string, vars?: Record<string, string | number>) => string };
 const I18n = createContext<Ctx>(null as unknown as Ctx);
 
-const KEY = "careroute.lang";
+// Only a language someone picks from the strip is remembered. One the page turned to by itself is not.
+const KEY = "careroute.language";
 export function initialLang(): Lang {
   try {
     const s = localStorage.getItem(KEY);
@@ -82,12 +83,16 @@ export function I18nProvider({ children, initial }: { children: ReactNode; initi
   useEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = dirOf(lang);
-    try { localStorage.setItem(KEY, lang); } catch {}
   }, [lang]);
   const value = useMemo<Ctx>(() => ({
     lang,
     // Switch only once the file has arrived, so the page never flashes half translated.
-    setLang: (l: Lang) => { loadTable(l).then((tb) => { if (tb) setLangState(l); }); },
+    setLang: (l: Lang) => {
+      try { localStorage.setItem(KEY, l); } catch {}
+      loadTable(l).then((tb) => { if (tb) setLangState(l); });
+    },
+    // Follow the language of a question for now, or go back to the person's own with null.
+    followLang: (l: Lang | null) => { const to = l || initialLang(); loadTable(to).then((tb) => { if (tb) setLangState(to); }); },
     t: (k, vars) => {
       let s = cache[lang]?.[k] ?? (en as Table)[k] ?? k;
       if (vars) for (const [name, v] of Object.entries(vars)) s = s.split("{" + name + "}").join(String(v));

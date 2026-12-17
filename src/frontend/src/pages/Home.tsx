@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
-import { Link, useNavigate, useSearchParams } from "react-router-dom";
+import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import headlines from "virtual:headlines";
 import { guessLang, useI18n, useTitle } from "../i18n";
 import { useMeta } from "../meta";
@@ -45,10 +45,11 @@ function BoardFoot({ meta, stateId }: { meta: Meta | null; stateId: string }) {
 }
 
 export function Home() {
-  const { t, lang, setLang } = useI18n();
+  const { t, lang, followLang } = useI18n();
   const { meta } = useMeta();
   const nav = useNavigate();
   const [params, setParams] = useSearchParams();
+  const fresh = (useLocation().state as { fresh?: number } | null)?.fresh;
   const rKey = params.get("r");
   const stored = useMemo(() => readQuery(rKey), [rKey]);
 
@@ -95,10 +96,16 @@ export function Home() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [rKey, fStop, fType, fNeed, params.get("district"), params.get("state")]);
 
+  // The logo starts over: an empty box, in the person's own language.
+  useEffect(() => {
+    if (fresh && !rKey) { setQuery(""); setStateId("IN"); setDistrict(""); followLang(null); }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [fresh]);
+
   // The page follows the question: start typing in Tamil and the whole page turns to Tamil.
   useEffect(() => {
     if (rKey) return;
-    const id = setTimeout(() => { const g = guessLang(query, lang); if (g) setLang(g); }, 350);
+    const id = setTimeout(() => { const g = guessLang(query, lang); if (g) followLang(g); }, 350);
     return () => clearTimeout(id);
   }, [query, rKey]);
 
@@ -107,7 +114,7 @@ export function Home() {
     if (!q) { setFormErr(t("q.empty")); taRef.current?.focus(); return; }
     setFormErr("");
     const g = as || guessLang(q, lang);
-    if (g && g !== lang) setLang(g);
+    if (g && g !== lang) followLang(g);
     const k = saveQuery({ query: q, state: st, district: dist });
     const p = new URLSearchParams({ r: k, state: st });
     if (dist) p.set("district", dist);
