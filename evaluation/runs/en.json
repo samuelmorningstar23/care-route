@@ -1,0 +1,232 @@
+{
+ "group": "en",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "en/en-1",
+   "query_text": "Dad has to go for dialysis three days every week and we are running out of money. Any help?",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmndp"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2029.7,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6931,
+    0.593,
+    0.5857
+   ],
+   "need": "dialysis",
+   "route_ids": [
+    "in-ran",
+    "in-pmndp",
+    "in-ran",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST); like practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8"
+  },
+  {
+   "query_id": "en/en-2",
+   "query_text": "Baby is due next month. Worried about the hospital bill, medicines and getting a vehicle at night",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 8282.1,
+   "turned_away": false,
+   "returned_ids": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "ranked_ids": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "ranked_scores": [
+    0.653,
+    0.6409,
+    0.6302,
+    0.6251
+   ],
+   "need": "pregnancy",
+   "route_ids": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST); like data/examples.json ex-2"
+  },
+  {
+   "query_id": "en/en-3",
+   "query_text": "Mum is 72 and the doctor wants to operate. Is there some health card for old people?",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1944.2,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay",
+    "in-hmdg",
+    "in-ran",
+    "in-udid"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay",
+    "in-hmdg",
+    "in-ran",
+    "in-udid"
+   ],
+   "ranked_scores": [
+    0.6924,
+    0.5973,
+    0.5954,
+    0.5863,
+    0.5826
+   ],
+   "need": "disability",
+   "route_ids": [
+    "in-udid",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "en/en-4",
+   "query_text": "My brother has been told he has TB. Where does he get the medicines, and is there any money for food?",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 13614.8,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "ranked_ids": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "ranked_scores": [
+    0.7098,
+    0.6761,
+    0.6557
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "not_held_out": "close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST); like data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye)"
+  },
+  {
+   "query_id": "en/en-5",
+   "query_text": "Grandpa's eyes have gone milky and he can't read any more. Where do they operate without charging?",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-cataract"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 12379.9,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-cataract",
+    "in-pmjay-70plus",
+    "in-pmndp"
+   ],
+   "ranked_scores": [
+    0.5479,
+    0.4283,
+    0.4173
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": "close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST); like data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes)"
+  },
+  {
+   "query_id": "en/en-6",
+   "query_text": "How do I claim crop insurance after the flood?",
+   "query_language": "en",
+   "query_scope": "out",
+   "state": "IN",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 2568.4,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-road-accident",
+    "in-udid",
+    "in-blood-bank"
+   ],
+   "ranked_scores": [
+    0.4807,
+    0.4095,
+    0.4046
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  }
+ ]
+}

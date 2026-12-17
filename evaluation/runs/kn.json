@@ -1,0 +1,233 @@
+{
+ "group": "kn",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "kn/kn-1",
+   "query_text": "ಅಪ್ಪನಿಗೆ ವಾರಕ್ಕೆ ಎರಡು ಮೂರು ಸಲ ಡಯಾಲಿಸಿಸ್ ಮಾಡಿಸಬೇಕು ಅಂತ ಡಾಕ್ಟರ್ ಹೇಳಿದ್ದಾರೆ. ಅಷ್ಟು ದುಡ್ಡು ನಮ್ಹತ್ರ ಇಲ್ಲ, ಏನು ಮಾಡೋದು",
+   "query_language": "kn",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmndp"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1731.7,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmndp",
+    "in-ran"
+   ],
+   "ranked_ids": [
+    "in-pmndp",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.6636,
+    0.5563
+   ],
+   "need": "dialysis",
+   "route_ids": [
+    "in-ran",
+    "in-pmndp",
+    "in-ran",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST); like practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8"
+  },
+  {
+   "query_id": "kn/kn-2",
+   "query_text": "ಹೆಂಡತಿಗೆ ಮುಂದಿನ ತಿಂಗಳು ಡೆಲಿವರಿ. ಆಸ್ಪತ್ರೆ ಬಿಲ್ಲು, ಮಾತ್ರೆ, ಗಾಡಿ ಬಾಡಿಗೆ ಎಲ್ಲಾ ಹೇಗೆ ಹೊಂದಿಸೋದು ಅಂತ ಭಯ ಆಗ್ತಿದೆ",
+   "query_language": "kn",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2129.2,
+   "turned_away": false,
+   "returned_ids": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmmvy",
+    "in-pmsma",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmmvy",
+    "in-pmsma",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6259,
+    0.6248,
+    0.6064,
+    0.6021,
+    0.5772
+   ],
+   "need": "pregnancy",
+   "route_ids": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST); like data/examples.json ex-2"
+  },
+  {
+   "query_id": "kn/kn-3",
+   "query_text": "ನಮ್ಮಮ್ಮನಿಗೆ 72 ವರ್ಷ, ಆಪರೇಷನ್ ಮಾಡಬೇಕು ಅಂದಿದ್ದಾರೆ. ವಯಸ್ಸಾದವರಿಗೆ ಅಂತ ಏನಾದ್ರೂ ಹೆಲ್ತ್ ಕಾರ್ಡ್ ಇದೆಯಾ",
+   "query_language": "kn",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 3743.1,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus",
+    "in-ran",
+    "in-pmjay",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-ran",
+    "in-pmjay",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6791,
+    0.6124,
+    0.6094,
+    0.5577
+   ],
+   "need": "heart",
+   "route_ids": [
+    "in-ran",
+    "in-pmjay",
+    "in-pmjay-hospitals",
+    "in-pmjay-documents",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "kn/kn-4",
+   "query_text": "ಅಣ್ಣನಿಗೆ ಟಿಬಿ ಬಂದಿದೆ. ಮಾತ್ರೆ ಎಲ್ಲಿ ಕೊಡ್ತಾರೆ, ಊಟಕ್ಕೂ ಏನಾದ್ರೂ ಸಹಾಯ ಸಿಗುತ್ತಾ",
+   "query_language": "kn",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2316.2,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "ranked_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "ranked_scores": [
+    0.6411,
+    0.6401,
+    0.632
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "not_held_out": "close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST); like data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye)"
+  },
+  {
+   "query_id": "kn/kn-5",
+   "query_text": "ಅಜ್ಜನಿಗೆ ಕಣ್ಣು ಮಂಜು ಮಂಜಾಗಿ ಕಾಣ್ತಿದೆ, ಆಪರೇಷನ್ ಮಾಡಬೇಕಂತೆ. ಎಲ್ಲಿ ಫ್ರೀಯಾಗಿ ಮಾಡ್ತಾರೆ",
+   "query_language": "kn",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-cataract"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1325.1,
+   "turned_away": false,
+   "returned_ids": [
+    "in-cataract"
+   ],
+   "ranked_ids": [
+    "in-cataract"
+   ],
+   "ranked_scores": [
+    0.6933
+   ],
+   "need": "eyes",
+   "route_ids": [
+    "in-cataract",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST); like data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes)"
+  },
+  {
+   "query_id": "kn/kn-6",
+   "query_text": "ನೆರೆ ಬಂದು ಹೊಲದ ಬೆಳೆ ಎಲ್ಲಾ ಕೊಚ್ಚಿಹೋಯ್ತು. ಬೆಳೆ ವಿಮೆ ಹಣ ಹೇಗೆ ಪಡೆಯೋದು",
+   "query_language": "kn",
+   "query_scope": "out",
+   "state": "IN",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 4885.6,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-road-accident",
+    "in-hmdg",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.5401,
+    0.5002,
+    0.4991
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  }
+ ]
+}

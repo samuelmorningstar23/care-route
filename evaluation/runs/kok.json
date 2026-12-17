@@ -1,0 +1,244 @@
+{
+ "group": "kok",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "kok/kok-1",
+   "query_text": "बापायक सुमानांत तीन-चार फावट मशिनार रगत धुवंक व्हरचें पडटा, डायलिसिसाचो खर्च आमकां झेपना. कोणाकडेन मजत मागूं?",
+   "query_language": "kok",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmndp"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 3180.4,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg",
+    "in-pmnrf"
+   ],
+   "ranked_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg",
+    "in-pmnrf"
+   ],
+   "ranked_scores": [
+    0.6648,
+    0.5923,
+    0.587,
+    0.566
+   ],
+   "need": "dialysis",
+   "route_ids": [
+    "in-ran",
+    "in-pmndp",
+    "in-ran",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST); like practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8"
+  },
+  {
+   "query_id": "kok/kok-2",
+   "query_text": "बायलेक फुडल्या म्हयन्यांत भुरगें जातलें. हॉस्पिटलाचें बील, वखदां आनी गाडयेचे पयशे कशे जमोवचे हाची भिरांत दिसता",
+   "query_language": "kok",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1507.1,
+   "turned_away": false,
+   "returned_ids": [
+    "in-jsy",
+    "in-jssk",
+    "in-pmmvy",
+    "in-pmsma",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-jsy",
+    "in-jssk",
+    "in-pmmvy",
+    "in-pmsma",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6612,
+    0.6544,
+    0.652,
+    0.6404,
+    0.6046
+   ],
+   "need": "pregnancy",
+   "route_ids": [
+    "in-jsy",
+    "in-jssk",
+    "in-pmsma",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST); like data/examples.json ex-2"
+  },
+  {
+   "query_id": "kok/kok-3",
+   "query_text": "आवयक 72 वर्सां जालीं, तिचें ऑपरेशन करचें पडटलें. जाण्ट्यांक खंयचें तरी भलायकेचें कार्ड मेळटा काय?",
+   "query_language": "kok",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2147.2,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay",
+    "in-hmdg",
+    "in-ran",
+    "in-esic"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay",
+    "in-hmdg",
+    "in-ran",
+    "in-esic"
+   ],
+   "ranked_scores": [
+    0.7564,
+    0.5866,
+    0.5812,
+    0.5774,
+    0.5708
+   ],
+   "need": "elderly",
+   "route_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay-hospitals",
+    "in-pmjay-documents",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "kok/kok-4",
+   "query_text": "म्हज्या भावाक टीबी जाला. ताच्या वखदांक आनी खावपा जेवपाक कांय आदार आसा काय?",
+   "query_language": "kok",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1258.8,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "ranked_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "ranked_scores": [
+    0.6757,
+    0.6636,
+    0.639
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "not_held_out": "close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST); like data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye)"
+  },
+  {
+   "query_id": "kok/kok-5",
+   "query_text": "आज्याचे दोळे धुसूर जाल्यात, कांयच नितळ दिसना. पयशे भरिनासतना ऑपरेशन खंय करून मेळटा?",
+   "query_language": "kok",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-cataract"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 3241.5,
+   "turned_away": false,
+   "returned_ids": [
+    "in-cataract",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-cataract",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6548,
+    0.5576
+   ],
+   "need": "eyes",
+   "route_ids": [
+    "in-cataract",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST); like data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes)"
+  },
+  {
+   "query_id": "kok/kok-6",
+   "query_text": "हुंवारान आमचें शेत बुडलें. पिकाच्या विम्याचे पयशे हातांत कशे मेळटले?",
+   "query_language": "kok",
+   "query_scope": "out",
+   "state": "IN",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 3678.9,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-road-accident",
+    "in-hmdg",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.5212,
+    0.4798,
+    0.4777
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  }
+ ]
+}

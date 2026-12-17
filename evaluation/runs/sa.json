@@ -1,0 +1,242 @@
+{
+ "group": "sa",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "sa/sa-1",
+   "query_text": "पितुः सप्ताहे अनेकवारं डायलिसिस करणीयम्, किन्तु अस्माकं समीपे तावत् धनं नास्ति, किं करवाम",
+   "query_language": "sa",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmndp"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1227.1,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg",
+    "in-pmnrf",
+    "in-esic"
+   ],
+   "ranked_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg",
+    "in-pmnrf",
+    "in-esic"
+   ],
+   "ranked_scores": [
+    0.6552,
+    0.6061,
+    0.5924,
+    0.5676,
+    0.5621
+   ],
+   "need": "dialysis",
+   "route_ids": [
+    "in-ran",
+    "in-pmndp",
+    "in-ran",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST); like practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8"
+  },
+  {
+   "query_id": "sa/sa-2",
+   "query_text": "पत्न्याः आगामिनि मासे प्रसवः भविष्यति, अस्पताले औषधेषु गाडी-भाटके च कियत् धनं गमिष्यति इति चिन्ता अस्ति",
+   "query_language": "sa",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1258.4,
+   "turned_away": false,
+   "returned_ids": [
+    "in-jsy",
+    "in-pmsma",
+    "in-jssk",
+    "in-pmmvy",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-jsy",
+    "in-pmsma",
+    "in-jssk",
+    "in-pmmvy",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6257,
+    0.6069,
+    0.6017,
+    0.5977,
+    0.5773
+   ],
+   "need": "pregnancy",
+   "route_ids": [
+    "in-jsy",
+    "in-jssk",
+    "in-pmsma",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST); like data/examples.json ex-2"
+  },
+  {
+   "query_id": "sa/sa-3",
+   "query_text": "मम माता 72 वर्षीया, तस्याः ऑपरेशन् अवश्यं करणीयम्। वृद्धानां कृते किमपि स्वास्थ्य-कार्ड् अस्ति वा",
+   "query_language": "sa",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2894.2,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6774,
+    0.6181,
+    0.6148,
+    0.5643
+   ],
+   "need": "heart",
+   "route_ids": [
+    "in-pmjay",
+    "in-ran",
+    "in-pmjay-hospitals",
+    "in-pmjay-documents",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "sa/sa-4",
+   "query_text": "भ्रातुः टीबी जातम्। गोलिकाः कुतः प्राप्स्यामः, खाद्याय अपि किञ्चित् साहाय्यं लभ्यते वा",
+   "query_language": "sa",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1016.8,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "ranked_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "ranked_scores": [
+    0.66,
+    0.6514,
+    0.6341
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "not_held_out": "close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST); like data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye)"
+  },
+  {
+   "query_id": "sa/sa-5",
+   "query_text": "पितामहस्य नेत्रयोः धूसरं पटलम् आगतम्, स्पष्टं न पश्यति। शुल्कं विना ऑपरेशन् कुत्र भवति",
+   "query_language": "sa",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-cataract"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1851.6,
+   "turned_away": false,
+   "returned_ids": [
+    "in-cataract"
+   ],
+   "ranked_ids": [
+    "in-cataract"
+   ],
+   "ranked_scores": [
+    0.6796
+   ],
+   "need": "eyes",
+   "route_ids": [
+    "in-cataract",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST); like data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes)"
+  },
+  {
+   "query_id": "sa/sa-6",
+   "query_text": "जलप्लावनेन क्षेत्रे सस्यं नष्टम्, सस्य-बीमायाः धनं कथं प्राप्नुमः",
+   "query_language": "sa",
+   "query_scope": "out",
+   "state": "IN",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 1875.1,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-road-accident",
+    "in-hmdg",
+    "in-blood-bank"
+   ],
+   "ranked_scores": [
+    0.5528,
+    0.497,
+    0.4944
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  }
+ ]
+}

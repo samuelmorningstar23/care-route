@@ -1,0 +1,774 @@
+[
+  {
+    "districts": [
+      "all"
+    ],
+    "checked_on": "2026-12-17",
+    "id": "mh-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Mahatma Jyotirao Phule Jan Arogya Yojana with Ayushman Bharat PM-JAY",
+    "state": "MH",
+    "needs": [
+      "surgery",
+      "emergency",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "network hospital",
+      "Arogya Mitra",
+      "MJPJAY",
+      "Ayushman Bharat",
+      "PM-JAY",
+      "free hospital care",
+      "family floater"
+    ],
+    "title": {
+      "en": "Free hospital treatment for all families: MJPJAY",
+      "hi": "सभी परिवारों के लिए मुफ़्त अस्पताल इलाज: महात्मा फुले जन आरोग्य योजना",
+      "mr": "सर्व कुटुंबांसाठी मोफत रुग्णालय उपचार: महात्मा फुले जन आरोग्य योजना"
+    },
+    "summary": {
+      "en": "Maharashtra runs its own scheme, Mahatma Jyotirao Phule Jan Arogya Yojana, together with Ayushman Bharat PM-JAY. It pays network hospitals directly for listed surgeries and treatments in 34 specialties.",
+      "hi": "महाराष्ट्र सरकार अपनी महात्मा ज्योतिराव फुले जन आरोग्य योजना को आयुष्मान भारत पीएम-जेएवाई के साथ मिलाकर चलाती है। यह 34 विभागों में सूची वाले ऑपरेशन और इलाज के लिए नेटवर्क अस्पतालों को सीधे पैसे देती है।",
+      "mr": "महाराष्ट्र सरकार आपली महात्मा ज्योतिराव फुले जन आरोग्य योजना आयुष्मान भारत पीएम-जेएवायसोबत एकत्र चालवते. 34 विभागांतील यादीतील शस्त्रक्रिया आणि उपचारांसाठी ही योजना नेटवर्क रुग्णालयांना थेट पैसे देते."
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a year per family",
+      "hi": "हर परिवार के लिए साल में ₹5 लाख तक",
+      "mr": "प्रत्येक कुटुंबाला वर्षाला ₹5 लाखांपर्यंत"
+    },
+    "who": {
+      "en": "Meant for all families in Maharashtra. The scheme page says it covers the whole population of the state.",
+      "hi": "महाराष्ट्र के सभी परिवारों के लिए। योजना के पेज के अनुसार यह राज्य की पूरी आबादी के लिए है।",
+      "mr": "महाराष्ट्रातील सर्व कुटुंबांसाठी. योजनेच्या पानानुसार ही योजना राज्यातील संपूर्ण लोकसंख्येसाठी आहे."
+    },
+    "steps": {
+      "en": [
+        "Go to a network hospital and meet the Arogya Mitra at the scheme desk.",
+        "Show your ration card and Aadhaar card.",
+        "Ask the hospital to inform the scheme by phone or email if you come in an emergency."
+      ],
+      "hi": [
+        "नेटवर्क अस्पताल जाएँ और योजना डेस्क पर आरोग्य मित्र से मिलें।",
+        "अपना राशन कार्ड और आधार कार्ड दिखाएँ।",
+        "इमरजेंसी में आए हों तो अस्पताल से कहें कि वह फ़ोन या ईमेल से योजना को सूचना दे।"
+      ],
+      "mr": [
+        "नेटवर्क रुग्णालयात जा आणि योजनेच्या कक्षात आरोग्य मित्रांना भेटा.",
+        "तुमचे रेशन कार्ड आणि आधार कार्ड दाखवा.",
+        "आपत्कालीन स्थितीत आला असाल तर रुग्णालयाला फोन किंवा ईमेलने योजनेला कळवायला सांगा."
+      ]
+    },
+    "carry": {
+      "en": [
+        "Ration card",
+        "Aadhaar card"
+      ],
+      "hi": [
+        "राशन कार्ड",
+        "आधार कार्ड"
+      ],
+      "mr": [
+        "रेशन कार्ड",
+        "आधार कार्ड"
+      ]
+    },
+    "caveat": {
+      "en": "Cashless treatment is only at network hospitals and only for listed treatments. Ask the Arogya Mitra before admission.",
+      "hi": "कैशलेस इलाज सिर्फ़ नेटवर्क अस्पतालों में और सिर्फ़ सूची वाले इलाज के लिए है। भर्ती से पहले आरोग्य मित्र से पूछें।",
+      "mr": "कॅशलेस उपचार फक्त नेटवर्क रुग्णालयांत आणि फक्त यादीतील उपचारांसाठी मिळतात. दाखल होण्याआधी आरोग्य मित्रांना विचारा."
+    },
+    "contact": {
+      "phone": "155388",
+      "url": "https://zpjalna.maharashtra.gov.in/en/scheme/pradhan-mantri-jan-arogya-yojana-and-mahatma-jyotirao-phule-jan-arogya-yojana/"
+    },
+    "source": {
+      "name": "Zilla Parishad Jalna, Government of Maharashtra: PMJAY and MJPJAY scheme page",
+      "url": "https://zpjalna.maharashtra.gov.in/en/scheme/pradhan-mantri-jan-arogya-yojana-and-mahatma-jyotirao-phule-jan-arogya-yojana/",
+      "published": "2025-02-21",
+      "language": "en"
+    },
+    "related_ids": [
+      "mh-helpline",
+      "mh-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "mr": "agent_reviewed"
+    }
+  },
+  {
+    "districts": [
+      "all"
+    ],
+    "checked_on": "2026-12-17",
+    "id": "gj-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Ayushman Bharat PMJAY-MA Yojana (PM-JAY with Mukhyamantri Amrutam)",
+    "state": "GJ",
+    "needs": [
+      "surgery",
+      "heart",
+      "cancer",
+      "transplant",
+      "dialysis",
+      "child",
+      "pregnancy",
+      "eyes",
+      "emergency",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "network hospital",
+      "PMJAY-MA",
+      "MA card",
+      "Mukhyamantri Amrutam",
+      "Ayushman Bharat",
+      "PM-JAY",
+      "free hospital care"
+    ],
+    "title": {
+      "en": "Free hospital treatment in Gujarat: PMJAY-MA",
+      "hi": "गुजरात में मुफ़्त अस्पताल इलाज: पीएमजेएवाई-मा योजना",
+      "gu": "ગુજરાતમાં મફત હોસ્પિટલ સારવાર: PMJAY-મા યોજના"
+    },
+    "summary": {
+      "en": "Gujarat runs Ayushman Bharat PM-JAY together with its own Mukhyamantri Amrutam (MA) scheme, as PMJAY-MA. It pays network hospitals directly for listed treatments, such as heart and cancer care, childbirth and eye surgery.",
+      "hi": "गुजरात सरकार आयुष्मान भारत पीएम-जेएवाई को अपनी मुख्यमंत्री अमृतम (मा) योजना के साथ मिलाकर पीएमजेएवाई-मा के नाम से चलाती है। यह दिल और कैंसर का इलाज, प्रसव और आँखों के ऑपरेशन जैसे सूची वाले इलाज के लिए नेटवर्क अस्पतालों को सीधे पैसे देती है।",
+      "gu": "ગુજરાત સરકાર આયુષ્માન ભારત PM-JAY ને પોતાની મુખ્યમંત્રી અમૃતમ (મા) યોજના સાથે જોડીને PMJAY-મા નામે ચલાવે છે. હૃદય અને કેન્સરની સારવાર, પ્રસૂતિ અને આંખના ઓપરેશન જેવી યાદીમાંની સારવાર માટે તે નેટવર્ક હોસ્પિટલોને સીધા પૈસા ચૂકવે છે."
+    },
+    "gives": {
+      "en": "Up to ₹10 lakh a year per family",
+      "hi": "हर परिवार के लिए साल में ₹10 लाख तक",
+      "gu": "દરેક પરિવારને વર્ષે ₹10 લાખ સુધી"
+    },
+    "who": {
+      "en": "Meant for families covered by PMJAY-MA in Gujarat. This includes poor and deprived families listed for PM-JAY.",
+      "hi": "गुजरात में पीएमजेएवाई-मा योजना में शामिल परिवारों के लिए। इनमें पीएम-जेएवाई की सूची वाले गरीब और वंचित परिवार भी हैं।",
+      "gu": "ગુજરાતમાં PMJAY-મા યોજનામાં આવતા પરિવારો માટે. તેમાં PM-JAY ની યાદીમાં હોય તેવા ગરીબ અને વંચિત પરિવારો પણ છે."
+    },
+    "steps": {
+      "en": [
+        "Find a network hospital on the PMJAY-MA hospital list.",
+        "Call 1800-233-1022, the state toll-free number, for help with the scheme."
+      ],
+      "hi": [
+        "पीएमजेएवाई-मा अस्पताल सूची में नेटवर्क अस्पताल खोजें।",
+        "योजना की मदद के लिए राज्य के टोल-फ़्री नंबर 1800-233-1022 पर फ़ोन करें।"
+      ],
+      "gu": [
+        "PMJAY-મા હોસ્પિટલ યાદીમાં નેટવર્ક હોસ્પિટલ શોધો.",
+        "યોજનાની મદદ માટે રાજ્યના ટોલ ફ્રી નંબર 1800-233-1022 પર ફોન કરો."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "gu": []
+    },
+    "caveat": {
+      "en": "Cashless treatment is only at network hospitals and only for listed treatments. Ask at the hospital desk before admission.",
+      "hi": "कैशलेस इलाज सिर्फ़ नेटवर्क अस्पतालों में और सिर्फ़ सूची वाले इलाज के लिए है। भर्ती से पहले अस्पताल डेस्क पर पूछें।",
+      "gu": "કેશલેસ સારવાર ફક્ત નેટવર્ક હોસ્પિટલોમાં અને ફક્ત યાદીમાંની સારવાર માટે મળે છે. દાખલ થતાં પહેલાં હોસ્પિટલના ડેસ્ક પર પૂછો."
+    },
+    "contact": {
+      "phone": "1800-233-1022",
+      "url": "https://ma.gujarat.gov.in/"
+    },
+    "source": {
+      "name": "PMJAY-MA Yojana portal, Health and Family Welfare Department, Government of Gujarat",
+      "url": "https://ma.gujarat.gov.in/",
+      "published": null,
+      "language": "en"
+    },
+    "related_ids": [
+      "gj-helpline",
+      "gj-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "gu": "agent_reviewed"
+    }
+  },
+  {
+    "districts": [
+      "all"
+    ],
+    "checked_on": "2026-12-17",
+    "id": "gj-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Ayushman Bharat PMJAY-MA Yojana",
+    "state": "GJ",
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "toll-free helpline",
+      "PMJAY-MA",
+      "complaint",
+      "scheme information"
+    ],
+    "title": {
+      "en": "Free helpline for PMJAY-MA in Gujarat",
+      "hi": "गुजरात में पीएमजेएवाई-मा की मुफ़्त हेल्पलाइन",
+      "gu": "ગુજરાતમાં PMJAY-મા ની મફત હેલ્પલાઇન"
+    },
+    "summary": {
+      "en": "Gujarat's toll-free number for the PMJAY-MA scheme. To report wrongdoing by a scheme hospital, the portal also lists 079 6644 0104 and 14555.",
+      "hi": "पीएमजेएवाई-मा योजना के लिए गुजरात का टोल-फ़्री नंबर। योजना वाले अस्पताल की गड़बड़ी की शिकायत के लिए पोर्टल पर 079 6644 0104 और 14555 भी दिए हैं।",
+      "gu": "PMJAY-મા યોજના માટે ગુજરાતનો ટોલ ફ્રી નંબર. યોજનાની હોસ્પિટલની ગેરરીતિની ફરિયાદ માટે પોર્ટલ પર 079 6644 0104 અને 14555 પણ આપેલા છે."
+    },
+    "gives": {
+      "en": "1800-233-1022",
+      "hi": "1800-233-1022",
+      "gu": "1800-233-1022"
+    },
+    "who": {
+      "en": "Meant for anyone with questions about PMJAY-MA in Gujarat.",
+      "hi": "गुजरात में पीएमजेएवाई-मा के बारे में सवाल पूछने वाले किसी के लिए भी।",
+      "gu": "ગુજરાતમાં PMJAY-મા વિશે પ્રશ્ન હોય તેવા કોઈ પણ માટે."
+    },
+    "steps": {
+      "en": [
+        "Call 1800-233-1022 for scheme information.",
+        "Call 079 6644 0104 or 14555 to report wrongdoing by a scheme hospital, and keep your proof ready."
+      ],
+      "hi": [
+        "योजना की जानकारी के लिए 1800-233-1022 पर फ़ोन करें।",
+        "योजना वाले अस्पताल की गड़बड़ी की शिकायत के लिए 079 6644 0104 या 14555 पर फ़ोन करें, और सबूत तैयार रखें।"
+      ],
+      "gu": [
+        "યોજનાની માહિતી માટે 1800-233-1022 પર ફોન કરો.",
+        "યોજનાની હોસ્પિટલની ગેરરીતિની ફરિયાદ માટે 079 6644 0104 અથવા 14555 પર ફોન કરો, અને પુરાવા તૈયાર રાખો."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "gu": []
+    },
+    "caveat": {
+      "en": "The portal does not show the hours for these numbers.",
+      "hi": "पोर्टल पर इन नंबरों का समय नहीं दिया है।",
+      "gu": "પોર્ટલ પર આ નંબરોનો સમય આપેલો નથી."
+    },
+    "contact": {
+      "phone": "1800-233-1022",
+      "url": "https://ma.gujarat.gov.in/"
+    },
+    "source": {
+      "name": "PMJAY-MA Yojana portal, Health and Family Welfare Department, Government of Gujarat",
+      "url": "https://ma.gujarat.gov.in/",
+      "published": null,
+      "language": "en"
+    },
+    "related_ids": [
+      "gj-cover",
+      "gj-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "gu": "agent_reviewed"
+    }
+  },
+  {
+    "districts": [
+      "all"
+    ],
+    "checked_on": "2026-12-17",
+    "id": "gj-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Ayushman Bharat PMJAY-MA Yojana",
+    "state": "GJ",
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "hospital list",
+      "network hospital",
+      "district search",
+      "government hospital",
+      "private hospital",
+      "PMJAY-MA"
+    ],
+    "title": {
+      "en": "Find a PMJAY-MA hospital in Gujarat",
+      "hi": "गुजरात में पीएमजेएवाई-मा अस्पताल खोजें",
+      "gu": "ગુજરાતમાં PMJAY-મા હોસ્પિટલ શોધો"
+    },
+    "summary": {
+      "en": "Official search page for PMJAY-MA network hospitals. Search by district, government or private hospital, and type of treatment.",
+      "hi": "पीएमजेएवाई-मा नेटवर्क अस्पतालों का सरकारी खोज पेज। ज़िला, सरकारी या निजी अस्पताल, और इलाज के प्रकार से खोजें।",
+      "gu": "PMJAY-મા નેટવર્ક હોસ્પિટલો શોધવાનું સરકારી પેજ. જિલ્લો, સરકારી કે ખાનગી હોસ્પિટલ, અને સારવારના પ્રકારથી શોધો."
+    },
+    "gives": {
+      "en": "List of network hospitals",
+      "hi": "नेटवर्क अस्पतालों की सूची",
+      "gu": "નેટવર્ક હોસ્પિટલોની યાદી"
+    },
+    "who": {
+      "en": "Meant for families looking for a PMJAY-MA hospital in Gujarat.",
+      "hi": "गुजरात में पीएमजेएवाई-मा अस्पताल ढूँढ रहे परिवारों के लिए।",
+      "gu": "ગુજરાતમાં PMJAY-મા હોસ્પિટલ શોધતા પરિવારો માટે."
+    },
+    "steps": {
+      "en": [
+        "Open the PMJAY-MA hospital search page.",
+        "Choose your district, hospital type and treatment group, then search."
+      ],
+      "hi": [
+        "पीएमजेएवाई-मा अस्पताल खोज पेज खोलें।",
+        "अपना ज़िला, अस्पताल का प्रकार और इलाज का समूह चुनें, फिर खोजें।"
+      ],
+      "gu": [
+        "PMJAY-મા હોસ્પિટલ શોધ પેજ ખોલો.",
+        "તમારો જિલ્લો, હોસ્પિટલનો પ્રકાર અને સારવારનો સમૂહ પસંદ કરો, પછી શોધો."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "gu": []
+    },
+    "caveat": {
+      "en": "A hospital may offer only some treatment groups. Pick the treatment group in the search before you go.",
+      "hi": "हो सकता है कि कोई अस्पताल सिर्फ़ कुछ इलाज समूहों के लिए ही जुड़ा हो। जाने से पहले खोज में इलाज का समूह चुनें।",
+      "gu": "કોઈ હોસ્પિટલમાં ફક્ત અમુક સારવાર સમૂહ જ હોઈ શકે. જતાં પહેલાં શોધમાં સારવારનો સમૂહ પસંદ કરો."
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://ma.gujarat.gov.in/MAYOJNA/HMIS_HospitalDetails.aspx"
+    },
+    "source": {
+      "name": "PMJAY-MA hospital details search, Health and Family Welfare Department, Government of Gujarat",
+      "url": "https://ma.gujarat.gov.in/MAYOJNA/HMIS_HospitalDetails.aspx",
+      "published": null,
+      "language": "en"
+    },
+    "related_ids": [
+      "gj-cover",
+      "gj-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "gu": "agent_reviewed"
+    }
+  },
+  {
+    "districts": [
+      "all"
+    ],
+    "checked_on": "2026-12-17",
+    "id": "mh-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Mahatma Jyotirao Phule Jan Arogya Yojana",
+    "state": "MH",
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "helpline",
+      "MJPJAY",
+      "call centre",
+      "scheme information"
+    ],
+    "title": {
+      "en": "MJPJAY helpline, Maharashtra: 155388",
+      "hi": "महात्मा फुले जन आरोग्य योजना हेल्पलाइन: 155388",
+      "mr": "महात्मा फुले जन आरोग्य योजना हेल्पलाइन: 155388"
+    },
+    "summary": {
+      "en": "Phone number for Mahatma Jyotirao Phule Jan Arogya Yojana, listed by Maharashtra's Public Health Department.",
+      "hi": "महात्मा ज्योतिराव फुले जन आरोग्य योजना का फ़ोन नंबर, जो महाराष्ट्र के सार्वजनिक स्वास्थ्य विभाग ने दिया है।",
+      "mr": "महात्मा ज्योतिराव फुले जन आरोग्य योजनेचा फोन नंबर, महाराष्ट्र सार्वजनिक आरोग्य विभागाने दिलेला."
+    },
+    "gives": {
+      "en": "155388",
+      "hi": "155388",
+      "mr": "155388"
+    },
+    "who": {
+      "en": "Meant for anyone with questions about MJPJAY in Maharashtra.",
+      "hi": "महाराष्ट्र में इस योजना के बारे में सवाल पूछने वाले किसी के लिए भी।",
+      "mr": "महाराष्ट्रात या योजनेबद्दल प्रश्न असलेल्या कोणासाठीही."
+    },
+    "steps": {
+      "en": [
+        "Call 155388 with questions about the scheme.",
+        "Meet the Arogya Mitra at the network hospital for help on the spot."
+      ],
+      "hi": [
+        "योजना के बारे में सवालों के लिए 155388 पर फ़ोन करें।",
+        "मौके पर मदद के लिए नेटवर्क अस्पताल में आरोग्य मित्र से मिलें।"
+      ],
+      "mr": [
+        "योजनेबद्दलच्या प्रश्नांसाठी 155388 वर फोन करा.",
+        "रुग्णालयातच मदतीसाठी नेटवर्क रुग्णालयातील आरोग्य मित्रांना भेटा."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "mr": []
+    },
+    "caveat": {
+      "en": "The page does not show the hours for this number.",
+      "hi": "पेज पर इस नंबर का समय नहीं दिया है।",
+      "mr": "पानावर या नंबरची वेळ दिलेली नाही."
+    },
+    "contact": {
+      "phone": "155388",
+      "url": "https://phd.maharashtra.gov.in/en/helpline/mahatma-jyotiraophule-jan-arogyayojana/"
+    },
+    "source": {
+      "name": "Public Health Department, Government of Maharashtra: helpline page",
+      "url": "https://phd.maharashtra.gov.in/en/helpline/mahatma-jyotiraophule-jan-arogyayojana/",
+      "published": "2025-11-14",
+      "language": "en"
+    },
+    "related_ids": [
+      "mh-cover",
+      "mh-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "mr": "agent_reviewed"
+    }
+  },
+  {
+    "districts": [
+      "all"
+    ],
+    "checked_on": "2026-12-17",
+    "id": "mh-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Ayushman Bharat PM-JAY (run with MJPJAY in Maharashtra)",
+    "state": "MH",
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "hospital list",
+      "network hospital",
+      "empanelled hospital",
+      "PM-JAY",
+      "MJPJAY"
+    ],
+    "title": {
+      "en": "Find a PM-JAY network hospital: national search",
+      "hi": "पीएम-जेएवाई नेटवर्क अस्पताल खोजें: राष्ट्रीय खोज",
+      "mr": "पीएम-जेएवाय नेटवर्क रुग्णालय शोधा: राष्ट्रीय शोध"
+    },
+    "summary": {
+      "en": "National Health Authority search page for hospitals empanelled under PM-JAY. Maharashtra runs MJPJAY together with PM-JAY.",
+      "hi": "पीएम-जेएवाई में शामिल अस्पतालों का राष्ट्रीय स्वास्थ्य प्राधिकरण का खोज पेज। महाराष्ट्र में महात्मा फुले जन आरोग्य योजना पीएम-जेएवाई के साथ मिलकर चलती है।",
+      "mr": "पीएम-जेएवाय मध्ये समाविष्ट रुग्णालयांचे राष्ट्रीय आरोग्य प्राधिकरणाचे शोध पान. महाराष्ट्रात महात्मा फुले जन आरोग्य योजना पीएम-जेएवायसोबत एकत्र चालते."
+    },
+    "gives": {
+      "en": "Search for network hospitals",
+      "hi": "नेटवर्क अस्पतालों की खोज",
+      "mr": "नेटवर्क रुग्णालयांचा शोध"
+    },
+    "who": {
+      "en": "Meant for families looking for a scheme hospital in Maharashtra.",
+      "hi": "महाराष्ट्र में योजना वाला अस्पताल ढूँढ रहे परिवारों के लिए।",
+      "mr": "महाराष्ट्रात योजनेतील रुग्णालय शोधणाऱ्या कुटुंबांसाठी."
+    },
+    "steps": {
+      "en": [
+        "Open the PM-JAY hospital search page.",
+        "Ask the Arogya Mitra at the hospital desk if the hospital takes the scheme."
+      ],
+      "hi": [
+        "पीएम-जेएवाई अस्पताल खोज पेज खोलें।",
+        "अस्पताल डेस्क पर आरोग्य मित्र से पूछें कि वहाँ योजना चलती है या नहीं।"
+      ],
+      "mr": [
+        "पीएम-जेएवाय रुग्णालय शोध पान उघडा.",
+        "त्या रुग्णालयात योजना चालते का, हे रुग्णालयाच्या कक्षातील आरोग्य मित्रांना विचारा."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "mr": []
+    },
+    "caveat": {
+      "en": "This is the national PM-JAY list. Ask the hospital desk if it also takes MJPJAY.",
+      "hi": "यह पीएम-जेएवाई की राष्ट्रीय सूची है। अस्पताल डेस्क पर पूछें कि वहाँ महात्मा फुले जन आरोग्य योजना भी चलती है या नहीं।",
+      "mr": "ही पीएम-जेएवायची राष्ट्रीय यादी आहे. त्या रुग्णालयात महात्मा फुले जन आरोग्य योजनाही चालते का, हे रुग्णालयाच्या कक्षात विचारा."
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://hem.nha.gov.in/search/"
+    },
+    "source": {
+      "name": "National Health Authority, PMJAY HEM hospital search (linked as PMJAY - HEM (Search Hospitals) on the Gujarat PMJAY-MA portal)",
+      "url": "https://hem.nha.gov.in/search/",
+      "published": null,
+      "language": "en"
+    },
+    "related_ids": [
+      "mh-cover",
+      "mh-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "mr": "agent_reviewed"
+    }
+  },
+  {
+    "districts": [
+      "all"
+    ],
+    "checked_on": "2026-12-17",
+    "id": "dh-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+    "state": "DH",
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "empanelled hospital",
+      "Ayushman Bharat",
+      "PM-JAY",
+      "free hospital care",
+      "UT administration"
+    ],
+    "title": {
+      "en": "Free hospital treatment: Ayushman Bharat PM-JAY",
+      "hi": "मुफ़्त अस्पताल इलाज: आयुष्मान भारत पीएम-जेएवाई",
+      "gu": "મફત હોસ્પિટલ સારવાર: આયુષ્માન ભારત PM-JAY"
+    },
+    "summary": {
+      "en": "The UT administration of Dadra and Nagar Haveli and Daman and Diu runs Ayushman Bharat PM-JAY. It gives cashless treatment for hospital stays at empanelled public and private hospitals across India.",
+      "hi": "दादरा और नगर हवेली और दमन और दीव का प्रशासन आयुष्मान भारत पीएम-जेएवाई चलाता है। इसमें पूरे भारत के सूचीबद्ध सरकारी और निजी अस्पतालों में भर्ती होने पर कैशलेस इलाज मिलता है।",
+      "gu": "દાદરા અને નગર હવેલી અને દમણ અને દીવનું વહીવટી તંત્ર આયુષ્માન ભારત PM-JAY ચલાવે છે. તેમાં આખા ભારતની યાદીમાંની સરકારી અને ખાનગી હોસ્પિટલોમાં દાખલ થવા પર કેશલેસ સારવાર મળે છે."
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a year per family",
+      "hi": "हर परिवार के लिए साल में ₹5 लाख तक",
+      "gu": "દરેક પરિવારને વર્ષે ₹5 લાખ સુધી"
+    },
+    "who": {
+      "en": "Meant for poor and vulnerable families on the PM-JAY list.",
+      "hi": "पीएम-जेएवाई सूची वाले गरीब और कमज़ोर परिवारों के लिए।",
+      "gu": "PM-JAY ની યાદીમાં હોય તેવા ગરીબ અને નબળા પરિવારો માટે."
+    },
+    "steps": {
+      "en": [
+        "Go to an empanelled public or private hospital.",
+        "Ask for cashless treatment under PM-JAY at the hospital."
+      ],
+      "hi": [
+        "किसी सूचीबद्ध सरकारी या निजी अस्पताल में जाएँ।",
+        "अस्पताल में पीएम-जेएवाई के तहत कैशलेस इलाज माँगें।"
+      ],
+      "gu": [
+        "યાદીમાંની કોઈ સરકારી કે ખાનગી હોસ્પિટલમાં જાઓ.",
+        "હોસ્પિટલમાં PM-JAY હેઠળ કેશલેસ સારવાર માંગો."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "gu": []
+    },
+    "caveat": {
+      "en": "The UT page is from November 2023. Ask at the hospital desk if the hospital is in the network.",
+      "hi": "प्रशासन का यह पेज नवंबर 2023 का है। अस्पताल डेस्क पर पूछें कि अस्पताल नेटवर्क में है या नहीं।",
+      "gu": "વહીવટી તંત્રનું આ પેજ નવેમ્બર 2023નું છે. હોસ્પિટલ નેટવર્કમાં છે કે નહીં તે હોસ્પિટલના ડેસ્ક પર પૂછો."
+    },
+    "contact": {
+      "phone": "14555",
+      "url": "https://ddd.gov.in/ayushman-bharat/"
+    },
+    "source": {
+      "name": "UT Administration of Dadra and Nagar Haveli and Daman and Diu: Ayushman Bharat page, PMJAY document",
+      "url": "https://ddd.gov.in/ayushman-bharat/",
+      "published": "2023-11-27",
+      "language": "en"
+    },
+    "related_ids": [
+      "dh-helpline",
+      "dh-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "gu": "agent_reviewed"
+    }
+  },
+  {
+    "districts": [
+      "all"
+    ],
+    "checked_on": "2026-12-17",
+    "id": "dh-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+    "state": "DH",
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "toll-free helpline",
+      "PM-JAY",
+      "national helpline",
+      "scheme information"
+    ],
+    "title": {
+      "en": "PM-JAY national helpline: 14555",
+      "hi": "पीएम-जेएवाई राष्ट्रीय हेल्पलाइन: 14555",
+      "gu": "PM-JAY રાષ્ટ્રીય હેલ્પલાઇન: 14555"
+    },
+    "summary": {
+      "en": "National toll-free numbers for Ayushman Bharat PM-JAY: 14555 and 1800111565. Use them for scheme questions from Dadra and Nagar Haveli and Daman and Diu.",
+      "hi": "आयुष्मान भारत पीएम-जेएवाई के राष्ट्रीय टोल-फ़्री नंबर: 14555 और 1800111565। दादरा और नगर हवेली और दमन और दीव से योजना के सवालों के लिए इन पर फ़ोन करें।",
+      "gu": "આયુષ્માન ભારત PM-JAY ના રાષ્ટ્રીય ટોલ ફ્રી નંબર: 14555 અને 1800111565. દાદરા અને નગર હવેલી અને દમણ અને દીવથી યોજનાના પ્રશ્નો માટે આ નંબર પર ફોન કરો."
+    },
+    "gives": {
+      "en": "14555",
+      "hi": "14555",
+      "gu": "14555"
+    },
+    "who": {
+      "en": "Meant for anyone with questions about PM-JAY.",
+      "hi": "पीएम-जेएवाई के बारे में सवाल पूछने वाले किसी के लिए भी।",
+      "gu": "PM-JAY વિશે પ્રશ્ન હોય તેવા કોઈ પણ માટે."
+    },
+    "steps": {
+      "en": [
+        "Call 14555 or 1800111565 for PM-JAY information."
+      ],
+      "hi": [
+        "पीएम-जेएवाई की जानकारी के लिए 14555 या 1800111565 पर फ़ोन करें।"
+      ],
+      "gu": [
+        "PM-JAY ની માહિતી માટે 14555 અથવા 1800111565 પર ફોન કરો."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "gu": []
+    },
+    "caveat": {
+      "en": "This is the national PM-JAY line, not a UT office.",
+      "hi": "यह पीएम-जेएवाई की राष्ट्रीय लाइन है, केंद्र शासित प्रदेश का दफ़्तर नहीं।",
+      "gu": "આ PM-JAY ની રાષ્ટ્રીય લાઇન છે, સંઘ પ્રદેશની કચેરી નથી."
+    },
+    "contact": {
+      "phone": "14555",
+      "url": "https://ddd.gov.in/ayushman-bharat/"
+    },
+    "source": {
+      "name": "PMJAY-MA portal, Government of Gujarat: AB-PMJAY page (gives the national PM-JAY helpline)",
+      "url": "https://ma.gujarat.gov.in/ABPMJAY.html",
+      "published": null,
+      "language": "en"
+    },
+    "related_ids": [
+      "dh-cover",
+      "dh-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "gu": "agent_reviewed"
+    }
+  },
+  {
+    "districts": [
+      "all"
+    ],
+    "checked_on": "2026-12-17",
+    "id": "dh-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+    "state": "DH",
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "hospital list",
+      "network hospital",
+      "empanelled hospital",
+      "PM-JAY"
+    ],
+    "title": {
+      "en": "Find a PM-JAY network hospital: national search",
+      "hi": "पीएम-जेएवाई नेटवर्क अस्पताल खोजें: राष्ट्रीय खोज",
+      "gu": "PM-JAY નેટવર્ક હોસ્પિટલ શોધો: રાષ્ટ્રીય શોધ"
+    },
+    "summary": {
+      "en": "National Health Authority search page for hospitals empanelled under PM-JAY. PM-JAY works at empanelled hospitals across India.",
+      "hi": "पीएम-जेएवाई में शामिल अस्पतालों का राष्ट्रीय स्वास्थ्य प्राधिकरण का खोज पेज। पीएम-जेएवाई पूरे भारत के सूचीबद्ध अस्पतालों में चलती है।",
+      "gu": "PM-JAY માં સામેલ હોસ્પિટલોનું રાષ્ટ્રીય આરોગ્ય સત્તામંડળનું શોધ પેજ. PM-JAY આખા ભારતની યાદીમાંની હોસ્પિટલોમાં ચાલે છે."
+    },
+    "gives": {
+      "en": "Search for network hospitals",
+      "hi": "नेटवर्क अस्पतालों की खोज",
+      "gu": "નેટવર્ક હોસ્પિટલોની શોધ"
+    },
+    "who": {
+      "en": "Meant for families looking for a PM-JAY hospital.",
+      "hi": "पीएम-जेएवाई अस्पताल ढूँढ रहे परिवारों के लिए।",
+      "gu": "PM-JAY હોસ્પિટલ શોધતા પરિવારો માટે."
+    },
+    "steps": {
+      "en": [
+        "Open the PM-JAY hospital search page.",
+        "Ask at the hospital desk if the hospital is in the network before admission."
+      ],
+      "hi": [
+        "पीएम-जेएवाई अस्पताल खोज पेज खोलें।",
+        "भर्ती से पहले अस्पताल डेस्क पर पूछें कि अस्पताल नेटवर्क में है या नहीं।"
+      ],
+      "gu": [
+        "PM-JAY હોસ્પિટલ શોધ પેજ ખોલો.",
+        "દાખલ થતાં પહેલાં હોસ્પિટલના ડેસ્ક પર પૂછો કે હોસ્પિટલ નેટવર્કમાં છે કે નહીં."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "gu": []
+    },
+    "caveat": {
+      "en": "A hospital may take PM-JAY only for some treatments. Ask before admission.",
+      "hi": "हो सकता है कोई अस्पताल सिर्फ़ कुछ इलाज के लिए पीएम-जेएवाई ले। भर्ती से पहले पूछें।",
+      "gu": "કોઈ હોસ્પિટલ ફક્ત અમુક સારવાર માટે જ PM-JAY સ્વીકારે એવું બને. દાખલ થતાં પહેલાં પૂછો."
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://hem.nha.gov.in/search/"
+    },
+    "source": {
+      "name": "National Health Authority, PMJAY HEM hospital search (linked as PMJAY - HEM (Search Hospitals) on the Gujarat PMJAY-MA portal)",
+      "url": "https://hem.nha.gov.in/search/",
+      "published": null,
+      "language": "en"
+    },
+    "related_ids": [
+      "dh-cover",
+      "dh-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "gu": "agent_reviewed"
+    }
+  }
+]

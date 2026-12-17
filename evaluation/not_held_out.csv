@@ -1,0 +1,6 @@
+pattern,similar_to,reason
+*/*-1,practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8,"close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST)"
+*/*-2,data/examples.json ex-2,"close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST)"
+*/*-4,data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye),"close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST)"
+*/*-5,data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes),"close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST)"
+q41,data/examples.json ex-3,"close paraphrase in the same language: father needs an operation, which scheme pays (checked 20:05 IST)"

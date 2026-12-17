@@ -1,0 +1,259 @@
+{
+ "group": "or",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "or/or-1",
+   "query_text": "ବାପାଙ୍କର ହପ୍ତାକୁ ତିନି ଥର ଡାଏଲିସିସ ହେଉଛି, ଏତେ ଖର୍ଚ୍ଚ ଆମେ ଆଉ ସମ୍ଭାଳି ପାରୁନୁ । ସରକାର କିଛି ସାହାଯ୍ୟ କରିବେ କି?",
+   "query_language": "or",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmndp"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1559.4,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmndp",
+    "in-hmdg",
+    "in-ran",
+    "in-pmnrf",
+    "in-esic"
+   ],
+   "ranked_ids": [
+    "in-pmndp",
+    "in-hmdg",
+    "in-ran",
+    "in-pmnrf",
+    "in-esic"
+   ],
+   "ranked_scores": [
+    0.6669,
+    0.6479,
+    0.6308,
+    0.6063,
+    0.5758
+   ],
+   "need": "dialysis",
+   "route_ids": [
+    "in-ran",
+    "in-pmndp",
+    "in-ran",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST); like practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8"
+  },
+  {
+   "query_id": "or/or-2",
+   "query_text": "ମୋ ସ୍ତ୍ରୀର ଆସନ୍ତା ମାସରେ ଡେଲିଭରି । ଡାକ୍ତରଖାନା ଖର୍ଚ୍ଚ, ଔଷଧ, ଗାଡ଼ି ଭଡ଼ା ସବୁ କେମିତି ଚଳିବ ବୁଝିପାରୁନି",
+   "query_language": "or",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1110.7,
+   "turned_away": false,
+   "returned_ids": [
+    "in-jsy",
+    "in-jssk",
+    "in-pmsma",
+    "in-pmmvy",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-jsy",
+    "in-jssk",
+    "in-pmsma",
+    "in-pmmvy",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.655,
+    0.6444,
+    0.6346,
+    0.6322,
+    0.5902
+   ],
+   "need": "pregnancy",
+   "route_ids": [
+    "in-jsy",
+    "in-jssk",
+    "in-pmsma",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST); like data/examples.json ex-2"
+  },
+  {
+   "query_id": "or/or-3",
+   "query_text": "ମାଆଙ୍କ ବୟସ 72, ଡାକ୍ତର ଅପରେସନ କରିବାକୁ କହୁଛନ୍ତି । ବୟସ୍କ ଲୋକଙ୍କ ପାଇଁ ସରକାରଙ୍କର କିଛି ହେଲଥ କାର୍ଡ ଅଛି କି?",
+   "query_language": "or",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 996.2,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus",
+    "in-hmdg",
+    "in-pmjay",
+    "in-ran",
+    "in-esic"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-hmdg",
+    "in-pmjay",
+    "in-ran",
+    "in-esic"
+   ],
+   "ranked_scores": [
+    0.7647,
+    0.6246,
+    0.606,
+    0.6043,
+    0.5875
+   ],
+   "need": "elderly",
+   "route_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay-hospitals",
+    "in-pmjay-documents",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "or/or-4",
+   "query_text": "ଭାଇର ଟିବି ଧରାପଡ଼ିଛି । ଔଷଧ ଆଉ ଭଲ ଖାଇବା ପିଇବା ପାଇଁ କିଛି ସାହାଯ୍ୟ ମିଳେ କି, କାହାକୁ ପଚାରିବି?",
+   "query_language": "or",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2351.2,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-treatment",
+    "in-tb-helpline",
+    "in-tb-nutrition",
+    "in-hiv-helpline"
+   ],
+   "ranked_ids": [
+    "in-tb-treatment",
+    "in-tb-helpline",
+    "in-tb-nutrition",
+    "in-hiv-helpline"
+   ],
+   "ranked_scores": [
+    0.676,
+    0.676,
+    0.6588,
+    0.5564
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "not_held_out": "close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST); like data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye)"
+  },
+  {
+   "query_id": "or/or-5",
+   "query_text": "ଜେଜେବାପାଙ୍କ ଆଖିରେ ଛାନି ପଡ଼ିଛି, ସବୁ ଝାପ୍ସା ଦିଶୁଛି । ପଇସା ନ ନେଇ କେଉଁ ଡାକ୍ତରଖାନାରେ ଅପରେସନ କରନ୍ତି?",
+   "query_language": "or",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-cataract"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1292.5,
+   "turned_away": false,
+   "returned_ids": [
+    "in-cataract",
+    "in-pmjay",
+    "in-ran",
+    "in-hmdg",
+    "in-pmjay-70plus"
+   ],
+   "ranked_ids": [
+    "in-cataract",
+    "in-pmjay",
+    "in-ran",
+    "in-hmdg",
+    "in-pmjay-70plus"
+   ],
+   "ranked_scores": [
+    0.6437,
+    0.5751,
+    0.571,
+    0.5704,
+    0.5615
+   ],
+   "need": "eyes",
+   "route_ids": [
+    "in-cataract",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST); like data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes)"
+  },
+  {
+   "query_id": "or/or-6",
+   "query_text": "ବନ୍ୟାରେ ଧାନ ଫସଲ ସବୁ ନଷ୍ଟ ହୋଇଗଲା । ଫସଲ ବୀମା ଟଙ୍କା କେମିତି ପାଇବୁ?",
+   "query_language": "or",
+   "query_scope": "out",
+   "state": "IN",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 3897.0,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-ran",
+    "in-pmndp",
+    "in-road-accident"
+   ],
+   "ranked_scores": [
+    0.5277,
+    0.4721,
+    0.4693
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  }
+ ]
+}

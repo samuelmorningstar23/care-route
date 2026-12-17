@@ -1,0 +1,236 @@
+{
+ "group": "hi",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "hi/hi-1",
+   "query_text": "पापा को हफ्ते में तीन दिन डायलिसिस के लिए ले जाना पड़ता है, पैसे खत्म हो रहे हैं, कोई मदद मिलेगी?",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmndp"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1429.2,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg",
+    "in-pmnrf"
+   ],
+   "ranked_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg",
+    "in-pmnrf"
+   ],
+   "ranked_scores": [
+    0.6624,
+    0.6088,
+    0.6044,
+    0.5738
+   ],
+   "need": "dialysis",
+   "route_ids": [
+    "in-ran",
+    "in-pmndp",
+    "in-ran",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST); like practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8"
+  },
+  {
+   "query_id": "hi/hi-2",
+   "query_text": "अगले महीने बच्चा होने वाला है, अस्पताल का बिल, दवाई और रात में गाड़ी की चिंता है",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1462.7,
+   "turned_away": false,
+   "returned_ids": [
+    "in-jssk",
+    "in-pmsma",
+    "in-jsy",
+    "in-pmmvy"
+   ],
+   "ranked_ids": [
+    "in-jssk",
+    "in-pmsma",
+    "in-jsy",
+    "in-pmmvy"
+   ],
+   "ranked_scores": [
+    0.647,
+    0.6339,
+    0.6214,
+    0.6202
+   ],
+   "need": "pregnancy",
+   "route_ids": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST); like data/examples.json ex-2"
+  },
+  {
+   "query_id": "hi/hi-3",
+   "query_text": "मम्मी 72 साल की हैं, डॉक्टर ऑपरेशन बोल रहे हैं, बुज़ुर्गों के लिए कोई हेल्थ कार्ड है क्या?",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2906.2,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6816,
+    0.6205,
+    0.6099,
+    0.5688
+   ],
+   "need": "heart",
+   "route_ids": [
+    "in-pmjay",
+    "in-ran",
+    "in-pmjay-hospitals",
+    "in-pmjay-documents",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "hi/hi-4",
+   "query_text": "भाई को टीबी निकली है, दवा कहाँ मिलेगी और खाने-पीने के लिए कुछ पैसा मिलता है क्या?",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1983.4,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "ranked_ids": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "ranked_scores": [
+    0.6555,
+    0.6396,
+    0.6111
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "not_held_out": "close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST); like data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye)"
+  },
+  {
+   "query_id": "hi/hi-5",
+   "query_text": "दादाजी की आँखों में सफ़ेदी आ गई है, कुछ दिखता नहीं, बिना पैसे ऑपरेशन कहाँ होगा?",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-cataract"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1333.4,
+   "turned_away": false,
+   "returned_ids": [
+    "in-cataract"
+   ],
+   "ranked_ids": [
+    "in-cataract"
+   ],
+   "ranked_scores": [
+    0.6311
+   ],
+   "need": "eyes",
+   "route_ids": [
+    "in-cataract",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST); like data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes)"
+  },
+  {
+   "query_id": "hi/hi-6",
+   "query_text": "बाढ़ में फसल बर्बाद हो गई, बीमे का पैसा कैसे मिलेगा?",
+   "query_language": "hi",
+   "query_scope": "out",
+   "state": "IN",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 6507.8,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-road-accident",
+    "in-hmdg",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.5252,
+    0.4684,
+    0.461
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  }
+ ]
+}

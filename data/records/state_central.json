@@ -1,0 +1,756 @@
+[
+ {
+  "id": "cg-cover",
+  "stop": "pay",
+  "record_type": "coverage",
+  "scheme_name": "Shaheed Veer Narayan Singh Ayushman Swasthya Yojana with Ayushman Bharat PM-JAY",
+  "state": "CG",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "surgery",
+   "any"
+  ],
+  "service_tags": [
+   "Ayushman Bharat",
+   "PM-JAY",
+   "Ayushman card",
+   "ration card",
+   "empanelled hospital",
+   "State Nodal Agency"
+  ],
+  "title": {
+   "en": "Hospital care for Chhattisgarh families: Ayushman scheme",
+   "hi": "छत्तीसगढ़ के परिवारों के लिए अस्पताल इलाज: आयुष्मान योजना"
+  },
+  "summary": {
+   "en": "Chhattisgarh runs Ayushman Bharat PM-JAY together with its own Shaheed Veer Narayan Singh Ayushman Swasthya Yojana. Treatment is given in hospitals that are part of the scheme.",
+   "hi": "छत्तीसगढ़ में आयुष्मान भारत पीएम-जय और राज्य की अपनी शहीद वीर नारायण सिंह आयुष्मान स्वास्थ्य योजना साथ में चलती हैं। इलाज योजना से जुड़े अस्पतालों में मिलता है।"
+  },
+  "gives": {
+   "en": "Treatment in scheme hospitals",
+   "hi": "योजना वाले अस्पतालों में इलाज"
+  },
+  "who": {
+   "en": "Meant for resident families of Chhattisgarh, on the basis of the ration card issued by the state food department.",
+   "hi": "छत्तीसगढ़ में रहने वाले परिवारों के लिए, राज्य के खाद्य विभाग के राशन कार्ड के आधार पर।"
+  },
+  "steps": {
+   "en": [
+    "Keep your family's ration card ready.",
+    "Find a scheme hospital in the official hospital list.",
+    "Call 104 to ask about the scheme."
+   ],
+   "hi": [
+    "अपने परिवार का राशन कार्ड तैयार रखें।",
+    "आधिकारिक अस्पताल सूची में योजना वाला अस्पताल खोजें।",
+    "योजना के बारे में पूछने के लिए 104 पर फ़ोन करें।"
+   ]
+  },
+  "carry": {
+   "en": [
+    "Ration card"
+   ],
+   "hi": [
+    "राशन कार्ड"
+   ]
+  },
+  "caveat": {
+   "en": "The state page does not show the yearly limit. Ask the hospital desk or call 104 before admission.",
+   "hi": "राज्य के पेज पर सालाना सीमा नहीं लिखी है। भर्ती से पहले अस्पताल की डेस्क पर पूछें या 104 पर फ़ोन करें।"
+  },
+  "contact": {
+   "phone": "104",
+   "url": "https://govthealth.cg.gov.in/sna/"
+  },
+  "source": {
+   "name": "State Nodal Agency, Directorate of Health Services, Government of Chhattisgarh",
+   "url": "https://govthealth.cg.gov.in/sna/About.aspx",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "cg-helpline",
+   "cg-hospitals",
+   "in-pmjay"
+  ],
+  "translation_status": {
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "cg-helpline",
+  "stop": "call",
+  "record_type": "helpline",
+  "scheme_name": "Shaheed Veer Narayan Singh Ayushman Swasthya Yojana with Ayushman Bharat PM-JAY",
+  "state": "CG",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "any"
+  ],
+  "service_tags": [
+   "104",
+   "14555",
+   "Ayushman helpline",
+   "toll free",
+   "Chhattisgarh"
+  ],
+  "title": {
+   "en": "Ayushman helpline 104 for Chhattisgarh",
+   "hi": "छत्तीसगढ़ आयुष्मान हेल्पलाइन 104"
+  },
+  "summary": {
+   "en": "Phone line for questions about the Ayushman scheme in Chhattisgarh.",
+   "hi": "छत्तीसगढ़ में आयुष्मान योजना से जुड़े सवालों के लिए फ़ोन लाइन।"
+  },
+  "gives": {
+   "en": "Call 104",
+   "hi": "104 पर फ़ोन करें"
+  },
+  "who": {
+   "en": "Meant for patients and families with questions about the Ayushman scheme in Chhattisgarh.",
+   "hi": "छत्तीसगढ़ में आयुष्मान योजना के बारे में सवाल रखने वाले मरीज़ों और परिवारों के लिए।"
+  },
+  "steps": {
+   "en": [
+    "Call 104 for the Chhattisgarh Ayushman helpline.",
+    "Call 14555 for the national Ayushman Bharat helpline."
+   ],
+   "hi": [
+    "छत्तीसगढ़ आयुष्मान हेल्पलाइन के लिए 104 पर फ़ोन करें।",
+    "राष्ट्रीय आयुष्मान भारत हेल्पलाइन के लिए 14555 पर फ़ोन करें।"
+   ]
+  },
+  "carry": {
+   "en": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "104 is the state line. 14555 is the national Ayushman Bharat line.",
+   "hi": "104 राज्य की लाइन है। 14555 राष्ट्रीय आयुष्मान भारत लाइन है।"
+  },
+  "contact": {
+   "phone": "104",
+   "url": "https://govthealth.cg.gov.in/sna/Helpline_directory.aspx"
+  },
+  "source": {
+   "name": "State Nodal Agency, Directorate of Health Services, Government of Chhattisgarh",
+   "url": "https://govthealth.cg.gov.in/sna/Helpline_directory.aspx",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "cg-cover",
+   "cg-hospitals",
+   "in-pmjay-helpline"
+  ],
+  "translation_status": {
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "cg-hospitals",
+  "stop": "go",
+  "record_type": "facility",
+  "scheme_name": "Shaheed Veer Narayan Singh Ayushman Swasthya Yojana with Ayushman Bharat PM-JAY",
+  "state": "CG",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "any"
+  ],
+  "service_tags": [
+   "hospital list",
+   "empanelled hospitals",
+   "district",
+   "public hospital",
+   "private hospital"
+  ],
+  "title": {
+   "en": "Hospitals in the Chhattisgarh Ayushman scheme: official list",
+   "hi": "छत्तीसगढ़ आयुष्मान योजना वाले अस्पताल: आधिकारिक सूची"
+  },
+  "summary": {
+   "en": "Official list of hospitals in the scheme, by district, with public or private hospitals and their phone numbers.",
+   "hi": "योजना से जुड़े अस्पतालों की आधिकारिक सूची, ज़िले के हिसाब से, सरकारी या निजी अस्पताल और उनके फ़ोन नंबर के साथ।"
+  },
+  "gives": {
+   "en": "Scheme hospital list",
+   "hi": "योजना वाले अस्पतालों की सूची"
+  },
+  "who": {
+   "en": "Meant for families looking for a hospital in the Ayushman scheme in Chhattisgarh.",
+   "hi": "छत्तीसगढ़ में आयुष्मान योजना वाला अस्पताल ढूँढ रहे परिवारों के लिए।"
+  },
+  "steps": {
+   "en": [
+    "Open the hospital list and pick your district.",
+    "Choose public or private hospitals.",
+    "Call the hospital on the number in the list before you go."
+   ],
+   "hi": [
+    "अस्पताल सूची खोलें और अपना ज़िला चुनें।",
+    "सरकारी या निजी अस्पताल चुनें।",
+    "जाने से पहले सूची में दिए नंबर पर अस्पताल को फ़ोन करें।"
+   ]
+  },
+  "carry": {
+   "en": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Hospitals join and leave the list. Ask the hospital desk before admission.",
+   "hi": "अस्पताल सूची में जुड़ते और हटते रहते हैं। भर्ती से पहले अस्पताल की डेस्क पर पूछें।"
+  },
+  "contact": {
+   "phone": "104",
+   "url": "https://govthealth.cg.gov.in/sna/AllHospitals.aspx"
+  },
+  "source": {
+   "name": "State Nodal Agency, Directorate of Health Services, Government of Chhattisgarh",
+   "url": "https://govthealth.cg.gov.in/sna/AllHospitals.aspx",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "cg-cover",
+   "cg-helpline"
+  ],
+  "translation_status": {
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "mp-cover",
+  "stop": "pay",
+  "record_type": "coverage",
+  "scheme_name": "Ayushman Bharat Niramayam (PM-JAY in Madhya Pradesh)",
+  "state": "MP",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "surgery",
+   "elderly",
+   "any"
+  ],
+  "service_tags": [
+   "Ayushman Bharat",
+   "Niramayam",
+   "PM-JAY",
+   "Ayushman card",
+   "Vay Vandana",
+   "70 plus",
+   "free treatment"
+  ],
+  "title": {
+   "en": "Free hospital care in Madhya Pradesh: Ayushman Niramayam",
+   "hi": "मध्य प्रदेश में मुफ़्त अस्पताल इलाज: आयुष्मान निरामयम्"
+  },
+  "summary": {
+   "en": "Ayushman Bharat PM-JAY runs in Madhya Pradesh as Ayushman Bharat Niramayam. It aims to give listed families free treatment up to ₹5 lakh a year.",
+   "hi": "मध्य प्रदेश में आयुष्मान भारत पीएम-जय, आयुष्मान भारत निरामयम् के नाम से चलती है। इसका मकसद सूची वाले परिवारों को सालाना ₹5 लाख तक मुफ़्त इलाज देना है।"
+  },
+  "gives": {
+   "en": "Up to ₹5 lakh a year per family",
+   "hi": "प्रति परिवार सालाना ₹5 लाख तक"
+  },
+  "who": {
+   "en": "Meant for families in the scheme's lists, such as NFSA ration slip holders, SECC families, Sambal scheme members, registered construction workers, ASHA and anganwadi workers, and people aged 70 and above.",
+   "hi": "योजना की सूचियों वाले परिवारों के लिए, जैसे एनएफएसए खाद्यान्न पर्ची वाले, एसईसीसी परिवार, संबल योजना के हितग्राही, पंजीकृत निर्माण श्रमिक, आशा और आंगनवाड़ी कार्यकर्ता, और 70 साल या उससे ज़्यादा उम्र के लोग।"
+  },
+  "steps": {
+   "en": [
+    "Check if your name is on the list on the scheme website.",
+    "Get your Ayushman card made.",
+    "Find a scheme hospital with the hospital search.",
+    "Call 18002332085 for help."
+   ],
+   "hi": [
+    "योजना की वेबसाइट पर देखें कि सूची में आपका नाम है या नहीं।",
+    "अपना आयुष्मान कार्ड बनवाएँ।",
+    "अस्पताल खोज में योजना वाला अस्पताल ढूँढें।",
+    "मदद के लिए 18002332085 पर फ़ोन करें।"
+   ]
+  },
+  "carry": {
+   "en": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Family members aged 70 and above need their own Vay Vandana card for the extra cover of up to ₹5 lakh the page describes. Ask the hospital desk if it is in the network.",
+   "hi": "परिवार के 70 साल या उससे ज़्यादा उम्र के सदस्यों को पेज पर बताए गए ₹5 लाख तक के अतिरिक्त कवर के लिए अपना वय वंदना कार्ड बनवाना होता है। अस्पताल नेटवर्क में है या नहीं, डेस्क पर पूछें।"
+  },
+  "contact": {
+   "phone": "18002332085",
+   "url": "https://ayushmanbharat.mp.gov.in/"
+  },
+  "source": {
+   "name": "State Health Agency, Madhya Pradesh (Ayushman Bharat Niramayam)",
+   "url": "https://ayushmanbharat.mp.gov.in/about-us",
+   "published": null,
+   "language": "hi"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "mp-helpline",
+   "mp-hospitals",
+   "in-pmjay",
+   "in-pmjay-70plus"
+  ],
+  "translation_status": {
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "mp-helpline",
+  "stop": "call",
+  "record_type": "helpline",
+  "scheme_name": "Ayushman Bharat Niramayam (PM-JAY in Madhya Pradesh)",
+  "state": "MP",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "any"
+  ],
+  "service_tags": [
+   "18002332085",
+   "14555",
+   "Ayushman helpline",
+   "toll free",
+   "Madhya Pradesh"
+  ],
+  "title": {
+   "en": "Ayushman helpline for Madhya Pradesh: 18002332085",
+   "hi": "मध्य प्रदेश आयुष्मान हेल्पलाइन: 18002332085"
+  },
+  "summary": {
+   "en": "Phone line of Ayushman Bharat Niramayam in Madhya Pradesh.",
+   "hi": "मध्य प्रदेश में आयुष्मान भारत निरामयम् की फ़ोन लाइन।"
+  },
+  "gives": {
+   "en": "Call 18002332085",
+   "hi": "18002332085 पर फ़ोन करें"
+  },
+  "who": {
+   "en": "Meant for patients and families with questions about Ayushman Bharat Niramayam.",
+   "hi": "आयुष्मान भारत निरामयम् के बारे में सवाल रखने वाले मरीज़ों और परिवारों के लिए।"
+  },
+  "steps": {
+   "en": [
+    "Call 18002332085 for the Madhya Pradesh Ayushman helpline.",
+    "Call 14555 for the national Ayushman Bharat helpline."
+   ],
+   "hi": [
+    "मध्य प्रदेश आयुष्मान हेल्पलाइन के लिए 18002332085 पर फ़ोन करें।",
+    "राष्ट्रीय आयुष्मान भारत हेल्पलाइन के लिए 14555 पर फ़ोन करें।"
+   ]
+  },
+  "carry": {
+   "en": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "The state page lists both numbers. 14555 is the national line.",
+   "hi": "राज्य के पेज पर दोनों नंबर दिए हैं। 14555 राष्ट्रीय लाइन है।"
+  },
+  "contact": {
+   "phone": "18002332085",
+   "url": "https://ayushmanbharat.mp.gov.in/contact-us"
+  },
+  "source": {
+   "name": "State Health Agency, Madhya Pradesh (Ayushman Bharat Niramayam)",
+   "url": "https://ayushmanbharat.mp.gov.in/contact-us",
+   "published": null,
+   "language": "hi"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "mp-cover",
+   "mp-hospitals",
+   "in-pmjay-helpline"
+  ],
+  "translation_status": {
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "mp-hospitals",
+  "stop": "go",
+  "record_type": "facility",
+  "scheme_name": "Ayushman Bharat Niramayam (PM-JAY in Madhya Pradesh)",
+  "state": "MP",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "any"
+  ],
+  "service_tags": [
+   "hospital search",
+   "empanelled hospitals",
+   "network hospital",
+   "Madhya Pradesh"
+  ],
+  "title": {
+   "en": "Find an Ayushman hospital in Madhya Pradesh",
+   "hi": "मध्य प्रदेश में आयुष्मान वाला अस्पताल खोजें"
+  },
+  "summary": {
+   "en": "The state scheme website links to the official hospital search for Ayushman hospitals.",
+   "hi": "राज्य योजना की वेबसाइट से आयुष्मान अस्पतालों की आधिकारिक अस्पताल खोज खुलती है।"
+  },
+  "gives": {
+   "en": "Hospital search",
+   "hi": "अस्पताल खोज"
+  },
+  "who": {
+   "en": "Meant for families looking for a hospital in Ayushman Bharat Niramayam.",
+   "hi": "आयुष्मान भारत निरामयम् वाला अस्पताल ढूँढ रहे परिवारों के लिए।"
+  },
+  "steps": {
+   "en": [
+    "Open 'Find hospital' on the state scheme website.",
+    "Call 18002332085 to ask about hospitals near you."
+   ],
+   "hi": [
+    "राज्य योजना की वेबसाइट पर 'अस्पताल खोजें' खोलें।",
+    "अपने पास के अस्पतालों के बारे में पूछने के लिए 18002332085 पर फ़ोन करें।"
+   ]
+  },
+  "carry": {
+   "en": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Hospitals join and leave the network. Ask the hospital desk before admission.",
+   "hi": "अस्पताल नेटवर्क में जुड़ते और हटते रहते हैं। भर्ती से पहले अस्पताल की डेस्क पर पूछें।"
+  },
+  "contact": {
+   "phone": "18002332085",
+   "url": "https://hem.nha.gov.in/search"
+  },
+  "source": {
+   "name": "State Health Agency, Madhya Pradesh (Ayushman Bharat Niramayam)",
+   "url": "https://ayushmanbharat.mp.gov.in/",
+   "published": null,
+   "language": "hi"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "mp-cover",
+   "mp-helpline",
+   "in-pmjay-hospitals"
+  ],
+  "translation_status": {
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "dl-cover",
+  "stop": "pay",
+  "record_type": "coverage",
+  "scheme_name": "Ayushman Bharat PM-JAY in Delhi",
+  "state": "DL",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "surgery",
+   "any"
+  ],
+  "service_tags": [
+   "Ayushman Bharat",
+   "PM-JAY",
+   "Ayushman card",
+   "beneficiary portal",
+   "Delhi"
+  ],
+  "title": {
+   "en": "Ayushman Bharat in Delhi: AB PM-JAY",
+   "hi": "दिल्ली में आयुष्मान भारत: एबी पीएम-जय"
+  },
+  "summary": {
+   "en": "Delhi's health department has a page for Ayushman Bharat PM-JAY in the city. It links to the portal for Ayushman cards and to the complaint portal.",
+   "hi": "दिल्ली के स्वास्थ्य विभाग का शहर में आयुष्मान भारत पीएम-जय के लिए एक पेज है। उस पर आयुष्मान कार्ड के पोर्टल और शिकायत पोर्टल के लिंक हैं।"
+  },
+  "gives": {
+   "en": "Up to ₹5 lakh a year per family",
+   "hi": "प्रति परिवार सालाना ₹5 लाख तक"
+  },
+  "who": {
+   "en": "Meant for families in Delhi who are listed under AB PM-JAY.",
+   "hi": "दिल्ली के उन परिवारों के लिए जो एबी पीएम-जय की सूची में हैं।"
+  },
+  "steps": {
+   "en": [
+    "Check your name and make an Ayushman card on beneficiary.nha.gov.in.",
+    "Raise a complaint on cgrms.pmjay.gov.in.",
+    "Call the Delhi grievance cell on 011-22307145."
+   ],
+   "hi": [
+    "beneficiary.nha.gov.in पर अपना नाम देखें और आयुष्मान कार्ड बनवाएँ।",
+    "cgrms.pmjay.gov.in पर शिकायत दर्ज करें।",
+    "दिल्ली शिकायत सेल को 011-22307145 पर फ़ोन करें।"
+   ]
+  },
+  "carry": {
+   "en": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "The ₹5 lakh is the national amount, from a PIB release of 5 April 2025. It says Delhi would add a top-up of ₹5 lakh. Ask the hospital desk or the grievance cell about the current limit.",
+   "hi": "₹5 लाख राष्ट्रीय रकम है, जो 5 अप्रैल 2025 की पीआईबी प्रेस रिलीज़ में दी गई है। उसमें कहा गया है कि दिल्ली सरकार ₹5 लाख का अतिरिक्त टॉप-अप जोड़ेगी। अभी की सीमा अस्पताल की डेस्क या शिकायत सेल से पूछें।"
+  },
+  "contact": {
+   "phone": "011-22307145",
+   "url": "https://health.delhi.gov.in/health/ab-pm-jay-scheme"
+  },
+  "source": {
+   "name": "Department of Health and Family Welfare, Government of NCT of Delhi",
+   "url": "https://health.delhi.gov.in/health/ab-pm-jay-scheme",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "dl-helpline",
+   "in-pmjay",
+   "in-pmjay-hospitals",
+   "in-pmjay-helpline",
+   "in-pmjay-70plus"
+  ],
+  "translation_status": {
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "dl-helpline",
+  "stop": "call",
+  "record_type": "helpline",
+  "scheme_name": "Ayushman Bharat PM-JAY in Delhi",
+  "state": "DL",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "any"
+  ],
+  "service_tags": [
+   "grievance cell",
+   "State Health Agency",
+   "complaint",
+   "011-22307145",
+   "Delhi"
+  ],
+  "title": {
+   "en": "Delhi Ayushman complaint line: SHA grievance cell",
+   "hi": "दिल्ली आयुष्मान शिकायत लाइन: एसएचए शिकायत सेल"
+  },
+  "summary": {
+   "en": "Grievance cell of Delhi's State Health Agency for AB PM-JAY.",
+   "hi": "एबी पीएम-जय के लिए दिल्ली की राज्य स्वास्थ्य एजेंसी का शिकायत सेल।"
+  },
+  "gives": {
+   "en": "Call 011-22307145",
+   "hi": "011-22307145 पर फ़ोन करें"
+  },
+  "who": {
+   "en": "Meant for people in Delhi with a problem or complaint about AB PM-JAY.",
+   "hi": "दिल्ली में एबी पीएम-जय से जुड़ी परेशानी या शिकायत वाले लोगों के लिए।"
+  },
+  "steps": {
+   "en": [
+    "Call 011-22307145 for the AB PM-JAY grievance cell.",
+    "If the line is busy, try 011-22300012 or 011-22300036."
+   ],
+   "hi": [
+    "एबी पीएम-जय शिकायत सेल के लिए 011-22307145 पर फ़ोन करें।",
+    "लाइन व्यस्त हो तो 011-22300012 या 011-22300036 पर फ़ोन करें।"
+   ]
+  },
+  "carry": {
+   "en": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "This is a complaint line at the State Health Agency, not an ambulance number.",
+   "hi": "यह राज्य स्वास्थ्य एजेंसी की शिकायत लाइन है, एम्बुलेंस का नंबर नहीं।"
+  },
+  "contact": {
+   "phone": "011-22307145",
+   "url": "https://health.delhi.gov.in/health/grievance-cell"
+  },
+  "source": {
+   "name": "Department of Health and Family Welfare, Government of NCT of Delhi",
+   "url": "https://health.delhi.gov.in/health/grievance-cell",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "dl-cover",
+   "in-pmjay-helpline"
+  ],
+  "translation_status": {
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "rj-cover",
+  "stop": "pay",
+  "record_type": "coverage",
+  "scheme_name": "Mukhyamantri Ayushman Arogya Yojana (MAA Yojana)",
+  "state": "RJ",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "surgery",
+   "child",
+   "any"
+  ],
+  "service_tags": [
+   "MAA Yojana",
+   "Ayushman Arogya",
+   "Jan Aadhaar",
+   "free treatment",
+   "government hospital",
+   "private hospital",
+   "1798 packages"
+  ],
+  "title": {
+   "en": "Free hospital treatment in Rajasthan: MAA Yojana",
+   "hi": "राजस्थान में मुफ़्त अस्पताल इलाज: मुख्यमंत्री आयुष्मान आरोग्य योजना"
+  },
+  "summary": {
+   "en": "Rajasthan's health scheme gives free treatment for 1798 listed packages in 31 specialties. Tests, medicines and doctor fees at the same hospital for that illness, from 5 days before admission to 15 days after discharge, are part of the package.",
+   "hi": "राजस्थान की यह स्वास्थ्य योजना 31 विभागों के 1798 तय पैकेज में मुफ़्त इलाज देती है। उसी बीमारी के लिए उसी अस्पताल में भर्ती से 5 दिन पहले से छुट्टी के 15 दिन बाद तक की जाँच, दवा और डॉक्टर की फ़ीस पैकेज में आती है।"
+  },
+  "gives": {
+   "en": "Free treatment for listed illnesses",
+   "hi": "सूची वाली बीमारियों का मुफ़्त इलाज"
+  },
+  "who": {
+   "en": "Meant for families registered through Jan Aadhaar. It is free for groups such as NFSA and SECC families, small and marginal farmers and contract staff. Other families who are not government staff or pensioners can join by paying the set premium.",
+   "hi": "जन आधार से जुड़े परिवारों के लिए। एनएफएसए और एसईसीसी परिवार, छोटे और सीमांत किसान और संविदा कर्मचारी जैसे समूहों के लिए यह मुफ़्त है। जो दूसरे परिवार सरकारी कर्मचारी या पेंशनर नहीं हैं, वे तय प्रीमियम भरकर जुड़ सकते हैं।"
+  },
+  "steps": {
+   "en": [
+    "Register your family through Jan Aadhaar.",
+    "Go to a government hospital or a scheme private hospital.",
+    "Check the hospital list on the scheme website."
+   ],
+   "hi": [
+    "अपने परिवार का जन आधार से पंजीकरण कराएँ।",
+    "सरकारी अस्पताल या योजना से जुड़े निजी अस्पताल जाएँ।",
+    "योजना की वेबसाइट पर अस्पतालों की सूची देखें।"
+   ]
+  },
+  "carry": {
+   "en": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Only admitted (IPD) treatment and listed procedures are covered. Babies up to one year old are included even without their name on the family card.",
+   "hi": "सिर्फ़ भर्ती वाला (आईपीडी) इलाज और सूची वाली प्रक्रियाएँ आती हैं। एक साल तक के बच्चे का नाम परिवार कार्ड में न हो, तब भी वह योजना में शामिल है।"
+  },
+  "contact": {
+   "phone": null,
+   "url": "https://maayojana.rajasthan.gov.in/"
+  },
+  "source": {
+   "name": "Medical, Health and Family Welfare Department, Government of Rajasthan",
+   "url": "https://rajswasthya.rajasthan.gov.in/schemes.php?id=4",
+   "published": null,
+   "language": "hi"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "rj-hospitals",
+   "in-pmjay"
+  ],
+  "translation_status": {
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "rj-hospitals",
+  "stop": "go",
+  "record_type": "facility",
+  "scheme_name": "Mukhyamantri Ayushman Arogya Yojana (MAA Yojana)",
+  "state": "RJ",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "any"
+  ],
+  "service_tags": [
+   "hospital list",
+   "government hospital",
+   "private hospital",
+   "MAA Yojana",
+   "Rajasthan"
+  ],
+  "title": {
+   "en": "Hospitals in Rajasthan's MAA Yojana: official website",
+   "hi": "राजस्थान मुख्यमंत्री आयुष्मान आरोग्य योजना वाले अस्पताल: आधिकारिक वेबसाइट"
+  },
+  "summary": {
+   "en": "All government hospitals from community health centres to medical college hospitals, central government hospitals in the state and scheme private hospitals give treatment. The list is on the scheme website.",
+   "hi": "सामुदायिक स्वास्थ्य केंद्र से मेडिकल कॉलेज अस्पताल तक सभी सरकारी अस्पताल, राज्य में भारत सरकार के अस्पताल और योजना से जुड़े निजी अस्पताल इलाज देते हैं। सूची योजना की वेबसाइट पर है।"
+  },
+  "gives": {
+   "en": "Scheme hospital list",
+   "hi": "योजना वाले अस्पतालों की सूची"
+  },
+  "who": {
+   "en": "Meant for families looking for a hospital in the MAA Yojana.",
+   "hi": "मुख्यमंत्री आयुष्मान आरोग्य योजना वाला अस्पताल ढूँढ रहे परिवारों के लिए।"
+  },
+  "steps": {
+   "en": [
+    "Open the scheme website and look for the hospital list.",
+    "Ask the hospital desk if it is in the scheme before admission."
+   ],
+   "hi": [
+    "योजना की वेबसाइट खोलें और अस्पतालों की सूची देखें।",
+    "भर्ती से पहले अस्पताल की डेस्क पर पूछें कि वह योजना में है या नहीं।"
+   ]
+  },
+  "carry": {
+   "en": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Private hospitals must be part of the scheme. Check the list before you go.",
+   "hi": "निजी अस्पताल योजना से जुड़ा होना चाहिए। जाने से पहले सूची देखें।"
+  },
+  "contact": {
+   "phone": null,
+   "url": "https://maayojana.rajasthan.gov.in/"
+  },
+  "source": {
+   "name": "Medical, Health and Family Welfare Department, Government of Rajasthan",
+   "url": "https://rajswasthya.rajasthan.gov.in/schemes.php?id=4",
+   "published": null,
+   "language": "hi"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "rj-cover"
+  ],
+  "translation_status": {
+   "hi": "agent_reviewed"
+  }
+ }
+]

@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+ml-1,"അച്ഛന് ആഴ്ചയിൽ രണ്ടുമൂന്നു തവണ ഡയാലിസിസ് വേണം. ഇത്രയും പൈസ ഞങ്ങളെക്കൊണ്ട് താങ്ങാൻ പറ്റുന്നില്ല, എന്തെങ്കിലും വഴിയുണ്ടോ",ml,malayalam,in-pmndp,in,IN,"father on dialysis several times a week, family cannot pay"
+ml-2,"ഭാര്യയുടെ പ്രസവം അടുത്ത മാസമാണ്. ആശുപത്രി ബില്ല്, മരുന്ന്, വണ്ടിക്കൂലി ഒക്കെ എങ്ങനെ ഒപ്പിക്കും എന്നോർത്ത് പേടിയാണ്",ml,malayalam,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"delivery next month, worried about hospital, medicine and vehicle costs"
+ml-3,"അമ്മയ്ക്ക് 72 വയസ്സായി, ഓപ്പറേഷൻ വേണമെന്നാണ് ഡോക്ടർ പറഞ്ഞത്. വയസ്സായവർക്ക് ഹെൽത്ത് കാർഡ് വല്ലതും ഉണ്ടോ",ml,malayalam,in-pmjay-70plus;in-pmjay,in,IN,"mother aged 72 needs an operation, asks about a health card for old people"
+ml-4,ചേട്ടന് ടിബി ആണെന്ന് ഡോക്ടർ പറഞ്ഞു. മരുന്നിനും നല്ല ഭക്ഷണത്തിനും എന്തെങ്കിലും സഹായം കിട്ടുമോ,ml,malayalam,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"brother has TB, needs medicine and food help"
+ml-5,"അപ്പൂപ്പന്റെ കണ്ണിൽ പാട കെട്ടിയ പോലെ, ഒന്നും തെളിഞ്ഞു കാണുന്നില്ല. ഫ്രീ ആയി ഓപ്പറേഷൻ എവിടെ ചെയ്യും",ml,malayalam,in-cataract,in,IN,"folk wording for cataract (cloudy eyes), free operation"
+ml-6,വെള്ളപ്പൊക്കത്തിൽ കൃഷി മുഴുവൻ പോയി. വിള ഇൻഷുറൻസിന്റെ പൈസ എങ്ങനെ കിട്ടും,ml,malayalam,,out,IN,"crop insurance after flood, not health"

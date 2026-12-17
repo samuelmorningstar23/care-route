@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ex-1",
+    "lang": "en",
+    "state": "AP",
+    "text": "My mother needs dialysis. We live in a small town in Andhra Pradesh and cannot afford repeated travel. What government support or nearby services should we check?"
+  },
+  {
+    "id": "ex-2",
+    "lang": "hi",
+    "state": "UP",
+    "text": "गाँव में डिलीवरी होनी है, अस्पताल आने-जाने और दवा का खर्च कौन देगा?"
+  },
+  {
+    "id": "ex-3",
+    "lang": "ta",
+    "state": "TN",
+    "text": "அப்பாவுக்கு இதய அறுவை சிகிச்சை செய்ய வேண்டும், பணம் இல்லை. எந்தத் திட்டம் உதவும்?"
+  },
+  {
+    "id": "ex-4",
+    "lang": "bn",
+    "state": "WB",
+    "text": "বাবার টিবি হয়েছে, চিকিৎসা আর খাবারের জন্য সাহায্য চাই"
+  },
+  {
+    "id": "ex-5",
+    "lang": "te",
+    "state": "AP",
+    "text": "పాపకి వినిపించడం లేదు, ఆపరేషన్‌కి సాయం ఉందా?"
+  },
+  {
+    "id": "ex-6",
+    "lang": "mr",
+    "state": "MH",
+    "text": "दर महिन्याला कॅन्सरची औषधं खूप महाग पडतात"
+  },
+  {
+    "id": "ex-7",
+    "lang": "pa",
+    "state": "PB",
+    "text": "ਦਾਦੀ ਨੂੰ ਮੋਤੀਆਬਿੰਦ ਹੈ, ਆਪਰੇਸ਼ਨ ਕਿੱਥੇ ਮੁਫ਼ਤ ਹੁੰਦਾ ਹੈ?"
+  },
+  {
+    "id": "ex-8",
+    "lang": "ur",
+    "state": "JK",
+    "text": "امی کو ڈائلیسس کی ضرورت ہے، ہر ہفتے دور نہیں جا سکتے"
+  }
+]

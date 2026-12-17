@@ -1,0 +1,190 @@
+{
+ "group": "mni",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "mni/mni-1",
+   "query_text": "ꯑꯩꯒꯤ ꯏꯄꯥ ꯍꯞꯇꯥ ꯑꯃꯗ ꯑꯃꯨꯛ ꯀꯌꯥ ꯗꯥꯏꯜꯂꯥꯏꯁꯤꯁ ꯇꯧꯒꯗꯕꯅꯤ, ꯑꯩꯈꯣꯏꯅ ꯁꯦꯜ ꯊꯤꯕ ꯉꯝꯗꯦ꯫ ꯀꯅꯥꯅ ꯃꯇꯦꯡ ꯄꯡꯕ ꯌꯥꯕꯒꯦ?",
+   "query_language": "mni",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmndp"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 2918.0,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-blood-bank",
+    "in-hmdg",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.492,
+    0.4872,
+    0.484
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": "close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST); like practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8"
+  },
+  {
+   "query_id": "mni/mni-2",
+   "query_text": "ꯑꯩꯒꯤ ꯅꯨꯄꯤ ꯂꯛꯀꯗꯕ ꯊꯥꯗ ꯑꯉꯥꯡ ꯄꯣꯛꯀꯅꯤ꯫ ꯍꯣꯁꯄꯤꯇꯥꯜ, ꯍꯤꯗꯥꯛ ꯑꯃꯁꯨꯡ ꯒꯥꯔꯤꯒꯤ ꯁꯦꯜ ꯀꯌꯥ ꯆꯡꯒꯗꯒꯦ ꯍꯥꯏꯅ ꯑꯩꯈꯣꯏ ꯋꯥꯈꯜ ꯌꯥꯝꯅ ꯈꯜꯂꯤ꯫ ꯁꯔꯀꯥꯔꯒꯤ ꯃꯇꯦꯡ ꯂꯩꯕꯔ?",
+   "query_language": "mni",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 1411.7,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-pmmvy",
+    "in-jssk",
+    "in-jsy"
+   ],
+   "ranked_scores": [
+    0.5217,
+    0.514,
+    0.5135
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": "close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST); like data/examples.json ex-2"
+  },
+  {
+   "query_id": "mni/mni-3",
+   "query_text": "ꯑꯩꯒꯤ ꯏꯃꯥ ꯆꯍꯤ 72 ꯑꯣꯏꯔꯦ, ꯑꯣꯄꯦꯔꯦꯁꯟ ꯇꯧꯒꯗꯕꯅꯤ꯫ ꯑꯍꯜ ꯑꯣꯏꯔꯕ ꯃꯤꯁꯤꯡꯒꯤꯗꯃꯛ ꯍꯦꯜꯊ ꯀꯥꯔꯗ ꯑꯃ ꯂꯩꯕꯔ?",
+   "query_language": "mni",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 3016.5,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-road-accident",
+    "in-blood-bank"
+   ],
+   "ranked_scores": [
+    0.5334,
+    0.4627,
+    0.4465
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  },
+  {
+   "query_id": "mni/mni-4",
+   "query_text": "ꯑꯩꯒꯤ ꯏꯆꯤꯜ ꯇꯤꯕꯤ ꯐꯥꯔꯦ꯫ ꯍꯤꯗꯥꯛ ꯂꯧꯕ ꯑꯃꯁꯨꯡ ꯆꯤꯟꯖꯥꯛꯀꯤ ꯃꯇꯦꯡ ꯀꯗꯥꯏꯗ ꯐꯡꯕ ꯌꯥꯕꯒꯦ?",
+   "query_language": "mni",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 2427.7,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-hiv-helpline",
+    "in-hiv-treatment",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.5548,
+    0.5097,
+    0.5027
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": "close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST); like data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye)"
+  },
+  {
+   "query_id": "mni/mni-5",
+   "query_text": "ꯑꯩꯒꯤ ꯏꯄꯨꯒꯤ ꯃꯤꯠ ꯑꯉꯧꯕ ꯑꯣꯏꯔꯛꯇꯨꯅ ꯐꯖꯅ ꯎꯕ ꯉꯝꯗꯔꯦ꯫ ꯃꯤꯠ ꯑꯣꯄꯦꯔꯦꯁꯟ ꯑꯁꯤ ꯁꯦꯜ ꯄꯤꯗꯅ ꯀꯗꯥꯏꯗ ꯇꯧꯕꯒꯦ?",
+   "query_language": "mni",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-cataract"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 1275.9,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-cataract",
+    "in-pmnrf",
+    "in-organ-helpline"
+   ],
+   "ranked_scores": [
+    0.502,
+    0.4356,
+    0.4348
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": "close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST); like data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes)"
+  },
+  {
+   "query_id": "mni/mni-6",
+   "query_text": "ꯏꯁꯤꯡ ꯏꯆꯥꯎꯒꯤ ꯃꯇꯨꯡꯗ ꯑꯩꯒꯤ ꯂꯧ ꯃꯥꯡꯈꯔꯦ꯫ ꯂꯧꯒꯤ ꯏꯟꯁꯨꯔꯦꯟꯁ ꯁꯦꯜ ꯀꯝꯗꯧꯅ ꯂꯧꯕ ꯌꯥꯕꯒꯦ?",
+   "query_language": "mni",
+   "query_scope": "out",
+   "state": "IN",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 2765.6,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-ran",
+    "in-pmndp",
+    "in-esic"
+   ],
+   "ranked_scores": [
+    0.4558,
+    0.4389,
+    0.424
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  }
+ ]
+}

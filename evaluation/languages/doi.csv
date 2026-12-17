@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+doi-1,"बापू जी दे गुर्दे कम्म नेईं करदे, हफ्ते च त्रै-चार बारी मशीन लानी पौंदी ऐ। साढ़े कोल इन्ने पैसे नेईं न, कोई सरकारी मदद ऐ?",doi,devanagari,in-pmndp,in,IN,"father needs dialysis several times a week, family cannot pay"
+doi-2,"घरै आह्ली दा अगले म्हीने बच्चा होना ऐ। हस्पताल, दुआइयें ते गड्डी दा खर्चा कि'यां चुक्कगे, बड़ी फिकर ऐ",doi,devanagari,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"wife gives birth next month, worried about hospital, medicine and vehicle costs"
+doi-3,मेरी मां 72 ब'रें दी ऐ ते उंदा अप्रेशन होना ऐ। बजुर्गें आस्तै कोई सेहत कार्ड बनदा ऐ केह्?,doi,devanagari,in-pmjay-70plus;in-pmjay,in,IN,"mother aged 72 needs an operation, asks about a health card for old people"
+doi-4,मेरे भ्राऽ गी टीबी निकली ऐ। दुआई कुत्थुआं लैनी ऐ ते खाने-पीने आस्तै बी कोई मदद होंदी ऐ?,doi,devanagari,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"brother has TB, needs medicine and help with food"
+doi-5,"दादा जी गी अक्खीं च धुंध जनेही लब्भदी ऐ, डाक्टर मोतिया आखदे न। एह् अप्रेशन बिना पैसे कुत्थें होंदा ऐ?",doi,devanagari,in-cataract,in,IN,"grandfather's eyes have gone cloudy, where is the operation done free"
+doi-6,बाढ़ च साढ़ी सारी फसल खराब होई गेई। फसल बीमे दे पैसे लैने आस्तै केह् करना पौग?,doi,devanagari,,out,IN,"crop insurance after a flood, not a health need, should be turned away"

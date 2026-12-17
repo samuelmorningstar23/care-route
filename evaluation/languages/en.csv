@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+en-1,Dad has to go for dialysis three days every week and we are running out of money. Any help?,en,latin,in-pmndp,in_scope,IN,"written 20:18 IST, before running"
+en-2,"Baby is due next month. Worried about the hospital bill, medicines and getting a vehicle at night",en,latin,in-jssk;in-jsy;in-pmsma;in-pmmvy,in_scope,IN,"written 20:18 IST, before running"
+en-3,Mum is 72 and the doctor wants to operate. Is there some health card for old people?,en,latin,in-pmjay-70plus;in-pmjay,in_scope,IN,"written 20:18 IST, before running"
+en-4,"My brother has been told he has TB. Where does he get the medicines, and is there any money for food?",en,latin,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in_scope,IN,"written 20:18 IST, before running"
+en-5,Grandpa's eyes have gone milky and he can't read any more. Where do they operate without charging?,en,latin,in-cataract,in_scope,IN,"written 20:18 IST, before running"
+en-6,How do I claim crop insurance after the flood?,en,latin,,out_of_scope,IN,"written 20:18 IST, before running"

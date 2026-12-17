@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+mr-1,"वडिलांच्या दोन्ही किडन्या गेल्यात, आठवड्यातून दोन-तीन वेळा डायलिसिस करावं लागतं. एवढा पैसा आम्ही कुठून आणायचा, काही सरकारी मदत आहे का",mr,devanagari,in-pmndp,in_scope,IN,"father, dialysis several times a week, family cannot pay"
+mr-2,"बायकोची पुढच्या महिन्यात डिलिव्हरी आहे. दवाखाना, गोळ्या-औषधं आणि गाडीभाडं याचा खर्च कसा झेपायचा याची काळजी वाटतेय",mr,devanagari,in-jssk;in-jsy;in-pmsma;in-pmmvy,in_scope,IN,"wife due next month, worried about hospital, medicine and vehicle costs"
+mr-3,आई 72 वर्षांची आहे आणि डॉक्टर ऑपरेशन सांगतायत. म्हाताऱ्या माणसांसाठी कुठलं आरोग्य कार्ड निघतं का,mr,devanagari,in-pmjay-70plus;in-pmjay,in_scope,IN,"mother aged 72 needs an operation, asks about a health card for old people"
+mr-4,भावाला टीबी झालाय. त्याच्या गोळ्यांचं काय करायचं आणि खाण्यापिण्यासाठी कुठून मदत मिळते,mr,devanagari,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in_scope,IN,"brother has TB, needs medicine and help with food"
+mr-5,"आजोबांच्या डोळ्यांवर पांढरा पडदा आलाय, सगळं धूसर दिसतं. याचं ऑपरेशन फुकट कुठे करून मिळेल",mr,devanagari,in-cataract,in_scope,IN,"grandfather's eyes have gone cloudy, where is the operation free"
+mr-6,पुरात शेतातलं सगळं पीक गेलं. पीक विम्याचे पैसे हातात कसे मिळवायचे,mr,devanagari,,out_of_scope,IN,"crop insurance after flood, not a health need, should be turned away"

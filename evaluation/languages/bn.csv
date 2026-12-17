@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+bn-1,"বাবার এখন সপ্তাহে তিন-চার বার ডায়ালিসিস করাতে হচ্ছে, এত টাকা আমাদের নেই, সরকারি কোনো ব্যবস্থা আছে কি?",bn,bengali,in-pmndp,in,IN,"dialysis several times a week, family cannot pay"
+bn-2,"বউয়ের সামনের মাসে ডেলিভারি, হাসপাতাল ওষুধ আর গাড়ি ভাড়া মিলিয়ে কত খরচ হবে ভেবে ঘুম আসছে না, কোনো সাহায্য পাওয়া যায়?",bn,bengali,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"birth next month, worried about hospital, medicine and vehicle costs"
+bn-3,"মায়ের বয়স 72, ডাক্তার অপারেশন করাতে বলেছে। বুড়ো মানুষদের জন্য কোনো হেলথ কার্ড হয় কি?",bn,bengali,in-pmjay-70plus;in-pmjay,in,IN,"mother aged 72 needs an operation, health card for old people"
+bn-4,"দাদার টিবি ধরা পড়েছে, ওষুধ কোথা থেকে পাব আর খাওয়াদাওয়ার খরচে কিছু সাহায্য মেলে কি না জানতে চাই",bn,bengali,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"brother has TB, needs medicine and help with food"
+bn-5,"দাদুর চোখ দুটো ঘোলাটে হয়ে গেছে, কিছুই পরিষ্কার দেখে না। কোথায় গেলে ফ্রিতে অপারেশন করে দেবে?",bn,bengali,in-cataract,in,IN,"grandfather's eyes cloudy, where is the operation done free"
+bn-6,"বন্যায় জমির ধান সব পচে গেছে, ফসল বিমার টাকা কীভাবে তুলব?",bn,bengali,,out,IN,"crop insurance after flood, not a health question"

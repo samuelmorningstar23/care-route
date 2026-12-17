@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+ks-1,میانِس مولس چھُ ہفتس منٛز زٕ ترٛےٚ لٹہٕ ڈایالِسِس کرُن پیوان، اَسہِ نِش چھُنہٕ اَتھ خٲطرٕ پونسہٕ، کیا کرو؟,ks,perso-arabic,in-pmndp,in_scope,IN,"father needs dialysis several times a week, family cannot pay"
+ks-2,میٲنۍ آشنۍ ہٕنٛز ڈلیوری چھےٚ یِنہٕ وٲلِس رؠتس، ہسپتالُک، دوائیٚن ہُند تہٕ گاڑِ ہُند خرچہٕ کتہِ پیٹھٕ اَنو، کانٛہہ سرکٲری مدد چھا؟,ks,perso-arabic,in-jssk;in-jsy;in-pmsma;in-pmmvy,in_scope,IN,"wife gives birth next month, hospital, medicine and vehicle costs"
+ks-3,ماجہِ ہٕنٛز عُمر چھےٚ 72 ؤری تہٕ ڈاکٹرو وُن آپریشن کرُن، بُزرگن خٲطرٕ چھا کانٛہہ ہیلتھ کارڈ؟,ks,perso-arabic,in-pmjay-70plus;in-pmjay,in_scope,IN,"mother aged 72 needs an operation, health card for old people"
+ks-4,میانِس بایس چھُ ٹی بی گوٚمُت، دوائیٚن ہٕنٛز تہٕ کھیٚنس چیٚنس خٲطرٕ چھےٚ مدد ضروٗری، کتہِ گژھو؟,ks,perso-arabic,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in_scope,IN,"brother has TB, needs medicine and food help"
+ks-5,بُڈِس ببس چھُ اَچھن جالہٕ آمُت، صاف چھُنہٕ کینٛہہ وُچھان، مُفت آپریشن کتہِ چھُ گژھان؟,ks,perso-arabic,in-cataract,in_scope,IN,"grandfather's eyes cloudy, where is free operation"
+ks-6,سیلابس منٛز گٔیہِ سٲنۍ فصل تباہ، فصلٕچ بیمہٕ رقم کِتھہٕ پٲٹھۍ مِلہِ؟,ks,perso-arabic,,out_of_scope,IN,"crop insurance after flood, not health"

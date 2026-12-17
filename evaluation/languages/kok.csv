@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+kok-1,"बापायक सुमानांत तीन-चार फावट मशिनार रगत धुवंक व्हरचें पडटा, डायलिसिसाचो खर्च आमकां झेपना. कोणाकडेन मजत मागूं?",kok,devanagari,in-pmndp,in_scope,IN,"father needs dialysis several times a week, family cannot pay"
+kok-2,"बायलेक फुडल्या म्हयन्यांत भुरगें जातलें. हॉस्पिटलाचें बील, वखदां आनी गाडयेचे पयशे कशे जमोवचे हाची भिरांत दिसता",kok,devanagari,in-jssk;in-jsy;in-pmsma;in-pmmvy,in_scope,IN,"wife gives birth next month, worried about hospital, medicine and vehicle costs"
+kok-3,"आवयक 72 वर्सां जालीं, तिचें ऑपरेशन करचें पडटलें. जाण्ट्यांक खंयचें तरी भलायकेचें कार्ड मेळटा काय?",kok,devanagari,in-pmjay-70plus;in-pmjay,in_scope,IN,"mother aged 72 needs an operation, health card for old people"
+kok-4,म्हज्या भावाक टीबी जाला. ताच्या वखदांक आनी खावपा जेवपाक कांय आदार आसा काय?,kok,devanagari,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in_scope,IN,"brother has TB, needs medicine and help with food"
+kok-5,"आज्याचे दोळे धुसूर जाल्यात, कांयच नितळ दिसना. पयशे भरिनासतना ऑपरेशन खंय करून मेळटा?",kok,devanagari,in-cataract,in_scope,IN,"grandfather's eyes have gone cloudy, where is the operation done free"
+kok-6,हुंवारान आमचें शेत बुडलें. पिकाच्या विम्याचे पयशे हातांत कशे मेळटले?,kok,devanagari,,out_of_scope,IN,"crop insurance after flood, not a health need"

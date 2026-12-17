@@ -1,0 +1,236 @@
+{
+ "group": "ta",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "ta/ta-1",
+   "query_text": "எங்க அப்பாவுக்கு வாரத்துக்கு ரெண்டு மூணு தடவை டயாலிசிஸ் பண்ணணும்னு சொல்லிட்டாங்க. ஒவ்வொரு தடவையும் காசு கட்ட எங்களால முடியல, என்ன பண்றது",
+   "query_language": "ta",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmndp"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2173.9,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmndp",
+    "in-ran"
+   ],
+   "ranked_ids": [
+    "in-pmndp",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.6302,
+    0.5711
+   ],
+   "need": "dialysis",
+   "route_ids": [
+    "in-ran",
+    "in-pmndp",
+    "in-ran",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST); like practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8"
+  },
+  {
+   "query_id": "ta/ta-2",
+   "query_text": "என் மனைவிக்கு அடுத்த மாசம் டெலிவரி. ஆஸ்பத்திரி செலவு, மருந்து, வண்டி வாடகை எல்லாம் நினைச்சா பயமா இருக்கு. கவர்மெண்ட்ல ஏதாவது உதவி கிடைக்குமா",
+   "query_language": "ta",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 3145.2,
+   "turned_away": false,
+   "returned_ids": [
+    "in-jssk",
+    "in-pmmvy",
+    "in-jsy",
+    "in-pmsma",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-jssk",
+    "in-pmmvy",
+    "in-jsy",
+    "in-pmsma",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6279,
+    0.6248,
+    0.6219,
+    0.6214,
+    0.6128
+   ],
+   "need": "pregnancy",
+   "route_ids": [
+    "in-jssk",
+    "in-pmmvy",
+    "in-pmsma",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST); like data/examples.json ex-2"
+  },
+  {
+   "query_id": "ta/ta-3",
+   "query_text": "அம்மாவுக்கு 72 வயசு ஆகுது, ஆபரேஷன் பண்ணணும்னு டாக்டர் சொல்றாரு. வயசானவங்களுக்குன்னு ஏதாவது ஹெல்த் கார்டு இருக்கா",
+   "query_language": "ta",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1433.9,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus",
+    "in-ran",
+    "in-pmjay",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-ran",
+    "in-pmjay",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6727,
+    0.6162,
+    0.615,
+    0.5624
+   ],
+   "need": "heart",
+   "route_ids": [
+    "in-ran",
+    "in-pmjay",
+    "in-pmjay-hospitals",
+    "in-pmjay-documents",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "ta/ta-4",
+   "query_text": "என் தம்பிக்கு டிபி வந்திருக்கு. மாத்திரை வாங்கவும் நல்ல சாப்பாடு கொடுக்கவும் கஷ்டமா இருக்கு, யார்கிட்ட உதவி கேக்கலாம்",
+   "query_language": "ta",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1451.6,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-helpline",
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-tb-helpline",
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6107,
+    0.6037,
+    0.5984,
+    0.5598
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "not_held_out": "close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST); like data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye)"
+  },
+  {
+   "query_id": "ta/ta-5",
+   "query_text": "தாத்தாவுக்கு ரெண்டு கண்ணும் வெள்ளையா மங்கலா ஆயிடுச்சு, சரியா பார்க்க முடியல. ஃப்ரீயா கண் ஆபரேஷன் எங்க பண்ணுவாங்க",
+   "query_language": "ta",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-cataract"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2079.7,
+   "turned_away": false,
+   "returned_ids": [
+    "in-cataract"
+   ],
+   "ranked_ids": [
+    "in-cataract"
+   ],
+   "ranked_scores": [
+    0.6216
+   ],
+   "need": "eyes",
+   "route_ids": [
+    "in-cataract",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST); like data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes)"
+  },
+  {
+   "query_id": "ta/ta-6",
+   "query_text": "வெள்ளத்துல வயல் எல்லாம் மூழ்கி பயிர் நாசமாயிடுச்சு. பயிர் இன்சூரன்ஸ் பணம் எப்படி வாங்குறது",
+   "query_language": "ta",
+   "query_scope": "out",
+   "state": "IN",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 1514.6,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-road-accident",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.5328,
+    0.4833,
+    0.4783
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  }
+ ]
+}

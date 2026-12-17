@@ -1,0 +1,239 @@
+{
+ "group": "brx",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "brx/brx-1",
+   "query_text": "आंनि आफानि हप्ताआव खेबथाम खेबब्रै डायलिसिस खालामनो नांगौ, जोंआ बेनि रां होनो हाया, सोर हेफाजाब होगोन",
+   "query_language": "brx",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmndp"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2461.7,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg",
+    "in-pmnrf"
+   ],
+   "ranked_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg",
+    "in-pmnrf"
+   ],
+   "ranked_scores": [
+    0.6906,
+    0.5996,
+    0.5973,
+    0.5671
+   ],
+   "need": "dialysis",
+   "route_ids": [
+    "in-ran",
+    "in-pmndp",
+    "in-ran",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST); like practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8"
+  },
+  {
+   "query_id": "brx/brx-2",
+   "query_text": "आंनि हिनजावआ उननि दानाव गथ' जोनोम होगोन। हस्पिताल, दावाय आरो गाड़ि भारानि खरसा माखै जागोन, गोसो जोबोद गिनायो",
+   "query_language": "brx",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2119.4,
+   "turned_away": false,
+   "returned_ids": [
+    "in-jsy",
+    "in-jssk",
+    "in-pmmvy",
+    "in-pmsma",
+    "in-ran"
+   ],
+   "ranked_ids": [
+    "in-jsy",
+    "in-jssk",
+    "in-pmmvy",
+    "in-pmsma",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.6589,
+    0.6538,
+    0.6473,
+    0.6434,
+    0.5642
+   ],
+   "need": "pregnancy",
+   "route_ids": [
+    "in-jsy",
+    "in-jssk",
+    "in-pmsma",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST); like data/examples.json ex-2"
+  },
+  {
+   "query_id": "brx/brx-3",
+   "query_text": "आंनि आयैनि बैसो 72, बिनि अपारेसन खालामनांगौ। बैसो जानाय मानसिफोरनि थाखाय स्वास्थ्यनि कार्ड बादि जेबो दंना",
+   "query_language": "brx",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1957.4,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus",
+    "in-udid",
+    "in-pmjay",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-udid",
+    "in-pmjay",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6989,
+    0.5955,
+    0.5779,
+    0.5715,
+    0.5683
+   ],
+   "need": "disability",
+   "route_ids": [
+    "in-udid",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "brx/brx-4",
+   "query_text": "आंनि आदानि टिबि जादों। बिनि दावाय आरो जानाय-लोंनायनि थाखाय बबेयाव हेफाजाब नागिरनो",
+   "query_language": "brx",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2551.9,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-helpline",
+    "in-tb-nutrition",
+    "in-tb-treatment"
+   ],
+   "ranked_ids": [
+    "in-tb-helpline",
+    "in-tb-nutrition",
+    "in-tb-treatment"
+   ],
+   "ranked_scores": [
+    0.6088,
+    0.5818,
+    0.5805
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "not_held_out": "close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST); like data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye)"
+  },
+  {
+   "query_id": "brx/brx-5",
+   "query_text": "आंनि बोरायनि मेगनआ धुवां बादि जादों, मोजाङै नुनो हाया। बबेयाव बेसेन गैयै अपारेसन खालामो",
+   "query_language": "brx",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-cataract"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1474.8,
+   "turned_away": false,
+   "returned_ids": [
+    "in-cataract"
+   ],
+   "ranked_ids": [
+    "in-cataract"
+   ],
+   "ranked_scores": [
+    0.6921
+   ],
+   "need": "eyes",
+   "route_ids": [
+    "in-cataract",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST); like data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes)"
+  },
+  {
+   "query_id": "brx/brx-6",
+   "query_text": "बानाया आंनि आबाद गासै नष्ट खालामदों, आबादनि बिमानि रां माबोरै मोननो हागौ",
+   "query_language": "brx",
+   "query_scope": "out",
+   "state": "IN",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 1232.3,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-hmdg",
+    "in-ran",
+    "in-udid"
+   ],
+   "ranked_scores": [
+    0.4887,
+    0.4773,
+    0.4753
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+gu-1,"પપ્પાને અઠવાડિયે બે-ત્રણ વાર ડાયાલિસિસ કરાવવું પડે છે, ઘરમાં હવે એટલા પૈસા રહ્યા નથી. કોઈ સરકારી મદદ ખરી?",gu,gujarati,in-pmndp,in,IN,"father on dialysis several times a week, family cannot pay"
+gu-2,"વાઇફની સુવાવડ આવતા મહિને છે. દવાખાનું, દવાઓ ને ગાડીભાડું બધું મળીને બહુ ખર્ચ થશે, અમારે શું કરવું?",gu,gujarati,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"wife due next month, worried about hospital, medicine and vehicle costs"
+gu-3,"મારી મમ્મી 72 વર્ષની છે, ડૉક્ટરે ઓપરેશનનું કહ્યું છે. મોટી ઉંમરના લોકો માટે કોઈ હેલ્થ કાર્ડ નીકળે છે?",gu,gujarati,in-pmjay-70plus;in-pmjay,in,IN,"mother aged 72 needs an operation, asks about a health card for old people"
+gu-4,"મારા ભાઈને ટીબી થયો છે. દવા ચાલુ કરવાની છે ને ઘરમાં ખાવા-પીવાનો ખર્ચ પણ માંડ નીકળે છે, કંઈ મદદ મળે?",gu,gujarati,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"brother has TB, needs medicine and help with food"
+gu-5,"દાદાને આંખે બધું ઝાંખું દેખાય છે, આંખમાં સફેદ પડદા જેવું આવી ગયું છે. મફતમાં ઓપરેશન ક્યાં કરાવાય?",gu,gujarati,in-cataract,in,IN,"grandfather's eyes have gone cloudy, asks where the operation is free"
+gu-6,પૂરમાં ખેતરનો આખો પાક ધોવાઈ ગયો. પાક વીમાના પૈસા લેવા ક્યાં અરજી કરવી?,gu,gujarati,,out,IN,"crop insurance after flood, not a health need"

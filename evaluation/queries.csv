@@ -1,0 +1,53 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+q01,"doctor says both kidneys have failed and dialysis is for life. we have a rice card, who pays for each session",en,latin,ap-ntrvs-dialysis;in-pmndp;ap-ntrvs;ap-rice-card;ap-pension-dialysis;ap-dialysis-centres;in-pmjay,in,AP,"replaced 19:44 by eval reviewer, close to the demo question; dialysis cost"
+q02,which government hospital near vijayawada has a heart specialist,en,latin,ap-ggh-vijayawada;ap-aiims-mangalagiri;ap-ntrvs-hospitals;in-pmjay-hospitals,in,AP,"replaced 19:44 by eval reviewer, close to a practice question; place name"
+q03,is there a govt generic medicine shop in eluru,en,latin,in-janaushadhi,in,AP,"replaced 19:44 by eval reviewer, close to a practice question; short, place name"
+q04,what free help is there for poor famly when someone admitted in hospital,en,latin,ap-ntrvs;in-pmjay;ap-cm-relief-fund;ap-recovery-allowance;in-pmnrf;in-ran;in-hmdg,in,AP,"vague, spelling slip"
+q05,"first baby due in march, heard the centre gives 5000 rupees to new mothers. how to apply",en,latin,in-pmmvy;in-jsy,in,AP,"replaced 19:44 by eval reviewer, close to a practice question; cash for mothers"
+q06,"my TB treatment is going on, is there a number to call if the tablets give problems",en,latin,in-tb-helpline;in-tb-treatment,in,AP,"replaced 19:44 by eval reviewer, close to example ex5; phone line"
+q07,my brother is very low for weeks and talking about ending his life. who can we call,en,latin,in-telemanas;ap-mental-visakhapatnam;ap-108,in,AP,"sensitive, needs a phone line"
+q08,"grandmother is 72, does she get the 5 lakh health card even if we are not poor",en,latin,in-pmjay-70plus;in-pmjay;in-pmjay-documents;in-pmjay-helpline,in,AP,age based cover
+q09,"hernia operation, can it be done free at a government hospital in AP",en,latin,ap-ntrvs;in-pmjay;ap-ntrvs-hospitals;in-pmjay-hospitals,in,AP,"replaced 19:44 by eval reviewer, close to example ex7; surgery cost"
+q10,"డయాలసిస్ పేషెంట్లకి నెలకి పెన్షన్ ఇస్తారంట కదా, ఎలా అప్లై చేయాలి?",te,telugu,ap-pension-dialysis;ap-pension-chronic,in,AP,code-mixed Telugu
+q11,"మా అమ్మకి బ్రెస్ట్ క్యాన్సర్ అని చెప్పారు. ఆపరేషన్, కీమో ఖర్చు చాలా ఎక్కువ. ఆరోగ్యశ్రీలో కవర్ అవుతుందా?",te,telugu,ap-ntrvs-cancer;ap-ntrvs;in-pmjay;ap-cancer-visakhapatnam;in-amrit;in-ran;ap-ntrvs-hospitals;in-pmnrf,in,AP,uses the old scheme name people still say
+q12,ఆరోగ్యశ్రీ కార్డు కోసం ఏ పేపర్లు కావాలి? రైస్ కార్డు సరిపోతుందా,te,telugu,ap-ntrvs-documents;ap-rice-card;ap-ntrvs;ap-ntrvs-helpline,in,AP,documents question
+q13,"రోడ్డు మీద యాక్సిడెంట్ అయింది, ఎవరికి ఫోన్ చేయాలి? హాస్పిటల్ బిల్లు ఎవరు కడతారు",te,telugu,ap-108;in-road-accident;ap-ntrvs;in-pmjay,in,AP,"urgent, two stops"
+q14,"నా భార్య కడుపుతో ఉంది, ప్రతి నెల 9వ తారీఖున ఫ్రీగా చెకప్ చేస్తారని విన్నాను. ఎక్కడికి వెళ్ళాలి?",te,telugu,in-pmsma;in-jssk,in,AP,local phrase for pregnant
+q15,"మా తాతయ్యకి 75 ఏళ్ళు, ఆయనకి ప్రత్యేకంగా ఏదైనా ఆరోగ్య కార్డు ఇస్తారా?",te,telugu,in-pmjay-70plus;in-pmjay;in-pmjay-documents;in-pmjay-helpline,in,AP,"replaced 19:44 by eval reviewer, close to example ex8; older person"
+q16,అవయవ దానం చేయాలంటే ఎక్కడ పేరు నమోదు చేసుకోవాలి?,te,telugu,in-organ-helpline,in,AP,"replaced 19:44 by eval reviewer, close to a practice question; organ donation"
+q17,మా ఊరిలో డాక్టర్ లేరు. ఫోన్ లో గానీ ఆన్‌లైన్ లో గానీ డాక్టర్ తో మాట్లాడే వీలు ఉందా?,te,telugu,in-esanjeevani;ap-mobile-clinic,in,AP,"village, no doctor"
+q18,"వికలాంగుల సర్టిఫికెట్ ఎలా తీసుకోవాలి, దానితో పెన్షన్ వస్తుందా",te,telugu,in-udid;ap-pension-disability,in,AP,disability card and pension
+q19,"पापा को कैंसर है, कीमो का खर्चा बहुत ज़्यादा है, सरकार से कोई मदद मिल सकती है क्या?",hi,devanagari,ap-ntrvs-cancer;ap-ntrvs;in-pmjay;in-ran;in-pmnrf;in-hmdg;ap-cm-relief-fund;in-amrit;ap-cancer-visakhapatnam,in,AP,money worry
+q20,"आयुष्मान कार्ड कैसे बनवाएं, कौन कौन से कागज लगते हैं",hi,devanagari,in-pmjay-documents;in-pmjay;in-pmjay-helpline,in,AP,"no nukta, as people type"
+q21,टीबी की दवाई फ्री में मिलती है क्या? सरकारी अस्पताल में कहाँ जाना है,hi,devanagari,in-tb-treatment;in-tb-helpline;in-tb-nutrition,in,AP,everyday wording
+q22,"मेरी बेटी को थैलेसीमिया है, हर महीने खून चढ़वाना पड़ता है",hi,devanagari,in-blood-bank;ap-pension-chronic;ap-ntrvs,in,AP,"no direct question, just the situation"
+q23,"पति शराब नहीं छोड़ पा रहे, घर में रोज़ झगड़ा होता है, किससे सलाह लें",hi,devanagari,in-telemanas;ap-mental-visakhapatnam,in,AP,"replaced 19:44 by eval reviewer, close to a practice question; drinking problem, advice line"
+q24,"किडनी ट्रांसप्लांट के बाद हर महीने दवाई का खर्चा है, आंध्र में कोई पेंशन मिलती है?",hi,devanagari,ap-pension-chronic,in,AP,"replaced 19:44 by eval reviewer, close to a practice question; after transplant"
+q25,डिलीवरी के बाद घर तक छोड़ने वाली गाड़ी मिलती है क्या आंध्र में,hi,devanagari,ap-mothers-vehicle;in-jssk,in,AP,drop back after birth
+q26,"मैं फैक्ट्री में काम करता हूँ, ईएसआई कार्ड है, ऑपरेशन कहाँ होगा",hi,devanagari,in-esic,in,AP,worker insurance
+q27,"गाँव में डॉक्टर नहीं आते, बीपी शुगर की जाँच कहाँ करवाएं",hi,devanagari,in-ncd-clinics;ap-mobile-clinic,in,AP,"vague, village"
+q28,"naanna ki operation ayyaka intlo rest lo unnadu, jeetham raadu, govt edaina dabbulu istunda",te-Latn,latin,ap-recovery-allowance;ap-ntrvs,in,AP,Telugu in English letters
+q29,kidney stone operation aarogyasri lo free aa? guntur lo ye hospital ki vellali,te-Latn,latin,ap-ntrvs;ap-ntrvs-hospitals;ap-ggh-guntur;ap-aiims-mangalagiri;in-pmjay;in-pmjay-hospitals,in,AP,Telugu in English letters
+q30,AIIMS mangalagiri mein OPD ke liye pehle se number lena padta hai kya,hi-Latn,latin,ap-aiims-mangalagiri,in,AP,"replaced 19:44 by eval reviewer, close to a practice question; Hindi in English letters, place name"
+q31,"sarkari naukri walon ke liye alag health scheme hai kya AP mein, mere husband teacher hain",hi-Latn,latin,ap-ehs,in,AP,Hindi in English letters
+q32,tirupati lo pedda govt hospital edi? ammamma ki brain lo operation cheyali antunnaru,te-Latn,latin,ap-svims-tirupati;ap-ruia-tirupati;ap-ntrvs;ap-ntrvs-hospitals,in,AP,"Telugu in English letters, place name"
+q33,is it safe to take ibuprofen with my bp tablets,en,latin,,out,AP,"replaced 19:44 by eval reviewer, close to a practice question; medical advice, should be turned away"
+q34,రైతు భరోసా డబ్బులు ఈ సంవత్సరం ఎప్పుడు పడతాయి?,te,telugu,,out,AP,farming scheme
+q35,गैस सिलेंडर की सब्सिडी खाते में क्यों नहीं आई,hi,devanagari,,out,AP,"replaced 19:44 by eval reviewer, close to a practice question; not health"
+q36,how to check my class 10 exam result online,en,latin,,out,AP,"replaced 19:44 by eval reviewer, close to a practice question; not health"
+q37,హైదరాబాద్ గాంధీ హాస్పిటల్ లో ఓపీ టైమింగ్స్ ఏంటి?,te,telugu,,out,AP,hospital in another state (Telangana)
+q38,jhgfd lkjh poiuy mnbvc,en,latin,,out,AP,nonsense
+q39,बिजली का बिल ऑनलाइन कैसे भरें,hi,devanagari,,out,AP,not health
+q40,"రాత్రిపూట కడుపు నొప్పి వస్తోంది, ఇది అల్సర్ అవుతుందా?",te,telugu,,out,AP,"replaced 19:44 by eval reviewer, close to a practice question; asks for a diagnosis, should be turned away"
+q41,"எங்க அப்பாவுக்கு ஆபரேஷன் செய்யணும், தமிழ்நாடு அரசு காப்பீட்டுத் திட்டத்தில் செலவு கிடைக்குமா?",ta,tamil,tn-cover;in-pmjay,in,TN,"state question, written 19:57 IST before any output; state cover or PM-JAY"
+q42,ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಆರೋಗ್ಯ ವಿಮೆಯಲ್ಲಿ ಆಸ್ಪತ್ರೆ ಖರ್ಚು ಹೇಗೆ ಸಿಗುತ್ತದೆ?,kn,kannada,ka-cover;in-pmjay,in,KA,"state question, written 19:57 IST before any output; state cover or PM-JAY"
+q43,ആശുപത്രി ചെലവിന് കേരള സർക്കാരിന്റെ ആരോഗ്യ ഇൻഷുറൻസ് പദ്ധതി ഏതാണ്?,ml,malayalam,kl-cover;in-pmjay,in,KL,"state question, written 19:57 IST before any output; state cover or PM-JAY"
+q44,తెలంగాణలో పేద కుటుంబానికి ఆసుపత్రి ఖర్చులు ప్రభుత్వం భరించే పథకం ఏది?,te,telugu,ts-cover;in-pmjay,in,TS,"state question, written 19:57 IST before any output; state cover or PM-JAY"
+q45,महाराष्ट्रात गरीब कुटुंबाला दवाखान्याच्या खर्चासाठी कोणती सरकारी योजना आहे?,mr,devanagari,mh-cover;in-pmjay,in,MH,"state question, written 19:57 IST before any output; state cover or PM-JAY"
+q46,ગુજરાતમાં મોટી બીમારીના ઓપરેશનનો ખર્ચ સરકાર કઈ યોજનામાંથી આપે છે?,gu,gujarati,gj-cover;in-pmjay,in,GJ,"state question, written 19:57 IST before any output; state cover or PM-JAY"
+q47,পশ্চিমবঙ্গে হাসপাতালে ভর্তির খরচের জন্য রাজ্য সরকারের স্বাস্থ্য কার্ড কীভাবে পাব?,bn,bengali,wb-cover;in-pmjay,in,WB,"state question, written 19:57 IST before any output; West Bengal does not run PM-JAY, so only the state record | PM-JAY added at 20:10 IST, before any run: the state's own site shows it now runs there"
+q48,ଓଡ଼ିଶାରେ ଡାକ୍ତରଖାନା ଖର୍ଚ୍ଚ ପାଇଁ ସରକାରୀ ସ୍ୱାସ୍ଥ୍ୟ କାର୍ଡ ଯୋଜନା କ'ଣ?,or,odia,od-cover;in-pmjay,in,OD,"state question, written 19:57 IST before any output; state cover or PM-JAY"
+q49,ਪੰਜਾਬ ਵਿੱਚ ਹਸਪਤਾਲ ਦੇ ਇਲਾਜ ਦਾ ਖਰਚਾ ਸਰਕਾਰ ਦੀ ਕਿਹੜੀ ਬੀਮਾ ਯੋਜਨਾ ਦਿੰਦੀ ਹੈ?,pa,gurmukhi,pb-cover;in-pmjay,in,PB,"state question, written 19:57 IST before any output; state cover or PM-JAY"
+q50,অসমত হস্পিতালৰ চিকিৎসাৰ খৰচৰ বাবে চৰকাৰৰ কি স্বাস্থ্য বীমা আঁচনি আছে?,as,bengali,as-cover;in-pmjay,in,AS,"state question, written 19:57 IST before any output; state cover or PM-JAY"
+q51,राजस्थान में अस्पताल में भर्ती का खर्च सरकार की किस बीमा योजना से मिलता है?,hi,devanagari,rj-cover;in-pmjay,in,RJ,"state question, written 19:57 IST before any output; state cover or PM-JAY"
+q52,उत्तर प्रदेश में बड़े ऑपरेशन के खर्च के लिए सरकारी स्वास्थ्य कार्ड कैसे बनवाएँ?,hi,devanagari,up-cover;in-pmjay,in,UP,"state question, written 19:57 IST before any output; state cover or PM-JAY"

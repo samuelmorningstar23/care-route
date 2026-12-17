@@ -1,0 +1,542 @@
+[
+ {
+  "id": "fx-dialysis-pay",
+  "stop": "pay",
+  "record_type": "scheme",
+  "scheme_name": "FIXTURE scheme",
+  "state": "AP",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "dialysis",
+   "kidney"
+  ],
+  "service_tags": [
+   "dialysis"
+  ],
+  "title": {
+   "en": "FIXTURE dialysis cost cover",
+   "te": "FIXTURE FIXTURE dialysis cost cover",
+   "hi": "FIXTURE FIXTURE dialysis cost cover"
+  },
+  "summary": {
+   "en": "FIXTURE record for backend tests only.",
+   "te": "FIXTURE FIXTURE record for backend tests only.",
+   "hi": "FIXTURE FIXTURE record for backend tests only."
+  },
+  "gives": {
+   "en": "",
+   "te": "FIXTURE ",
+   "hi": "FIXTURE "
+  },
+  "who": {
+   "en": "Meant for test runs only",
+   "te": "FIXTURE Meant for test runs only",
+   "hi": "FIXTURE Meant for test runs only"
+  },
+  "steps": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "carry": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Not a real record.",
+   "te": "FIXTURE Not a real record.",
+   "hi": "FIXTURE Not a real record."
+  },
+  "contact": {
+   "phone": null,
+   "url": null
+  },
+  "source": {
+   "name": "FIXTURE",
+   "url": "https://fixture.invalid/page",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "fx-dialysis-docs",
+   "fx-kidney-helpline"
+  ],
+  "translation_status": {
+   "te": "drafted",
+   "hi": "drafted"
+  }
+ },
+ {
+  "id": "fx-dialysis-go",
+  "stop": "go",
+  "record_type": "service",
+  "scheme_name": "FIXTURE scheme",
+  "state": "IN",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "dialysis"
+  ],
+  "service_tags": [
+   "haemodialysis"
+  ],
+  "title": {
+   "en": "FIXTURE dialysis centre service",
+   "te": "FIXTURE FIXTURE dialysis centre service",
+   "hi": "FIXTURE FIXTURE dialysis centre service"
+  },
+  "summary": {
+   "en": "FIXTURE record for backend tests only.",
+   "te": "FIXTURE FIXTURE record for backend tests only.",
+   "hi": "FIXTURE FIXTURE record for backend tests only."
+  },
+  "gives": {
+   "en": "",
+   "te": "FIXTURE ",
+   "hi": "FIXTURE "
+  },
+  "who": {
+   "en": "Meant for test runs only",
+   "te": "FIXTURE Meant for test runs only",
+   "hi": "FIXTURE Meant for test runs only"
+  },
+  "steps": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "carry": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Not a real record.",
+   "te": "FIXTURE Not a real record.",
+   "hi": "FIXTURE Not a real record."
+  },
+  "contact": {
+   "phone": null,
+   "url": null
+  },
+  "source": {
+   "name": "FIXTURE",
+   "url": "https://fixture.invalid/page",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [],
+  "translation_status": {
+   "te": "drafted",
+   "hi": "drafted"
+  }
+ },
+ {
+  "id": "fx-dialysis-go-guntur",
+  "stop": "go",
+  "record_type": "facility",
+  "scheme_name": "FIXTURE scheme",
+  "state": "AP",
+  "districts": [
+   "Guntur"
+  ],
+  "needs": [
+   "dialysis"
+  ],
+  "service_tags": [
+   "district hospital"
+  ],
+  "title": {
+   "en": "FIXTURE Guntur dialysis unit",
+   "te": "FIXTURE FIXTURE Guntur dialysis unit",
+   "hi": "FIXTURE FIXTURE Guntur dialysis unit"
+  },
+  "summary": {
+   "en": "FIXTURE record for backend tests only.",
+   "te": "FIXTURE FIXTURE record for backend tests only.",
+   "hi": "FIXTURE FIXTURE record for backend tests only."
+  },
+  "gives": {
+   "en": "",
+   "te": "FIXTURE ",
+   "hi": "FIXTURE "
+  },
+  "who": {
+   "en": "Meant for test runs only",
+   "te": "FIXTURE Meant for test runs only",
+   "hi": "FIXTURE Meant for test runs only"
+  },
+  "steps": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "carry": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Not a real record.",
+   "te": "FIXTURE Not a real record.",
+   "hi": "FIXTURE Not a real record."
+  },
+  "contact": {
+   "phone": null,
+   "url": null
+  },
+  "source": {
+   "name": "FIXTURE",
+   "url": "https://fixture.invalid/page",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [],
+  "translation_status": {
+   "te": "drafted",
+   "hi": "drafted"
+  }
+ },
+ {
+  "id": "fx-dialysis-docs",
+  "stop": "carry",
+  "record_type": "documents",
+  "scheme_name": "FIXTURE scheme",
+  "state": "AP",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "kidney"
+  ],
+  "service_tags": [
+   "documents"
+  ],
+  "title": {
+   "en": "FIXTURE documents to carry",
+   "te": "FIXTURE FIXTURE documents to carry",
+   "hi": "FIXTURE FIXTURE documents to carry"
+  },
+  "summary": {
+   "en": "FIXTURE record for backend tests only.",
+   "te": "FIXTURE FIXTURE record for backend tests only.",
+   "hi": "FIXTURE FIXTURE record for backend tests only."
+  },
+  "gives": {
+   "en": "",
+   "te": "FIXTURE ",
+   "hi": "FIXTURE "
+  },
+  "who": {
+   "en": "Meant for test runs only",
+   "te": "FIXTURE Meant for test runs only",
+   "hi": "FIXTURE Meant for test runs only"
+  },
+  "steps": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "carry": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Not a real record.",
+   "te": "FIXTURE Not a real record.",
+   "hi": "FIXTURE Not a real record."
+  },
+  "contact": {
+   "phone": null,
+   "url": null
+  },
+  "source": {
+   "name": "FIXTURE",
+   "url": "https://fixture.invalid/page",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [],
+  "translation_status": {
+   "te": "drafted",
+   "hi": "drafted"
+  }
+ },
+ {
+  "id": "fx-kidney-helpline",
+  "stop": "call",
+  "record_type": "helpline",
+  "scheme_name": "FIXTURE scheme",
+  "state": "AP",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "kidney"
+  ],
+  "service_tags": [
+   "helpline"
+  ],
+  "title": {
+   "en": "FIXTURE kidney helpline",
+   "te": "FIXTURE FIXTURE kidney helpline",
+   "hi": "FIXTURE FIXTURE kidney helpline"
+  },
+  "summary": {
+   "en": "FIXTURE record for backend tests only.",
+   "te": "FIXTURE FIXTURE record for backend tests only.",
+   "hi": "FIXTURE FIXTURE record for backend tests only."
+  },
+  "gives": {
+   "en": "",
+   "te": "FIXTURE ",
+   "hi": "FIXTURE "
+  },
+  "who": {
+   "en": "Meant for test runs only",
+   "te": "FIXTURE Meant for test runs only",
+   "hi": "FIXTURE Meant for test runs only"
+  },
+  "steps": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "carry": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Not a real record.",
+   "te": "FIXTURE Not a real record.",
+   "hi": "FIXTURE Not a real record."
+  },
+  "contact": {
+   "phone": null,
+   "url": null
+  },
+  "source": {
+   "name": "FIXTURE",
+   "url": "https://fixture.invalid/page",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [],
+  "translation_status": {
+   "te": "drafted",
+   "hi": "drafted"
+  }
+ },
+ {
+  "id": "fx-heart-pay",
+  "stop": "pay",
+  "record_type": "scheme",
+  "scheme_name": "FIXTURE scheme",
+  "state": "AP",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "heart"
+  ],
+  "service_tags": [
+   "cardiac"
+  ],
+  "title": {
+   "en": "FIXTURE heart surgery cover",
+   "te": "FIXTURE FIXTURE heart surgery cover",
+   "hi": "FIXTURE FIXTURE heart surgery cover"
+  },
+  "summary": {
+   "en": "FIXTURE record for backend tests only.",
+   "te": "FIXTURE FIXTURE record for backend tests only.",
+   "hi": "FIXTURE FIXTURE record for backend tests only."
+  },
+  "gives": {
+   "en": "",
+   "te": "FIXTURE ",
+   "hi": "FIXTURE "
+  },
+  "who": {
+   "en": "Meant for test runs only",
+   "te": "FIXTURE Meant for test runs only",
+   "hi": "FIXTURE Meant for test runs only"
+  },
+  "steps": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "carry": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Not a real record.",
+   "te": "FIXTURE Not a real record.",
+   "hi": "FIXTURE Not a real record."
+  },
+  "contact": {
+   "phone": null,
+   "url": null
+  },
+  "source": {
+   "name": "FIXTURE",
+   "url": "https://fixture.invalid/page",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [],
+  "translation_status": {
+   "te": "drafted",
+   "hi": "drafted"
+  }
+ },
+ {
+  "id": "fx-any-helpline",
+  "stop": "call",
+  "record_type": "helpline",
+  "scheme_name": "FIXTURE scheme",
+  "state": "AP",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "any"
+  ],
+  "service_tags": [
+   "helpline"
+  ],
+  "title": {
+   "en": "FIXTURE general health helpline",
+   "te": "FIXTURE FIXTURE general health helpline",
+   "hi": "FIXTURE FIXTURE general health helpline"
+  },
+  "summary": {
+   "en": "FIXTURE record for backend tests only.",
+   "te": "FIXTURE FIXTURE record for backend tests only.",
+   "hi": "FIXTURE FIXTURE record for backend tests only."
+  },
+  "gives": {
+   "en": "",
+   "te": "FIXTURE ",
+   "hi": "FIXTURE "
+  },
+  "who": {
+   "en": "Meant for test runs only",
+   "te": "FIXTURE Meant for test runs only",
+   "hi": "FIXTURE Meant for test runs only"
+  },
+  "steps": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "carry": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Not a real record.",
+   "te": "FIXTURE Not a real record.",
+   "hi": "FIXTURE Not a real record."
+  },
+  "contact": {
+   "phone": null,
+   "url": null
+  },
+  "source": {
+   "name": "FIXTURE",
+   "url": "https://fixture.invalid/page",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [],
+  "translation_status": {
+   "te": "drafted",
+   "hi": "drafted"
+  }
+ },
+ {
+  "id": "fx-other-state",
+  "stop": "pay",
+  "record_type": "scheme",
+  "scheme_name": "FIXTURE scheme",
+  "state": "TN",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "dialysis"
+  ],
+  "service_tags": [
+   "dialysis"
+  ],
+  "title": {
+   "en": "FIXTURE other state scheme",
+   "te": "FIXTURE FIXTURE other state scheme",
+   "hi": "FIXTURE FIXTURE other state scheme"
+  },
+  "summary": {
+   "en": "FIXTURE record for backend tests only.",
+   "te": "FIXTURE FIXTURE record for backend tests only.",
+   "hi": "FIXTURE FIXTURE record for backend tests only."
+  },
+  "gives": {
+   "en": "",
+   "te": "FIXTURE ",
+   "hi": "FIXTURE "
+  },
+  "who": {
+   "en": "Meant for test runs only",
+   "te": "FIXTURE Meant for test runs only",
+   "hi": "FIXTURE Meant for test runs only"
+  },
+  "steps": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "carry": {
+   "en": [],
+   "te": [],
+   "hi": []
+  },
+  "caveat": {
+   "en": "Not a real record.",
+   "te": "FIXTURE Not a real record.",
+   "hi": "FIXTURE Not a real record."
+  },
+  "contact": {
+   "phone": null,
+   "url": null
+  },
+  "source": {
+   "name": "FIXTURE",
+   "url": "https://fixture.invalid/page",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [],
+  "translation_status": {
+   "te": "drafted",
+   "hi": "drafted"
+  }
+ }
+]

@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+hi-1,"पापा को हफ्ते में तीन दिन डायलिसिस के लिए ले जाना पड़ता है, पैसे खत्म हो रहे हैं, कोई मदद मिलेगी?",hi,devanagari,in-pmndp,in_scope,IN,"written 20:18 IST, before running"
+hi-2,"अगले महीने बच्चा होने वाला है, अस्पताल का बिल, दवाई और रात में गाड़ी की चिंता है",hi,devanagari,in-jssk;in-jsy;in-pmsma;in-pmmvy,in_scope,IN,"written 20:18 IST, before running"
+hi-3,"मम्मी 72 साल की हैं, डॉक्टर ऑपरेशन बोल रहे हैं, बुज़ुर्गों के लिए कोई हेल्थ कार्ड है क्या?",hi,devanagari,in-pmjay-70plus;in-pmjay,in_scope,IN,"written 20:18 IST, before running"
+hi-4,"भाई को टीबी निकली है, दवा कहाँ मिलेगी और खाने-पीने के लिए कुछ पैसा मिलता है क्या?",hi,devanagari,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in_scope,IN,"written 20:18 IST, before running"
+hi-5,"दादाजी की आँखों में सफ़ेदी आ गई है, कुछ दिखता नहीं, बिना पैसे ऑपरेशन कहाँ होगा?",hi,devanagari,in-cataract,in_scope,IN,"written 20:18 IST, before running"
+hi-6,"बाढ़ में फसल बर्बाद हो गई, बीमे का पैसा कैसे मिलेगा?",hi,devanagari,,out_of_scope,IN,"written 20:18 IST, before running"

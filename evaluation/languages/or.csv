@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+or-1,"ବାପାଙ୍କର ହପ୍ତାକୁ ତିନି ଥର ଡାଏଲିସିସ ହେଉଛି, ଏତେ ଖର୍ଚ୍ଚ ଆମେ ଆଉ ସମ୍ଭାଳି ପାରୁନୁ । ସରକାର କିଛି ସାହାଯ୍ୟ କରିବେ କି?",or,odia,in-pmndp,in,IN,"written in Odia by the Odia agent; father on dialysis several times a week, family cannot pay"
+or-2,"ମୋ ସ୍ତ୍ରୀର ଆସନ୍ତା ମାସରେ ଡେଲିଭରି । ଡାକ୍ତରଖାନା ଖର୍ଚ୍ଚ, ଔଷଧ, ଗାଡ଼ି ଭଡ଼ା ସବୁ କେମିତି ଚଳିବ ବୁଝିପାରୁନି",or,odia,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"written in Odia by the Odia agent; wife due next month, worried about hospital, medicine and vehicle costs"
+or-3,"ମାଆଙ୍କ ବୟସ 72, ଡାକ୍ତର ଅପରେସନ କରିବାକୁ କହୁଛନ୍ତି । ବୟସ୍କ ଲୋକଙ୍କ ପାଇଁ ସରକାରଙ୍କର କିଛି ହେଲଥ କାର୍ଡ ଅଛି କି?",or,odia,in-pmjay-70plus;in-pmjay,in,IN,"written in Odia by the Odia agent; mother aged 72 needs an operation, asks about a health card for old people"
+or-4,"ଭାଇର ଟିବି ଧରାପଡ଼ିଛି । ଔଷଧ ଆଉ ଭଲ ଖାଇବା ପିଇବା ପାଇଁ କିଛି ସାହାଯ୍ୟ ମିଳେ କି, କାହାକୁ ପଚାରିବି?",or,odia,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"written in Odia by the Odia agent; brother has TB, needs medicine and help with food"
+or-5,"ଜେଜେବାପାଙ୍କ ଆଖିରେ ଛାନି ପଡ଼ିଛି, ସବୁ ଝାପ୍ସା ଦିଶୁଛି । ପଇସା ନ ନେଇ କେଉଁ ଡାକ୍ତରଖାନାରେ ଅପରେସନ କରନ୍ତି?",or,odia,in-cataract,in,IN,"written in Odia by the Odia agent; grandfather's eyes gone cloudy, where is the operation free"
+or-6,ବନ୍ୟାରେ ଧାନ ଫସଲ ସବୁ ନଷ୍ଟ ହୋଇଗଲା । ଫସଲ ବୀମା ଟଙ୍କା କେମିତି ପାଇବୁ?,or,odia,,out,IN,"written in Odia by the Odia agent; crop insurance after flood, not a health need"

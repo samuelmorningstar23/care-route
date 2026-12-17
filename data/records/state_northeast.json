@@ -1,0 +1,916 @@
+[
+  {
+    "id": "nl-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "AB PM-JAY Chief Minister Health Insurance Scheme (CMHIS)",
+    "state": "NL",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "dialysis",
+      "cancer",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "empanelled hospital",
+      "AB PM-JAY",
+      "CMHIS",
+      "free hospital care",
+      "chemotherapy",
+      "dialysis"
+    ],
+    "title": {
+      "en": "Cashless hospital treatment in Nagaland: CMHIS",
+      "hi": "नागालैंड में कैशलेस अस्पताल इलाज: सीएमएचआईएस"
+    },
+    "summary": {
+      "en": "Nagaland's health insurance scheme, run together with Ayushman Bharat PM-JAY. It pays listed hospitals across India for inpatient care and some daycare treatment, such as surgery, dialysis and chemotherapy.",
+      "hi": "यह नागालैंड सरकार की स्वास्थ्य बीमा योजना है, जो आयुष्मान भारत पीएम-जेएवाई के साथ मिलकर चलती है। यह पूरे भारत के सूची वाले अस्पतालों को भर्ती इलाज और कुछ डे-केयर इलाज, जैसे सर्जरी, डायलिसिस और कीमोथेरेपी, के लिए पैसे देती है।"
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a year per family",
+      "hi": "हर परिवार को साल में ₹5 लाख तक"
+    },
+    "who": {
+      "en": "Meant for indigenous inhabitants or permanent residents of Nagaland not covered by AB PM-JAY, and for government employees, pensioners and their families.",
+      "hi": "नागालैंड के उन मूल निवासियों या स्थायी निवासियों के लिए जो एबी पीएम-जेएवाई में नहीं हैं, और सरकारी कर्मचारियों, पेंशनभोगियों और उनके परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Register at a PHC, CHC, treasury office (for pensioners) or an enrolment camp.",
+        "Wait for the message with your Household ID.",
+        "Go to a hospital listed for the scheme.",
+        "Call 1800 202 3380 for help."
+      ],
+      "hi": [
+        "पीएचसी, सीएचसी, ट्रेज़री ऑफ़िस (पेंशनभोगियों के लिए) या नामांकन कैंप में पंजीकरण कराएँ।",
+        "अपनी Household ID वाले मैसेज का इंतज़ार करें।",
+        "योजना की सूची वाले अस्पताल में जाएँ।",
+        "मदद के लिए 1800 202 3380 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [
+        "Indigenous Inhabitant Certificate or Permanent Resident Certificate issued after 2016",
+        "Aadhaar card",
+        "Mobile phone number",
+        "PIMS code (employees) or PPO book (pensioners)"
+      ],
+      "hi": [
+        "2016 के बाद जारी मूल निवासी प्रमाणपत्र (IIC) या स्थायी निवास प्रमाणपत्र (PRC)",
+        "आधार कार्ड",
+        "मोबाइल फ़ोन नंबर",
+        "PIMS कोड (कर्मचारी) या PPO बुक (पेंशनभोगी)"
+      ]
+    },
+    "caveat": {
+      "en": "Government employees and pensioners have a ₹20 lakh limit. General category cover is up to ₹5 lakh, in general wards. Registering alone does not confirm cover; it is checked first.",
+      "hi": "सरकारी कर्मचारियों और पेंशनभोगियों की सीमा ₹20 लाख है। सामान्य श्रेणी में ₹5 लाख तक का कवर है, जनरल वार्ड में। सिर्फ़ पंजीकरण से कवर पक्का नहीं होता, पहले जाँच होती है।"
+    },
+    "contact": {
+      "phone": "1800 202 3380",
+      "url": "https://cmhis.nagaland.gov.in/pages/cmhis"
+    },
+    "source": {
+      "name": "Nagaland Health Protection Society, Government of Nagaland",
+      "url": "https://cmhis.nagaland.gov.in/pages/cmhis",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "nl-helpline",
+      "nl-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "nl-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "AB PM-JAY Chief Minister Health Insurance Scheme (CMHIS)",
+    "state": "NL",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "helpdesk",
+      "phone",
+      "CMHIS",
+      "grievance"
+    ],
+    "title": {
+      "en": "Nagaland health insurance helpdesk: CMHIS",
+      "hi": "नागालैंड स्वास्थ्य बीमा हेल्पडेस्क: सीएमएचआईएस"
+    },
+    "summary": {
+      "en": "Helpdesk number of the Nagaland Health Protection Society, which runs CMHIS. The same page gives email addresses for claims and complaints.",
+      "hi": "यह नागालैंड हेल्थ प्रोटेक्शन सोसाइटी का हेल्पडेस्क नंबर है, जो सीएमएचआईएस चलाती है। उसी पेज पर क्लेम और शिकायत के लिए ईमेल पते भी दिए गए हैं।"
+    },
+    "gives": {
+      "en": "1800 202 3380",
+      "hi": "1800 202 3380"
+    },
+    "who": {
+      "en": "Meant for people with questions about CMHIS in Nagaland.",
+      "hi": "नागालैंड में सीएमएचआईएस के बारे में सवाल पूछने वालों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Call 1800 202 3380.",
+        "Email grievances.nhps@cmhis.nagaland.gov.in for a complaint."
+      ],
+      "hi": [
+        "1800 202 3380 पर फ़ोन करें।",
+        "शिकायत के लिए grievances.nhps@cmhis.nagaland.gov.in पर ईमेल करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The page does not give call hours.",
+      "hi": "पेज पर फ़ोन करने का समय नहीं दिया गया है।"
+    },
+    "contact": {
+      "phone": "1800 202 3380",
+      "url": "https://cmhis.nagaland.gov.in/pages/cmhis"
+    },
+    "source": {
+      "name": "Nagaland Health Protection Society, Government of Nagaland",
+      "url": "https://cmhis.nagaland.gov.in/pages/cmhis",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "nl-cover",
+      "nl-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "nl-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "AB PM-JAY Chief Minister Health Insurance Scheme (CMHIS)",
+    "state": "NL",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospital list",
+      "hospital search",
+      "CMHIS",
+      "AB PM-JAY"
+    ],
+    "title": {
+      "en": "Hospitals that take CMHIS: Nagaland list",
+      "hi": "सीएमएचआईएस वाले अस्पताल: नागालैंड की सूची"
+    },
+    "summary": {
+      "en": "Official CMHIS page to find empanelled hospitals by state and check their status. For general category cards, it points to the national PM-JAY hospital search.",
+      "hi": "सीएमएचआईएस का सरकारी पेज, जहाँ राज्य के हिसाब से सूची वाले अस्पताल और उनकी स्थिति देख सकते हैं। सामान्य श्रेणी के कार्ड के लिए यह पीएम-जेएवाई की राष्ट्रीय अस्पताल खोज पर भेजता है।"
+    },
+    "gives": {
+      "en": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for people with a CMHIS card looking for a hospital in the scheme.",
+      "hi": "सीएमएचआईएस कार्ड वाले उन लोगों के लिए जो योजना वाला अस्पताल ढूँढ रहे हैं।"
+    },
+    "steps": {
+      "en": [
+        "Open the CMHIS hospital page and pick your state.",
+        "For a general category card, search on hem.nha.gov.in/search.",
+        "Ask the hospital desk if it is in the network before treatment starts."
+      ],
+      "hi": [
+        "सीएमएचआईएस अस्पताल पेज खोलें और अपना राज्य चुनें।",
+        "सामान्य श्रेणी कार्ड के लिए hem.nha.gov.in/search पर खोजें।",
+        "इलाज शुरू होने से पहले अस्पताल डेस्क पर पूछें कि वह नेटवर्क में है या नहीं।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Some hospitals on the list are marked suspended or de-empanelled. Check the status shown.",
+      "hi": "सूची में कुछ अस्पताल निलंबित या पैनल से हटाए गए दिखते हैं। दिखाई गई स्थिति ज़रूर देखें।"
+    },
+    "contact": {
+      "phone": "1800 202 3380",
+      "url": "https://cmhis.nagaland.gov.in/hospitals"
+    },
+    "source": {
+      "name": "Nagaland Health Protection Society, Government of Nagaland",
+      "url": "https://cmhis.nagaland.gov.in/hospitals",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "nl-cover",
+      "nl-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "as-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Ayushman Asom-Mukhya Mantri Jan Arogya Yojana (AA-MMJAY)",
+    "state": "AS",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "empanelled hospital",
+      "AA-MMJAY",
+      "AB PM-JAY",
+      "NFSA",
+      "e-KYC",
+      "free hospital care"
+    ],
+    "title": {
+      "en": "Cashless hospital care in Assam: AA-MMJAY",
+      "hi": "असम में कैशलेस अस्पताल इलाज: एए-एमएमजेएवाई",
+      "as": "অসমত নগদবিহীন হাস্পতাল চিকিৎসা: AA-MMJAY"
+    },
+    "summary": {
+      "en": "Assam's health scheme for families left out of AB PM-JAY. It pays empanelled hospitals for 1949 listed procedures in 27 specialities.",
+      "hi": "यह असम सरकार की स्वास्थ्य योजना है, उन परिवारों के लिए जो एबी पीएम-जेएवाई में छूट गए। यह 27 विभागों के 1949 सूची वाले इलाज के लिए सूची वाले अस्पतालों को पैसे देती है।",
+      "as": "এইখন অসম চৰকাৰৰ স্বাস্থ্য আঁচনি, AB PM-JAYৰ পৰা বাদ পৰা পৰিয়ালৰ বাবে। 27টা বিভাগৰ 1949টা তালিকাভুক্ত চিকিৎসাৰ বাবে ই তালিকাভুক্ত হাস্পতালক ধন দিয়ে।"
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a year per family",
+      "hi": "हर परिवार को साल में ₹5 लाख तक",
+      "as": "প্ৰতিটো পৰিয়ালক বছৰি ₹5 লাখলৈকে"
+    },
+    "who": {
+      "en": "Meant for National Food Security (NFSA) families in Assam left out of AB PM-JAY.",
+      "hi": "असम के उन राष्ट्रीय खाद्य सुरक्षा (NFSA) परिवारों के लिए जो एबी पीएम-जेएवाई में छूट गए।",
+      "as": "অসমৰ যিবোৰ ৰাষ্ট্ৰীয় খাদ্য সুৰক্ষা (NFSA) পৰিয়াল AB PM-JAYৰ পৰা বাদ পৰিছে, তেওঁলোকৰ বাবে।"
+    },
+    "steps": {
+      "en": [
+        "Do e-KYC with your ASHA worker, MPW or at a camp in your district.",
+        "Go to an empanelled hospital for treatment.",
+        "Call 18001039975 for help."
+      ],
+      "hi": [
+        "अपने ज़िले में आशा कार्यकर्ता, एमपीडब्ल्यू या कैंप में ई-केवाईसी कराएँ।",
+        "इलाज के लिए सूची वाले अस्पताल में जाएँ।",
+        "मदद के लिए 18001039975 पर फ़ोन करें।"
+      ],
+      "as": [
+        "আপোনাৰ জিলাত আশা কৰ্মী, MPW বা শিবিৰত e-KYC কৰাওক।",
+        "চিকিৎসাৰ বাবে তালিকাভুক্ত হাস্পতাললৈ যাওক।",
+        "সহায়ৰ বাবে 18001039975 নম্বৰত ফোন কৰক।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "as": []
+    },
+    "caveat": {
+      "en": "Only listed procedures at empanelled hospitals are covered. Ask the hospital desk if it is in the network.",
+      "hi": "सिर्फ़ सूची वाले अस्पतालों में सूची वाले इलाज ही आते हैं। अस्पताल डेस्क पर पूछें कि वह नेटवर्क में है या नहीं।",
+      "as": "কেৱল তালিকাভুক্ত হাস্পতালত তালিকাভুক্ত চিকিৎসাহে সামৰি লোৱা হয়। হাস্পতালৰ কাউণ্টাৰত সোধক, এই হাস্পতাল নেটৱৰ্কত আছে নে নাই।"
+    },
+    "contact": {
+      "phone": "18001039975",
+      "url": "https://atalamritabhiyan.assam.gov.in/scheme-page/ayushman-asom-mukhya-mantri-jan-arogya-yojana"
+    },
+    "source": {
+      "name": "Atal Amrit Abhiyan Society, Government of Assam",
+      "url": "https://atalamritabhiyan.assam.gov.in/scheme-page/ayushman-asom-mukhya-mantri-jan-arogya-yojana",
+      "published": "2026-10-30",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "as-helpline",
+      "as-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "as": "agent_reviewed"
+    }
+  },
+  {
+    "id": "as-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Ayushman Asom-Mukhya Mantri Jan Arogya Yojana (AA-MMJAY) and AB PM-JAY",
+    "state": "AS",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "toll-free",
+      "helpline",
+      "AA-MMJAY",
+      "AB PM-JAY",
+      "grievance"
+    ],
+    "title": {
+      "en": "Assam AA-MMJAY and PM-JAY toll-free helpline",
+      "hi": "असम एए-एमएमजेएवाई और पीएम-जेएवाई टोल-फ़्री हेल्पलाइन",
+      "as": "অসম AA-MMJAY আৰু PM-JAY ট'ল-ফ্ৰী হেল্পলাইন"
+    },
+    "summary": {
+      "en": "Toll-free number of the Atal Amrit Abhiyan Society for AA-MMJAY and PM-JAY questions. The national line 14555 also takes these questions.",
+      "hi": "एए-एमएमजेएवाई और पीएम-जेएवाई के सवालों के लिए अटल अमृत अभियान सोसाइटी का टोल-फ़्री नंबर। राष्ट्रीय नंबर 14555 पर भी ये सवाल पूछ सकते हैं।",
+      "as": "AA-MMJAY আৰু PM-JAYৰ প্ৰশ্নৰ বাবে অটল অমৃত অভিযান সমিতিৰ ট'ল-ফ্ৰী নম্বৰ। ৰাষ্ট্ৰীয় নম্বৰ 14555 তো এই প্ৰশ্ন সুধিব পাৰি।"
+    },
+    "gives": {
+      "en": "18001039975",
+      "hi": "18001039975",
+      "as": "18001039975"
+    },
+    "who": {
+      "en": "Meant for people with questions about AA-MMJAY or PM-JAY in Assam.",
+      "hi": "असम में एए-एमएमजेएवाई या पीएम-जेएवाई के बारे में सवाल पूछने वालों के लिए।",
+      "as": "অসমত AA-MMJAY বা PM-JAYৰ বিষয়ে প্ৰশ্ন থকা লোকৰ বাবে।"
+    },
+    "steps": {
+      "en": [
+        "Call 18001039975 or 14555.",
+        "Email grievance@aaasassam.in for a complaint."
+      ],
+      "hi": [
+        "18001039975 या 14555 पर फ़ोन करें।",
+        "शिकायत के लिए grievance@aaasassam.in पर ईमेल करें।"
+      ],
+      "as": [
+        "18001039975 বা 14555 নম্বৰত ফোন কৰক।",
+        "অভিযোগৰ বাবে grievance@aaasassam.in লৈ ইমেইল কৰক।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "as": []
+    },
+    "caveat": {
+      "en": "The state employees' scheme (MMLSAY) has a different number: 1800-309-3945.",
+      "hi": "राज्य कर्मचारियों की योजना (MMLSAY) का नंबर अलग है: 1800-309-3945।",
+      "as": "ৰাজ্যিক কৰ্মচাৰীৰ আঁচনি (MMLSAY)ৰ নম্বৰ বেলেগ: 1800-309-3945।"
+    },
+    "contact": {
+      "phone": "18001039975",
+      "url": "https://atalamritabhiyan.assam.gov.in/contact-us"
+    },
+    "source": {
+      "name": "Atal Amrit Abhiyan Society, Government of Assam",
+      "url": "https://atalamritabhiyan.assam.gov.in/contact-us",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "as-cover",
+      "as-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "as": "agent_reviewed"
+    }
+  },
+  {
+    "id": "as-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Ayushman Asom-Mukhya Mantri Jan Arogya Yojana (AA-MMJAY) and AB PM-JAY",
+    "state": "AS",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospital list",
+      "AA-MMJAY",
+      "AB PM-JAY",
+      "government hospital",
+      "private hospital"
+    ],
+    "title": {
+      "en": "Hospitals that take AA-MMJAY and PM-JAY in Assam",
+      "hi": "असम में एए-एमएमजेएवाई और पीएम-जेएवाई वाले अस्पताल",
+      "as": "অসমত AA-MMJAY আৰু PM-JAYৰ অধীনৰ হাস্পতাল"
+    },
+    "summary": {
+      "en": "Official list of PM-JAY and AA-MMJAY hospitals in Assam, with district and whether each is government or private.",
+      "hi": "असम में पीएम-जेएवाई और एए-एमएमजेएवाई वाले अस्पतालों की सरकारी सूची, ज़िले और सरकारी या निजी के साथ।",
+      "as": "অসমত PM-JAY আৰু AA-MMJAYৰ অধীনৰ হাস্পতালৰ চৰকাৰী তালিকা, জিলা আৰু চৰকাৰী নে বেচৰকাৰী সেয়া সহ।"
+    },
+    "gives": {
+      "en": "",
+      "hi": "",
+      "as": ""
+    },
+    "who": {
+      "en": "Meant for people with an AA-MMJAY or PM-JAY card looking for a hospital.",
+      "hi": "एए-एमएमजेएवाई या पीएम-जेएवाई कार्ड वाले उन लोगों के लिए जो अस्पताल ढूँढ रहे हैं।",
+      "as": "AA-MMJAY বা PM-JAY কাৰ্ড থকা আৰু হাস্পতাল বিচৰা লোকৰ বাবে।"
+    },
+    "steps": {
+      "en": [
+        "Find your district in the list.",
+        "Ask the hospital desk if it is in the network before treatment starts."
+      ],
+      "hi": [
+        "सूची में अपना ज़िला देखें।",
+        "इलाज शुरू होने से पहले अस्पताल डेस्क पर पूछें कि वह नेटवर्क में है या नहीं।"
+      ],
+      "as": [
+        "তালিকাত আপোনাৰ জিলা বিচাৰক।",
+        "চিকিৎসা আৰম্ভ হোৱাৰ আগতে হাস্পতালৰ কাউণ্টাৰত সোধক, এই হাস্পতাল নেটৱৰ্কত আছে নে নাই।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "as": []
+    },
+    "caveat": {
+      "en": "The list was last updated on 30 October 2026. Check with the hospital before you go.",
+      "hi": "यह सूची आख़िरी बार 30 अक्टूबर 2026 को बदली गई थी। जाने से पहले अस्पताल से पूछ लें।",
+      "as": "এই তালিকা শেষবাৰ 30 অক্টোবৰ 2026ত আপডেট কৰা হৈছিল। যোৱাৰ আগতে হাস্পতালত সুধি লওক।"
+    },
+    "contact": {
+      "phone": "18001039975",
+      "url": "https://atalamritabhiyan.assam.gov.in/information-and-services/pmjaymmjay-hospitals"
+    },
+    "source": {
+      "name": "Atal Amrit Abhiyan Society, Government of Assam",
+      "url": "https://atalamritabhiyan.assam.gov.in/information-and-services/pmjaymmjay-hospitals",
+      "published": "2026-10-30",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "as-cover",
+      "as-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "as": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ar-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Chief Minister Arogya Arunachal Yojana (CMAAY) and AB PM-JAY",
+    "state": "AR",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "empanelled hospital",
+      "CMAAY",
+      "AB PM-JAY",
+      "free hospital care"
+    ],
+    "title": {
+      "en": "Cashless hospital care in Arunachal: CMAAY and PM-JAY",
+      "hi": "अरुणाचल में कैशलेस अस्पताल इलाज: सीएमएएवाई और पीएम-जेएवाई"
+    },
+    "summary": {
+      "en": "Arunachal Pradesh runs its CMAAY scheme with Ayushman Bharat PM-JAY. They pay empanelled hospitals inside and outside the state for secondary and tertiary hospital care.",
+      "hi": "अरुणाचल प्रदेश अपनी सीएमएएवाई योजना आयुष्मान भारत पीएम-जेएवाई के साथ चलाता है। ये राज्य के अंदर और बाहर के सूची वाले अस्पतालों को भर्ती होकर होने वाले सेकेंडरी और टर्शियरी इलाज के लिए पैसे देती हैं।"
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a year per family",
+      "hi": "हर परिवार को साल में ₹5 लाख तक"
+    },
+    "who": {
+      "en": "Meant for families enrolled in CMAAY or AB PM-JAY in Arunachal Pradesh.",
+      "hi": "अरुणाचल प्रदेश में सीएमएएवाई या एबी पीएम-जेएवाई में नाम दर्ज परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Go to an empanelled hospital inside or outside Arunachal.",
+        "Call 1800 233 5558 for help."
+      ],
+      "hi": [
+        "अरुणाचल के अंदर या बाहर सूची वाले अस्पताल में जाएँ।",
+        "मदद के लिए 1800 233 5558 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Treatment is cashless only at empanelled hospitals. Check the hospital list first.",
+      "hi": "कैशलेस इलाज सिर्फ़ सूची वाले अस्पतालों में मिलता है। पहले अस्पताल की सूची देखें।"
+    },
+    "contact": {
+      "phone": "1800 233 5558",
+      "url": "https://cmaay.arunachal.gov.in/"
+    },
+    "source": {
+      "name": "Chief Minister Arogya Arunachal Yojana and AB PM-JAY portal, Government of Arunachal Pradesh",
+      "url": "https://cmaay.arunachal.gov.in/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ar-helpline",
+      "ar-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ar-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Chief Minister Arogya Arunachal Yojana (CMAAY) and AB PM-JAY",
+    "state": "AR",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "toll-free",
+      "helpline",
+      "CMAAY",
+      "AB PM-JAY"
+    ],
+    "title": {
+      "en": "CMAAY and PM-JAY toll-free line, Arunachal",
+      "hi": "सीएमएएवाई और पीएम-जेएवाई टोल-फ़्री नंबर, अरुणाचल"
+    },
+    "summary": {
+      "en": "Toll-free number on the official CMAAY and AB PM-JAY site for Arunachal Pradesh. The site lists two more numbers next to it.",
+      "hi": "अरुणाचल प्रदेश की सरकारी सीएमएएवाई और एबी पीएम-जेएवाई साइट पर दिया टोल-फ़्री नंबर। साइट पर इसके साथ दो और नंबर दिए हैं।"
+    },
+    "gives": {
+      "en": "1800 233 5558",
+      "hi": "1800 233 5558"
+    },
+    "who": {
+      "en": "Meant for people with questions about CMAAY or PM-JAY in Arunachal Pradesh.",
+      "hi": "अरुणाचल प्रदेश में सीएमएएवाई या पीएम-जेएवाई के बारे में सवाल पूछने वालों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Call 1800 233 5558.",
+        "If it does not connect, try 08956048405 or 9402914555."
+      ],
+      "hi": [
+        "1800 233 5558 पर फ़ोन करें।",
+        "न लगे तो 08956048405 या 9402914555 पर कोशिश करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The page does not give call hours.",
+      "hi": "पेज पर फ़ोन करने का समय नहीं दिया गया है।"
+    },
+    "contact": {
+      "phone": "1800 233 5558",
+      "url": "https://cmaay.arunachal.gov.in/"
+    },
+    "source": {
+      "name": "Chief Minister Arogya Arunachal Yojana and AB PM-JAY portal, Government of Arunachal Pradesh",
+      "url": "https://cmaay.arunachal.gov.in/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ar-cover",
+      "ar-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ml-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Meghalaya health helpline",
+    "state": "ML",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "health helpline",
+      "phone",
+      "Meghalaya"
+    ],
+    "title": {
+      "en": "Meghalaya health helpline: 14410",
+      "hi": "मेघालय स्वास्थ्य हेल्पलाइन: 14410"
+    },
+    "summary": {
+      "en": "Health department number for health questions in Meghalaya. It works within the state only. For an emergency, call 108.",
+      "hi": "मेघालय में स्वास्थ्य से जुड़े सवालों के लिए स्वास्थ्य विभाग का नंबर। यह सिर्फ़ राज्य के अंदर काम करता है। इमरजेंसी में 108 पर फ़ोन करें।"
+    },
+    "gives": {
+      "en": "14410",
+      "hi": "14410"
+    },
+    "who": {
+      "en": "Meant for people in Meghalaya with health questions.",
+      "hi": "मेघालय में स्वास्थ्य से जुड़े सवाल पूछने वालों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Call 14410 from a phone in Meghalaya.",
+        "For an emergency, call 108."
+      ],
+      "hi": [
+        "मेघालय के अंदर से 14410 पर फ़ोन करें।",
+        "इमरजेंसी में 108 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The number works within Meghalaya only.",
+      "hi": "यह नंबर सिर्फ़ मेघालय के अंदर काम करता है।"
+    },
+    "contact": {
+      "phone": "14410",
+      "url": "https://meghealth.gov.in/"
+    },
+    "source": {
+      "name": "Department of Health and Family Welfare, Government of Meghalaya",
+      "url": "https://meghealth.gov.in/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "mz-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Mizoram Universal Health Care Scheme (MUHCS)",
+    "state": "MZ",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "call centre",
+      "helpline",
+      "MUHCS",
+      "grievance"
+    ],
+    "title": {
+      "en": "MUHCS call centre, Mizoram: 08065293906",
+      "hi": "एमयूएचसीएस कॉल सेंटर, मिज़ोरम: 08065293906"
+    },
+    "summary": {
+      "en": "Call centre helpline of the Mizoram State Health Care Society for the Mizoram Universal Health Care Scheme. The page also gives a complaint number and the national line 14555.",
+      "hi": "मिज़ोरम यूनिवर्सल हेल्थ केयर स्कीम के लिए मिज़ोरम स्टेट हेल्थ केयर सोसाइटी की कॉल सेंटर हेल्पलाइन। पेज पर शिकायत का नंबर और राष्ट्रीय नंबर 14555 भी दिया है।"
+    },
+    "gives": {
+      "en": "08065293906",
+      "hi": "08065293906"
+    },
+    "who": {
+      "en": "Meant for people with questions about MUHCS in Mizoram.",
+      "hi": "मिज़ोरम में एमयूएचसीएस के बारे में सवाल पूछने वालों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Call 08065293906, dialling the 0 first.",
+        "For a complaint, call 7628839899."
+      ],
+      "hi": [
+        "08065293906 पर फ़ोन करें, शुरू का 0 ज़रूर लगाएँ।",
+        "शिकायत के लिए 7628839899 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The page says to dial the 0 at the start of the call centre number.",
+      "hi": "पेज कहता है कि कॉल सेंटर नंबर से पहले 0 ज़रूर लगाएँ।"
+    },
+    "contact": {
+      "phone": "08065293906",
+      "url": "https://mshcs.mizoram.gov.in/page/cont"
+    },
+    "source": {
+      "name": "Mizoram State Health Care Society, Government of Mizoram",
+      "url": "https://mshcs.mizoram.gov.in/page/cont",
+      "published": "2026-04-17",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "mz-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ar-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Chief Minister Arogya Arunachal Yojana (CMAAY) and AB PM-JAY",
+    "state": "AR",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospital list",
+      "CMAAY",
+      "AB PM-JAY",
+      "government hospital",
+      "district hospital"
+    ],
+    "title": {
+      "en": "Hospitals that take CMAAY in Arunachal Pradesh",
+      "hi": "अरुणाचल प्रदेश में सीएमएएवाई वाले अस्पताल"
+    },
+    "summary": {
+      "en": "Official CMAAY list of empanelled hospitals in Arunachal Pradesh, with address, district and the treatment areas each one offers. The same site has lists for hospitals outside the state.",
+      "hi": "अरुणाचल प्रदेश में सीएमएएवाई के सूची वाले अस्पतालों की सरकारी सूची, पता, ज़िला और हर अस्पताल के इलाज के विभागों के साथ। उसी साइट पर राज्य के बाहर के अस्पतालों की सूची भी है।"
+    },
+    "gives": {
+      "en": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for people with a CMAAY or PM-JAY card looking for a hospital.",
+      "hi": "सीएमएएवाई या पीएम-जेएवाई कार्ड वाले उन लोगों के लिए जो अस्पताल ढूँढ रहे हैं।"
+    },
+    "steps": {
+      "en": [
+        "Find your district in the list.",
+        "Ask the hospital desk if it is in the network before treatment starts."
+      ],
+      "hi": [
+        "सूची में अपना ज़िला देखें।",
+        "इलाज शुरू होने से पहले अस्पताल डेस्क पर पूछें कि वह नेटवर्क में है या नहीं।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Hospitals show different speciality codes, and some show none. Ask the hospital desk what it treats.",
+      "hi": "अस्पतालों के आगे अलग-अलग विशेषज्ञता कोड दिए हैं, कुछ के आगे कोई कोड नहीं है। अस्पताल डेस्क पर पूछें कि वहाँ किसका इलाज होता है।"
+    },
+    "contact": {
+      "phone": "1800 233 5558",
+      "url": "https://cmaay.arunachal.gov.in/HospitalWithinArunachal.aspx"
+    },
+    "source": {
+      "name": "Chief Minister Arogya Arunachal Society, Government of Arunachal Pradesh",
+      "url": "https://cmaay.arunachal.gov.in/HospitalWithinArunachal.aspx",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ar-cover",
+      "ar-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "mz-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Mizoram Universal Health Care Scheme (MUHCS)",
+    "state": "MZ",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospital list",
+      "MUHCS",
+      "private hospital",
+      "day care centre",
+      "hospitals outside Mizoram"
+    ],
+    "title": {
+      "en": "Hospitals that take MUHCS, in and outside Mizoram",
+      "hi": "एमयूएचसीएस वाले अस्पताल, मिज़ोरम के अंदर और बाहर"
+    },
+    "summary": {
+      "en": "Official MUHCS list of empanelled private hospitals and day care centres in Mizoram, and of hospitals outside Mizoram.",
+      "hi": "मिज़ोरम के सूची वाले निजी अस्पतालों और डे-केयर सेंटरों, और मिज़ोरम के बाहर के अस्पतालों की एमयूएचसीएस की सरकारी सूची।"
+    },
+    "gives": {
+      "en": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for people with a MUHCS card looking for a hospital.",
+      "hi": "एमयूएचसीएस कार्ड वाले उन लोगों के लिए जो अस्पताल ढूँढ रहे हैं।"
+    },
+    "steps": {
+      "en": [
+        "Find your district or city in the list.",
+        "Ask the hospital desk if it is in the network before treatment starts."
+      ],
+      "hi": [
+        "सूची में अपना ज़िला या शहर देखें।",
+        "इलाज शुरू होने से पहले अस्पताल डेस्क पर पूछें कि वह नेटवर्क में है या नहीं।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The list names private hospitals and day care centres. Ask the call centre about government hospitals.",
+      "hi": "इस सूची में निजी अस्पताल और डे-केयर सेंटर हैं। सरकारी अस्पतालों के बारे में कॉल सेंटर से पूछें।"
+    },
+    "contact": {
+      "phone": "08065293906",
+      "url": "https://mshcs.mizoram.gov.in/page/muhcs-empanelled-hospitals"
+    },
+    "source": {
+      "name": "Mizoram State Health Care Society, Government of Mizoram",
+      "url": "https://mshcs.mizoram.gov.in/page/muhcs-empanelled-hospitals",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "mz-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  }
+]

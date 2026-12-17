@@ -1,0 +1,778 @@
+[
+  {
+    "id": "ap-svims-tirupati",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Sri Venkateswara Institute of Medical Sciences (SVIMS)",
+    "state": "AP",
+    "districts": [
+      "Tirupati"
+    ],
+    "needs": [
+      "kidney",
+      "heart",
+      "cancer",
+      "eyes",
+      "mental",
+      "pregnancy",
+      "child",
+      "tb",
+      "blood",
+      "emergency"
+    ],
+    "service_tags": [
+      "super-speciality hospital",
+      "state university hospital",
+      "nephrology",
+      "cardiology",
+      "oncology",
+      "emergency medicine"
+    ],
+    "title": {
+      "en": "SVIMS specialist hospital, Tirupati",
+      "te": "స్విమ్స్ స్పెషాలిటీ ఆసుపత్రి, తిరుపతి",
+      "hi": "स्विम्स स्पेशलिटी अस्पताल, तिरुपति"
+    },
+    "summary": {
+      "en": "State university hospital on Alipiri Road, Tirupati, set up by an Act of the Andhra Pradesh legislature. Its page lists departments such as nephrology, cardiology, oncology, psychiatry and emergency medicine.",
+      "te": "తిరుపతి అలిపిరి రోడ్డులో ఉన్న రాష్ట్ర యూనివర్సిటీ ఆసుపత్రి. ఆంధ్రప్రదేశ్ శాసనసభ చేసిన చట్టంతో ఏర్పాటైంది. దీని వెబ్‌సైట్ పేజీలో కిడ్నీ (నెఫ్రాలజీ), గుండె (కార్డియాలజీ), క్యాన్సర్ (ఆంకాలజీ), మానసిక వైద్యం (సైకియాట్రీ), ఎమర్జెన్సీ వంటి విభాగాల పేర్లు ఉన్నాయి.",
+      "hi": "तिरुपति में अलिपिरी रोड पर राज्य का यूनिवर्सिटी अस्पताल, जिसे आंध्र प्रदेश विधानसभा के एक कानून से बनाया गया है। इसके वेब पेज पर किडनी (नेफ्रोलॉजी), दिल (कार्डियोलॉजी), कैंसर (ऑन्कोलॉजी), मानसिक रोग (साइकियाट्री) और इमरजेंसी जैसे विभागों के नाम दिए गए हैं।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for patients who need specialist hospital care. The institute says it aims to give advanced care at nominal cost to the poor.",
+      "te": "స్పెషాలిటీ ఆసుపత్రి వైద్యం అవసరమైన రోగుల కోసం. పేదలకు చాలా తక్కువ ఖర్చుతో ఆధునిక వైద్యం అందించడమే తమ లక్ష్యమని సంస్థ చెబుతోంది.",
+      "hi": "उन मरीज़ों के लिए जिन्हें स्पेशलिटी अस्पताल में इलाज चाहिए। संस्थान का कहना है कि उसका मकसद गरीबों को बहुत कम खर्च पर आधुनिक इलाज देना है।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Ask the hospital desk whether your treatment can be covered by Dr NTR Vaidya Seva before admission.",
+      "te": "అడ్మిట్ అయ్యే ముందే, మీ చికిత్స డాక్టర్ ఎన్టీఆర్ వైద్య సేవ కింద వస్తుందో లేదో ఆసుపత్రి డెస్క్‌లో అడగండి.",
+      "hi": "भर्ती होने से पहले अस्पताल के काउंटर पर पूछ लें कि आपका इलाज डॉ. एनटीआर वैद्य सेवा में कवर हो सकता है या नहीं।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://svimstpt.ap.nic.in/"
+    },
+    "source": {
+      "name": "SVIMS, institute profile",
+      "url": "https://svimstpt.ap.nic.in/about/profile.html",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-hospitals",
+      "ap-ntrvs-helpline",
+      "in-ran"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-aiims-mangalagiri",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "All India Institute of Medical Sciences (AIIMS), Mangalagiri",
+    "state": "AP",
+    "districts": [
+      "Guntur"
+    ],
+    "needs": [
+      "cancer",
+      "dialysis",
+      "kidney",
+      "heart",
+      "pregnancy",
+      "child",
+      "eyes",
+      "mental",
+      "emergency",
+      "medicines"
+    ],
+    "service_tags": [
+      "AIIMS",
+      "central government hospital",
+      "24-hour emergency",
+      "dialysis",
+      "cancer care",
+      "Jan Aushadhi Kendra",
+      "PM-JAY",
+      "Aarogyasri"
+    ],
+    "title": {
+      "en": "AIIMS Mangalagiri hospital, Guntur district",
+      "te": "ఎయిమ్స్ మంగళగిరి ఆసుపత్రి, గుంటూరు జిల్లా",
+      "hi": "एम्स मंगलगिरि अस्पताल, गुंटूर ज़िला"
+    },
+    "summary": {
+      "en": "AIIMS hospital at Mangalagiri, Guntur district, set up by the Union health ministry under PMSSY. Its page lists 24-hour emergency, dialysis, cancer care and more than 35 specialty departments.",
+      "te": "గుంటూరు జిల్లా మంగళగిరిలో ఉన్న ఎయిమ్స్ ఆసుపత్రి. దీన్ని కేంద్ర ఆరోగ్య శాఖ పీఎంఎస్ఎస్‌వై పథకం కింద ఏర్పాటు చేసింది. దీని వెబ్‌సైట్ పేజీలో 24 గంటల ఎమర్జెన్సీ, డయాలసిస్, క్యాన్సర్ చికిత్స, 35కు పైగా స్పెషాలిటీ విభాగాలు ఉన్నాయని రాసి ఉంది.",
+      "hi": "गुंटूर ज़िले के मंगलगिरि में एम्स अस्पताल, जिसे केंद्रीय स्वास्थ्य मंत्रालय ने पीएमएसएसवाई योजना के तहत बनाया है। इसके वेब पेज पर 24 घंटे की इमरजेंसी, डायलिसिस, कैंसर का इलाज और 35 से ज़्यादा स्पेशलिटी विभाग बताए गए हैं।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for patients who need outpatient, emergency or specialist hospital care.",
+      "te": "ఓపీ, ఎమర్జెన్సీ లేదా స్పెషాలిటీ వైద్యం అవసరమైన రోగుల కోసం.",
+      "hi": "उन मरीज़ों के लिए जिन्हें ओपीडी, इमरजेंसी या स्पेशलिटी इलाज चाहिए।"
+    },
+    "steps": {
+      "en": [
+        "Register at the counter, at a self-registration kiosk or with your ABHA number.",
+        "Come between 8:00 AM and 11:30 AM on weekdays for general OPD registration.",
+        "Go to the emergency department at any hour. It is open 24 hours."
+      ],
+      "te": [
+        "కౌంటర్ దగ్గర, సెల్ఫ్ రిజిస్ట్రేషన్ కియోస్క్‌లో లేదా మీ ఆభా (ABHA) నంబర్‌తో రిజిస్టర్ చేసుకోండి.",
+        "జనరల్ ఓపీ రిజిస్ట్రేషన్ కోసం సోమవారం నుంచి శుక్రవారం వరకు ఉదయం 8:00 నుంచి 11:30 గంటల మధ్య రండి.",
+        "ఎమర్జెన్సీ విభాగానికి ఏ సమయంలోనైనా వెళ్ళండి. అది 24 గంటలూ తెరిచి ఉంటుంది."
+      ],
+      "hi": [
+        "काउंटर पर, सेल्फ़-रजिस्ट्रेशन कियोस्क पर या अपने आभा (ABHA) नंबर से रजिस्ट्रेशन कराएँ।",
+        "जनरल ओपीडी रजिस्ट्रेशन के लिए सोमवार से शुक्रवार सुबह 8:00 से 11:30 बजे के बीच आएँ।",
+        "इमरजेंसी विभाग में किसी भी समय जाएँ। यह 24 घंटे खुला रहता है।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "General OPD registration closes at 11:30 AM on weekdays and 10:30 AM on Saturdays.",
+      "te": "జనరల్ ఓపీ రిజిస్ట్రేషన్ సోమవారం నుంచి శుక్రవారం వరకు ఉదయం 11:30కి, శనివారం ఉదయం 10:30కి ముగుస్తుంది.",
+      "hi": "जनरल ओपीडी रजिस्ट्रेशन सोमवार से शुक्रवार सुबह 11:30 बजे और शनिवार को सुबह 10:30 बजे बंद हो जाता है।"
+    },
+    "contact": {
+      "phone": "08645-280021",
+      "url": "https://www.aiimsmangalagiri.edu.in/hospital-services/"
+    },
+    "source": {
+      "name": "AIIMS Mangalagiri, hospital services",
+      "url": "https://www.aiimsmangalagiri.edu.in/hospital-services/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-pmjay",
+      "ap-ntrvs",
+      "in-janaushadhi",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ruia-tirupati",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Sri Venkateswara Ramnarayan Ruia Government General Hospital (Ruia Hospital)",
+    "state": "AP",
+    "districts": [
+      "Tirupati"
+    ],
+    "needs": [
+      "doctor"
+    ],
+    "service_tags": [
+      "government general hospital",
+      "Ruia Hospital"
+    ],
+    "title": {
+      "en": "Ruia Government General Hospital, Tirupati",
+      "te": "రుయా ప్రభుత్వ సర్వజన ఆసుపత్రి, తిరుపతి",
+      "hi": "रुइया सरकारी जनरल अस्पताल, तिरुपति"
+    },
+    "summary": {
+      "en": "Government general hospital on Alipiri Road, Tirupati, also called Ruia Hospital.",
+      "te": "తిరుపతి అలిపిరి రోడ్డులో ఉన్న ప్రభుత్వ సర్వజన ఆసుపత్రి. దీన్ని రుయా ఆసుపత్రి అని కూడా అంటారు.",
+      "hi": "तिरुपति में अलिपिरी रोड पर सरकारी जनरल अस्पताल, जिसे रुइया अस्पताल भी कहते हैं।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for anyone who needs care at a government general hospital.",
+      "te": "ప్రభుత్వ సర్వజన ఆసుపత్రిలో వైద్యం అవసరమైన ఎవరికైనా.",
+      "hi": "उन सभी के लिए जिन्हें सरकारी जनरल अस्पताल में इलाज चाहिए।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The district page lists no departments or phone number. Ask at the hospital help desk which services run.",
+      "te": "జిల్లా వెబ్‌సైట్ పేజీలో విభాగాల వివరాలు గానీ ఫోన్ నంబర్ గానీ లేవు. ఏ సేవలు అందుబాటులో ఉన్నాయో ఆసుపత్రి హెల్ప్ డెస్క్‌లో అడగండి.",
+      "hi": "ज़िले के पेज पर न विभागों की सूची है, न फ़ोन नंबर। कौन-सी सेवाएँ मिलती हैं, यह अस्पताल की हेल्प डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://tirupati.ap.gov.in/public-utility-category/hospitals/"
+    },
+    "source": {
+      "name": "Tirupati district website, hospitals list",
+      "url": "https://tirupati.ap.gov.in/public-utility-category/hospitals/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-hospitals",
+      "in-pmjay",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ggh-kurnool",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Government General Hospital, Kurnool",
+    "state": "AP",
+    "districts": [
+      "Kurnool"
+    ],
+    "needs": [
+      "doctor"
+    ],
+    "service_tags": [
+      "government general hospital"
+    ],
+    "title": {
+      "en": "Government General Hospital, Kurnool",
+      "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి (జీజీహెచ్), కర్నూలు",
+      "hi": "सरकारी जनरल अस्पताल (जीजीएच), कुरनूल"
+    },
+    "summary": {
+      "en": "Government general hospital on Budhwarpet Road, Kurnool.",
+      "te": "కర్నూలు బుధవారపేట రోడ్డులో ఉన్న ప్రభుత్వ సర్వజన ఆసుపత్రి.",
+      "hi": "कुरनूल में बुधवारपेट रोड पर सरकारी जनरल अस्पताल।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for anyone who needs care at a government general hospital.",
+      "te": "ప్రభుత్వ సర్వజన ఆసుపత్రిలో వైద్యం అవసరమైన ఎవరికైనా.",
+      "hi": "उन सभी के लिए जिन्हें सरकारी जनरल अस्पताल में इलाज चाहिए।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The district page lists no departments or phone number. Ask at the hospital help desk which services run.",
+      "te": "జిల్లా వెబ్‌సైట్ పేజీలో విభాగాల వివరాలు గానీ ఫోన్ నంబర్ గానీ లేవు. ఏ సేవలు అందుబాటులో ఉన్నాయో ఆసుపత్రి హెల్ప్ డెస్క్‌లో అడగండి.",
+      "hi": "ज़िले के पेज पर न विभागों की सूची है, न फ़ोन नंबर। कौन-सी सेवाएँ मिलती हैं, यह अस्पताल की हेल्प डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://kurnool.ap.gov.in/public-utility-category/hospitals/"
+    },
+    "source": {
+      "name": "Kurnool district website, hospitals list",
+      "url": "https://kurnool.ap.gov.in/public-utility-category/hospitals/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-hospitals",
+      "in-pmjay",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ggh-anantapur",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Government General Hospital, Ananthapuramu",
+    "state": "AP",
+    "districts": [
+      "Ananthapuramu"
+    ],
+    "needs": [
+      "doctor"
+    ],
+    "service_tags": [
+      "government general hospital"
+    ],
+    "title": {
+      "en": "Government General Hospital, Ananthapuramu",
+      "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి (జీజీహెచ్), అనంతపురం",
+      "hi": "सरकारी जनरल अस्पताल (जीजीएच), अनंतपुर"
+    },
+    "summary": {
+      "en": "Government general hospital listed on the Ananthapuramu district website, on Government General Hospital Road.",
+      "te": "అనంతపురం జిల్లా వెబ్‌సైట్‌లో పేర్కొన్న ప్రభుత్వ సర్వజన ఆసుపత్రి. ఇది గవర్నమెంట్ జనరల్ హాస్పిటల్ రోడ్డులో ఉంది.",
+      "hi": "अनंतपुर (अनंतपुरमु) ज़िले की वेबसाइट पर दर्ज सरकारी जनरल अस्पताल, जो गवर्नमेंट जनरल हॉस्पिटल रोड पर है।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for anyone who needs care at a government general hospital.",
+      "te": "ప్రభుత్వ సర్వజన ఆసుపత్రిలో వైద్యం అవసరమైన ఎవరికైనా.",
+      "hi": "उन सभी के लिए जिन्हें सरकारी जनरल अस्पताल में इलाज चाहिए।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The district page lists no departments. Call or ask at the help desk which services run.",
+      "te": "జిల్లా పేజీలో విభాగాల వివరాలు లేవు. ఏ సేవలు అందుబాటులో ఉన్నాయో ఫోన్ చేసి గానీ హెల్ప్ డెస్క్‌లో గానీ అడగండి.",
+      "hi": "ज़िले के पेज पर विभागों की सूची नहीं है। कौन-सी सेवाएँ मिलती हैं, यह फ़ोन करके या हेल्प डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": "08554-275043",
+      "url": "https://ananthapuramu.ap.gov.in/public-utility-category/hospitals/"
+    },
+    "source": {
+      "name": "Ananthapuramu district website, hospitals list",
+      "url": "https://ananthapuramu.ap.gov.in/public-utility-category/hospitals/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-hospitals",
+      "in-pmjay",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-cancer-visakhapatnam",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Homi Bhabha Cancer Hospital & Research Centre, Visakhapatnam",
+    "state": "AP",
+    "districts": [
+      "Visakhapatnam"
+    ],
+    "needs": [
+      "cancer"
+    ],
+    "service_tags": [
+      "cancer hospital",
+      "Tata Memorial Centre",
+      "Department of Atomic Energy"
+    ],
+    "title": {
+      "en": "Homi Bhabha Cancer Hospital, Visakhapatnam",
+      "te": "హోమీ భాభా క్యాన్సర్ ఆసుపత్రి, విశాఖపట్నం",
+      "hi": "होमी भाभा कैंसर अस्पताल, विशाखापत्तनम"
+    },
+    "summary": {
+      "en": "Cancer hospital and research centre in Visakhapatnam, part of the Tata Memorial Centre group and supported by the Department of Atomic Energy.",
+      "te": "విశాఖపట్నంలో ఉన్న క్యాన్సర్ ఆసుపత్రి, పరిశోధన కేంద్రం. ఇది టాటా మెమోరియల్ సెంటర్ గ్రూపులో భాగం. అణుశక్తి శాఖ మద్దతుతో నడుస్తుంది.",
+      "hi": "विशाखापत्तनम में कैंसर अस्पताल और रिसर्च सेंटर। यह टाटा मेमोरियल सेंटर समूह का हिस्सा है और इसे परमाणु ऊर्जा विभाग का सहयोग मिलता है।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for people who need cancer care.",
+      "te": "క్యాన్సర్ చికిత్స అవసరమైన వారి కోసం.",
+      "hi": "उन लोगों के लिए जिन्हें कैंसर का इलाज चाहिए।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The hospital website lists online registration and a schedule of charges. Check them before you travel.",
+      "te": "ఆసుపత్రి వెబ్‌సైట్‌లో ఆన్‌లైన్ రిజిస్ట్రేషన్, చార్జీల జాబితా ఉన్నాయి. బయలుదేరే ముందే వాటిని చూసుకోండి.",
+      "hi": "अस्पताल की वेबसाइट पर ऑनलाइन रजिस्ट्रेशन और चार्ज की सूची दी गई है। निकलने से पहले इन्हें देख लें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://hbchrcv.tmc.gov.in/"
+    },
+    "source": {
+      "name": "Homi Bhabha Cancer Hospital & Research Centre, Visakhapatnam website",
+      "url": "https://hbchrcv.tmc.gov.in/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs-cancer",
+      "in-pmjay",
+      "in-ran",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-kgh-visakhapatnam",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "King George Hospital (KGH), Visakhapatnam",
+    "state": "AP",
+    "districts": [
+      "Visakhapatnam"
+    ],
+    "needs": [
+      "doctor"
+    ],
+    "service_tags": [
+      "King George Hospital",
+      "KGH"
+    ],
+    "title": {
+      "en": "King George Hospital (KGH), Visakhapatnam",
+      "te": "కింగ్ జార్జ్ ఆసుపత్రి (కేజీహెచ్), విశాఖపట్నం",
+      "hi": "किंग जॉर्ज अस्पताल (केजीएच), विशाखापत्तनम"
+    },
+    "summary": {
+      "en": "King George Hospital, opposite the District Collector Office in Maharanipeta, Visakhapatnam.",
+      "te": "విశాఖపట్నం మహారాణిపేటలో జిల్లా కలెక్టర్ ఆఫీసు ఎదురుగా ఉన్న కింగ్ జార్జ్ ఆసుపత్రి.",
+      "hi": "किंग जॉर्ज अस्पताल, विशाखापत्तनम के महारानीपेटा में ज़िला कलेक्टर ऑफ़िस के सामने।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for anyone who needs hospital care in Visakhapatnam.",
+      "te": "విశాఖపట్నంలో ఆసుపత్రి వైద్యం అవసరమైన ఎవరికైనా.",
+      "hi": "उन सभी के लिए जिन्हें विशाखापत्तनम में अस्पताल में इलाज चाहिए।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The district page lists no departments or phone number. Ask at the hospital help desk which services run.",
+      "te": "జిల్లా వెబ్‌సైట్ పేజీలో విభాగాల వివరాలు గానీ ఫోన్ నంబర్ గానీ లేవు. ఏ సేవలు అందుబాటులో ఉన్నాయో ఆసుపత్రి హెల్ప్ డెస్క్‌లో అడగండి.",
+      "hi": "ज़िले के पेज पर न विभागों की सूची है, न फ़ोन नंबर। कौन-सी सेवाएँ मिलती हैं, यह अस्पताल की हेल्प डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://visakhapatnam.ap.gov.in/public-utility-category/hospitals/"
+    },
+    "source": {
+      "name": "Visakhapatnam district website, hospitals list",
+      "url": "https://visakhapatnam.ap.gov.in/public-utility-category/hospitals/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-hospitals",
+      "in-pmjay",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ggh-kakinada",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Government General Hospital, Kakinada",
+    "state": "AP",
+    "districts": [
+      "Kakinada"
+    ],
+    "needs": [
+      "doctor"
+    ],
+    "service_tags": [
+      "government general hospital",
+      "teaching hospital",
+      "tertiary care",
+      "Rangaraya Medical College"
+    ],
+    "title": {
+      "en": "Government General Hospital, Kakinada",
+      "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి (జీజీహెచ్), కాకినాడ",
+      "hi": "सरकारी जनरल अस्पताल (जीजीएच), काकीनाडा"
+    },
+    "summary": {
+      "en": "Government general hospital at Kakinada. The district health page calls it a teaching hospital giving tertiary care.",
+      "te": "కాకినాడలో ఉన్న ప్రభుత్వ సర్వజన ఆసుపత్రి. జిల్లా ఆరోగ్య శాఖ పేజీ దీన్ని ఉన్నత స్థాయి (టెర్షియరీ) వైద్యం అందించే బోధనాసుపత్రి అని చెబుతోంది.",
+      "hi": "काकीनाडा में सरकारी जनरल अस्पताल। ज़िले के स्वास्थ्य पेज के अनुसार यह एक टीचिंग अस्पताल है, जहाँ ऊँचे स्तर का (टर्शियरी) इलाज होता है।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for anyone who needs care at a government general hospital.",
+      "te": "ప్రభుత్వ సర్వజన ఆసుపత్రిలో వైద్యం అవసరమైన ఎవరికైనా.",
+      "hi": "उन सभी के लिए जिन्हें सरकारी जनरल अस्पताल में इलाज चाहिए।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The district page lists no departments or phone number. Ask at the hospital help desk which services run.",
+      "te": "జిల్లా వెబ్‌సైట్ పేజీలో విభాగాల వివరాలు గానీ ఫోన్ నంబర్ గానీ లేవు. ఏ సేవలు అందుబాటులో ఉన్నాయో ఆసుపత్రి హెల్ప్ డెస్క్‌లో అడగండి.",
+      "hi": "ज़िले के पेज पर न विभागों की सूची है, न फ़ोन नंबर। कौन-सी सेवाएँ मिलती हैं, यह अस्पताल की हेल्प डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://kakinada.ap.gov.in/?p=27959"
+    },
+    "source": {
+      "name": "Kakinada district website, health department page",
+      "url": "https://kakinada.ap.gov.in/?p=27959",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-hospitals",
+      "in-pmjay",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ggh-guntur",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Government General Hospital, Guntur",
+    "state": "AP",
+    "districts": [
+      "Guntur"
+    ],
+    "needs": [
+      "doctor",
+      "pregnancy",
+      "surgery"
+    ],
+    "service_tags": [
+      "government general hospital",
+      "Guntur Medical College",
+      "deliveries",
+      "operations"
+    ],
+    "title": {
+      "en": "Government General Hospital, Guntur",
+      "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి (జీజీహెచ్), గుంటూరు",
+      "hi": "सरकारी जनरल अस्पताल (जीजीएच), गुंटूर"
+    },
+    "summary": {
+      "en": "Government general hospital in Guntur. A Guntur Medical College page reports about 2,130 outpatients, 48 operations and 27 deliveries a day on average.",
+      "te": "గుంటూరులో ఉన్న ప్రభుత్వ సర్వజన ఆసుపత్రి. గుంటూరు మెడికల్ కాలేజీ పేజీ ప్రకారం ఇక్కడ రోజుకు సగటున సుమారు 2,130 మంది ఓపీ రోగులు వస్తారు, 48 ఆపరేషన్లు, 27 కాన్పులు జరుగుతాయి.",
+      "hi": "गुंटूर में सरकारी जनरल अस्पताल। गुंटूर मेडिकल कॉलेज के एक पेज के अनुसार यहाँ रोज़ औसतन करीब 2,130 मरीज़ ओपीडी में आते हैं, 48 ऑपरेशन होते हैं और 27 डिलीवरी होती हैं।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for anyone who needs care at a government general hospital.",
+      "te": "ప్రభుత్వ సర్వజన ఆసుపత్రిలో వైద్యం అవసరమైన ఎవరికైనా.",
+      "hi": "उन सभी के लिए जिन्हें सरकारी जनरल अस्पताल में इलाज चाहिए।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The page gives hospital figures but no phone number. Ask at the hospital help desk which services run.",
+      "te": "ఆ పేజీలో ఆసుపత్రి లెక్కలు ఉన్నాయి కానీ ఫోన్ నంబర్ లేదు. ఏ సేవలు అందుబాటులో ఉన్నాయో ఆసుపత్రి హెల్ప్ డెస్క్‌లో అడగండి.",
+      "hi": "उस पेज पर अस्पताल के आँकड़े हैं, पर फ़ोन नंबर नहीं। कौन-सी सेवाएँ मिलती हैं, यह अस्पताल की हेल्प डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://gunturmedicalcollege.edu.in/"
+    },
+    "source": {
+      "name": "Guntur Medical College, clinical information",
+      "url": "https://gunturmedicalcollege.edu.in/clinical-information",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-hospitals",
+      "in-pmjay",
+      "in-jssk",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ggh-vijayawada",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Government General Hospital, Vijayawada",
+    "state": "AP",
+    "districts": [
+      "NTR"
+    ],
+    "needs": [
+      "doctor"
+    ],
+    "service_tags": [
+      "government general hospital",
+      "Government Siddhartha Medical College"
+    ],
+    "title": {
+      "en": "Government General Hospital, Vijayawada",
+      "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి (జీజీహెచ్), విజయవాడ",
+      "hi": "सरकारी जनरल अस्पताल (जीजीएच), विजयवाड़ा"
+    },
+    "summary": {
+      "en": "Government general hospital in Vijayawada, NTR district, linked with Government Siddhartha Medical College.",
+      "te": "ఎన్టీఆర్ జిల్లా విజయవాడలో ఉన్న ప్రభుత్వ సర్వజన ఆసుపత్రి. ఇది ప్రభుత్వ సిద్ధార్థ మెడికల్ కాలేజీకి అనుబంధంగా ఉంది.",
+      "hi": "एनटीआर ज़िले के विजयवाड़ा में सरकारी जनरल अस्पताल, जो गवर्नमेंट सिद्धार्थ मेडिकल कॉलेज से जुड़ा है।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for anyone who needs care at a government general hospital.",
+      "te": "ప్రభుత్వ సర్వజన ఆసుపత్రిలో వైద్యం అవసరమైన ఎవరికైనా.",
+      "hi": "उन सभी के लिए जिन्हें सरकारी जनरल अस्पताल में इलाज चाहिए।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The official notice gives no address, departments or phone number. Ask at the hospital help desk which services run.",
+      "te": "అధికారిక నోటీసులో చిరునామా, విభాగాలు, ఫోన్ నంబర్ ఏవీ లేవు. ఏ సేవలు అందుబాటులో ఉన్నాయో ఆసుపత్రి హెల్ప్ డెస్క్‌లో అడగండి.",
+      "hi": "सरकारी नोटिस में न पता है, न विभाग, न फ़ोन नंबर। कौन-सी सेवाएँ मिलती हैं, यह अस्पताल की हेल्प डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://ntr.ap.gov.in/?p=30131"
+    },
+    "source": {
+      "name": "NTR district website, health recruitment notice",
+      "url": "https://ntr.ap.gov.in/?p=30131",
+      "published": "2026-01-22",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-hospitals",
+      "in-pmjay",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  }
+]

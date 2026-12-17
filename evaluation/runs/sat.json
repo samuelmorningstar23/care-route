@@ -1,0 +1,236 @@
+{
+ "group": "sat",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "sat/sat-1",
+   "query_text": "ᱵᱟᱵᱟ ᱨᱮᱭᱟᱜ ᱠᱤᱰᱱᱤ ᱠᱟᱹᱢᱤ ᱵᱟᱝ ᱠᱟᱱᱟ, ᱦᱟᱯᱛᱟ ᱨᱮ ᱟᱭᱢᱟ ᱫᱷᱟᱣ ᱰᱟᱭᱟᱞᱟᱭᱥᱤᱥ ᱞᱟᱹᱠᱛᱤ, ᱟᱞᱮ ᱴᱷᱮᱱ ᱮᱢ ᱞᱟᱹᱜᱤᱫ ᱴᱟᱠᱟ ᱵᱟᱹᱱᱩᱜᱼᱟ ᱪᱮᱫ ᱦᱩᱭᱩᱜᱼᱟ",
+   "query_language": "sat",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmndp"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 871.4,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg",
+    "in-pmnrf"
+   ],
+   "ranked_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg",
+    "in-pmnrf"
+   ],
+   "ranked_scores": [
+    0.7059,
+    0.5949,
+    0.569,
+    0.5565
+   ],
+   "need": "dialysis",
+   "route_ids": [
+    "in-ran",
+    "in-pmndp",
+    "in-ran",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST); like practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8"
+  },
+  {
+   "query_id": "sat/sat-2",
+   "query_text": "ᱤᱧᱟᱜ ᱵᱟᱦᱩ ᱫᱚ ᱦᱤᱡᱩᱜ ᱪᱟᱸᱫᱚ ᱦᱚᱯᱚᱱ ᱧᱟᱢᱟ, ᱦᱟᱥᱯᱟᱛᱟᱞ, ᱨᱟᱱ ᱟᱨ ᱜᱟᱹᱰᱤ ᱵᱷᱟᱲᱟ ᱨᱮᱭᱟᱜ ᱴᱟᱠᱟ ᱚᱠᱟ ᱠᱷᱚᱱ ᱦᱮᱡᱚᱜᱼᱟ, ᱟᱹᱰᱤ ᱵᱷᱟᱵᱱᱟ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ",
+   "query_language": "sat",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1671.3,
+   "turned_away": false,
+   "returned_ids": [
+    "in-jsy",
+    "in-hmdg",
+    "in-jssk",
+    "in-pmmvy",
+    "in-ran"
+   ],
+   "ranked_ids": [
+    "in-jsy",
+    "in-hmdg",
+    "in-jssk",
+    "in-pmmvy",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.5899,
+    0.5869,
+    0.5797,
+    0.5739,
+    0.57
+   ],
+   "need": "pregnancy",
+   "route_ids": [
+    "in-jsy",
+    "in-jssk",
+    "in-pmsma",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST); like data/examples.json ex-2"
+  },
+  {
+   "query_id": "sat/sat-3",
+   "query_text": "ᱟᱭᱳ ᱨᱮᱭᱟᱜ 72 ᱥᱮᱨᱢᱟ, ᱰᱟᱠᱛᱟᱨ ᱚᱯᱨᱮᱥᱚᱱ ᱞᱟᱹᱜᱤᱫ ᱢᱮᱱᱟᱭ, ᱦᱟᱲᱟᱢ ᱵᱩᱰᱷᱤ ᱠᱚ ᱞᱟᱹᱜᱤᱫ ᱡᱟᱦᱟᱱᱟᱜ ᱠᱟᱨᱰ ᱢᱮᱱᱟᱜᱼᱟ ᱥᱮ ᱵᱟᱝ",
+   "query_language": "sat",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1581.1,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay",
+    "in-ran"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.6264,
+    0.5832,
+    0.5809
+   ],
+   "need": "heart",
+   "route_ids": [
+    "in-pmjay",
+    "in-ran",
+    "in-pmjay-hospitals",
+    "in-pmjay-documents",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "sat/sat-4",
+   "query_text": "ᱤᱧᱟᱜ ᱵᱚᱭᱦᱟ ᱨᱮ ᱴᱤᱵᱤ ᱧᱟᱢ ᱮᱱᱟ, ᱨᱟᱱ ᱚᱠᱟᱨᱮ ᱢᱮᱱᱟᱜᱼᱟ ᱟᱨ ᱡᱚᱢᱟᱜ ᱞᱟᱹᱜᱤᱫ ᱦᱚᱸ ᱡᱟᱦᱟᱱᱟᱜ ᱜᱚᱲᱚ ᱢᱮᱱᱟᱜᱼᱟ ᱥᱮ",
+   "query_language": "sat",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2180.3,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "ranked_ids": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "ranked_scores": [
+    0.6728,
+    0.6592,
+    0.6569
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "not_held_out": "close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST); like data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye)"
+  },
+  {
+   "query_id": "sat/sat-5",
+   "query_text": "ᱜᱚᱲᱚᱢ ᱵᱟᱵᱟ ᱨᱮᱭᱟᱜ ᱢᱮᱫ ᱨᱮ ᱯᱩᱸᱰ ᱯᱚᱨᱫᱟ ᱦᱩᱭ ᱟᱠᱟᱱᱟ, ᱫᱷᱩᱸᱣᱟᱹ ᱞᱮᱠᱟ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ, ᱚᱯᱨᱮᱥᱚᱱ ᱵᱤᱱᱟ ᱴᱟᱠᱟ ᱛᱮ ᱚᱠᱟᱨᱮ ᱦᱩᱭᱩᱜᱼᱟ",
+   "query_language": "sat",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-cataract"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1076.6,
+   "turned_away": false,
+   "returned_ids": [
+    "in-cataract"
+   ],
+   "ranked_ids": [
+    "in-cataract"
+   ],
+   "ranked_scores": [
+    0.6116
+   ],
+   "need": "eyes",
+   "route_ids": [
+    "in-cataract",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST); like data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes)"
+  },
+  {
+   "query_id": "sat/sat-6",
+   "query_text": "ᱵᱟᱲᱦ ᱫᱟᱜ ᱛᱮ ᱠᱷᱮᱛ ᱨᱮᱭᱟᱜ ᱫᱷᱟᱱ ᱡᱚᱛᱚ ᱱᱟᱥᱴ ᱮᱱᱟ, ᱯᱷᱚᱥᱚᱞ ᱵᱤᱢᱟ ᱨᱮᱭᱟᱜ ᱴᱟᱠᱟ ᱪᱮᱫ ᱞᱮᱠᱟ ᱧᱟᱢᱚᱜᱼᱟ",
+   "query_language": "sat",
+   "query_scope": "out",
+   "state": "IN",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 1100.4,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-hmdg",
+    "in-pmndp",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.4738,
+    0.4672,
+    0.4643
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  }
+ ]
+}

@@ -1,0 +1,1370 @@
+[
+  {
+    "id": "ap-ntrvs",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Dr NTR Vaidya Seva",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "network hospital",
+      "Vaidya Mithra help desk",
+      "rice card",
+      "Aarogyasri",
+      "free hospital care"
+    ],
+    "title": {
+      "en": "Free hospital treatment for poor families: NTR Vaidya Seva",
+      "te": "పేద కుటుంబాలకు ఉచిత ఆసుపత్రి వైద్యం: ఎన్టీఆర్ వైద్య సేవ",
+      "hi": "गरीब परिवारों के लिए मुफ़्त अस्पताल इलाज: एनटीआर वैद्य सेवा"
+    },
+    "summary": {
+      "en": "Andhra Pradesh state health scheme that pays network hospitals directly for listed treatments. It covers listed therapies in 31 specialties, such as heart, cancer, kidney care and surgery.",
+      "te": "ఇది ఆంధ్రప్రదేశ్ ప్రభుత్వ ఆరోగ్య పథకం. జాబితాలో ఉన్న చికిత్సలకు నెట్‌వర్క్ ఆసుపత్రులకు నేరుగా డబ్బు చెల్లిస్తుంది. గుండె, క్యాన్సర్, కిడ్నీ వైద్యం, సర్జరీ లాంటి 31 విభాగాల్లో జాబితాలో ఉన్న చికిత్సలు ఇందులో వస్తాయి.",
+      "hi": "यह आंध्र प्रदेश सरकार की स्वास्थ्य योजना है। सूची में दिए गए इलाज के लिए यह नेटवर्क अस्पतालों को सीधे पैसे देती है। दिल, कैंसर, किडनी और सर्जरी जैसे 31 विभागों में सूची वाले इलाज इसमें आते हैं।"
+    },
+    "gives": {
+      "en": "Cashless hospital treatment",
+      "te": "ఆసుపత్రిలో క్యాష్‌లెస్ వైద్యం",
+      "hi": "अस्पताल में कैशलेस इलाज"
+    },
+    "who": {
+      "en": "Meant for families with a rice card, and other families with yearly income up to ₹5 lakh within the trust's land, house and car limits.",
+      "te": "రైస్ కార్డు ఉన్న కుటుంబాల కోసం, అలాగే ఏడాది ఆదాయం ₹5 లక్షల వరకు ఉండి, ట్రస్ట్ పెట్టిన భూమి, ఇల్లు, కారు పరిమితుల్లో ఉన్న ఇతర కుటుంబాల కోసం.",
+      "hi": "राइस कार्ड वाले परिवारों के लिए, और ऐसे दूसरे परिवारों के लिए जिनकी सालाना आय ₹5 लाख तक है और जो ट्रस्ट की ज़मीन, घर और कार की सीमाओं के अंदर आते हैं।"
+    },
+    "steps": {
+      "en": [
+        "Apply for the NTR Vaidya Seva health card at your village or ward Sachivalayam.",
+        "Get a referral from the village health clinic, PHC, 104 family physician or emergency ambulance.",
+        "Meet the Aarogya Mithra at the network hospital before treatment starts.",
+        "Call 104 for information or complaints."
+      ],
+      "te": [
+        "మీ గ్రామ లేదా వార్డు సచివాలయంలో ఎన్టీఆర్ వైద్య సేవ హెల్త్ కార్డు కోసం దరఖాస్తు చేయండి.",
+        "విలేజ్ హెల్త్ క్లినిక్, పీహెచ్‌సీ, 104 ఫ్యామిలీ డాక్టర్ లేదా ఎమర్జెన్సీ అంబులెన్స్ నుంచి రిఫరల్ తీసుకోండి.",
+        "చికిత్స మొదలయ్యే ముందు నెట్‌వర్క్ ఆసుపత్రిలో ఆరోగ్య మిత్రను కలవండి.",
+        "సమాచారం లేదా ఫిర్యాదుల కోసం 104కి ఫోన్ చేయండి."
+      ],
+      "hi": [
+        "अपने गाँव या वार्ड सचिवालय में एनटीआर वैद्य सेवा हेल्थ कार्ड के लिए आवेदन करें।",
+        "गाँव के हेल्थ क्लिनिक, पीएचसी, 104 फ़ैमिली डॉक्टर या इमरजेंसी एम्बुलेंस से रेफ़रल लें।",
+        "इलाज शुरू होने से पहले नेटवर्क अस्पताल में आरोग्य मित्र से मिलें।",
+        "जानकारी या शिकायत के लिए 104 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "There is a yearly limit per family. The trust's own pages give two figures, ₹5 lakh and ₹25 lakh, so ask the Aarogya Mithra desk for the current limit.",
+      "te": "ఒక్కో కుటుంబానికి ఏడాదికి ఒక పరిమితి ఉంది. ట్రస్ట్ పేజీల్లోనే ₹5 లక్షలు, ₹25 లక్షలు అని రెండు అంకెలు ఉన్నాయి, కాబట్టి ఇప్పటి పరిమితి ఎంతో ఆరోగ్య మిత్ర డెస్క్‌లో అడగండి.",
+      "hi": "हर परिवार के लिए सालाना एक सीमा है। ट्रस्ट के अपने पेजों पर दो आँकड़े हैं, ₹5 लाख और ₹25 लाख, इसलिए अभी की सीमा आरोग्य मित्र डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": "https://drntrvaidyaseva.ap.gov.in/"
+    },
+    "source": {
+      "name": "Dr NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/asri",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs-documents",
+      "ap-ntrvs-helpline",
+      "ap-ntrvs-hospitals",
+      "ap-rice-card",
+      "ap-recovery-allowance"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ntrvs-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Dr NTR Vaidya Seva",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "104",
+      "helpline",
+      "complaints",
+      "Aarogya Aasara",
+      "toll free"
+    ],
+    "title": {
+      "en": "Health scheme helpline 104: NTR Vaidya Seva questions",
+      "te": "ఆరోగ్య పథకం హెల్ప్‌లైన్ 104: ఎన్టీఆర్ వైద్య సేవ సందేహాలకు",
+      "hi": "स्वास्थ्य योजना हेल्पलाइन 104: एनटीआर वैद्य सेवा के सवालों के लिए"
+    },
+    "summary": {
+      "en": "Call 104 for information and complaints about NTR Vaidya Seva and the Aarogya Aasara recovery allowance.",
+      "te": "ఎన్టీఆర్ వైద్య సేవ, ఆరోగ్య ఆసరా భృతి గురించి సమాచారం, ఫిర్యాదుల కోసం 104కి ఫోన్ చేయండి.",
+      "hi": "एनटीआर वैद्य सेवा और आरोग्य आसरा रिकवरी भत्ते के बारे में जानकारी और शिकायत के लिए 104 पर फ़ोन करें।"
+    },
+    "gives": {
+      "en": "Call 104",
+      "te": "104కి ఫోన్ చేయండి",
+      "hi": "104 पर फ़ोन करें"
+    },
+    "who": {
+      "en": "Meant for patients and families using NTR Vaidya Seva or Aarogya Aasara.",
+      "te": "ఎన్టీఆర్ వైద్య సేవ లేదా ఆరోగ్య ఆసరా వాడుకుంటున్న రోగులు, కుటుంబాల కోసం.",
+      "hi": "एनटीआर वैद्य सेवा या आरोग्य आसरा का इस्तेमाल करने वाले मरीज़ों और परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Call 104 for information or complaints.",
+        "Ask the Aarogya Mithra at the hospital for help during the stay."
+      ],
+      "te": [
+        "సమాచారం లేదా ఫిర్యాదుల కోసం 104కి ఫోన్ చేయండి.",
+        "ఆసుపత్రిలో ఉన్నన్ని రోజులు సాయం కోసం అక్కడి ఆరోగ్య మిత్రను అడగండి."
+      ],
+      "hi": [
+        "जानकारी या शिकायत के लिए 104 पर फ़ोन करें।",
+        "अस्पताल में भर्ती रहने के दौरान मदद के लिए वहाँ के आरोग्य मित्र से पूछें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "104 is for scheme information and complaints. For an ambulance in an emergency, call 108.",
+      "te": "104 పథకం సమాచారం, ఫిర్యాదుల కోసం. ఎమర్జెన్సీలో అంబులెన్స్ కావాలంటే 108కి ఫోన్ చేయండి.",
+      "hi": "104 योजना की जानकारी और शिकायत के लिए है। इमरजेंसी में एम्बुलेंस के लिए 108 पर फ़ोन करें।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": "https://drntrvaidyaseva.ap.gov.in/"
+    },
+    "source": {
+      "name": "Dr NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/entitlements_asri",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-documents",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-108",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "108 emergency ambulance",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "emergency"
+    ],
+    "service_tags": [
+      "108",
+      "ambulance",
+      "emergency",
+      "toll free",
+      "accident"
+    ],
+    "title": {
+      "en": "Emergency ambulance: call 108",
+      "te": "ఎమర్జెన్సీ అంబులెన్స్: 108కి ఫోన్ చేయండి",
+      "hi": "इमरजेंसी एम्बुलेंस: 108 पर फ़ोन करें"
+    },
+    "summary": {
+      "en": "108 is the toll-free number for emergency ambulance services in Andhra Pradesh. The ambulance can also refer patients to NTR Vaidya Seva hospitals.",
+      "te": "ఆంధ్రప్రదేశ్‌లో ఎమర్జెన్సీ అంబులెన్స్ కోసం 108 టోల్ ఫ్రీ నంబర్. అంబులెన్స్ రోగులను ఎన్టీఆర్ వైద్య సేవ ఆసుపత్రులకు రిఫర్ కూడా చేయవచ్చు.",
+      "hi": "आंध्र प्रदेश में इमरजेंसी एम्बुलेंस के लिए 108 टोल-फ़्री नंबर है। एम्बुलेंस मरीज़ों को एनटीआर वैद्य सेवा अस्पतालों में रेफ़र भी कर सकती है।"
+    },
+    "gives": {
+      "en": "Emergency ambulance",
+      "te": "ఎమర్జెన్సీ అంబులెన్స్",
+      "hi": "इमरजेंसी एम्बुलेंस"
+    },
+    "who": {
+      "en": "Meant for anyone in a medical emergency.",
+      "te": "మెడికల్ ఎమర్జెన్సీలో ఉన్న ఎవరికైనా.",
+      "hi": "मेडिकल इमरजेंसी में किसी के भी लिए।"
+    },
+    "steps": {
+      "en": [
+        "Call 108 for an emergency ambulance.",
+        "At the hospital, show the rice card or health card at the NTR Vaidya Seva desk."
+      ],
+      "te": [
+        "ఎమర్జెన్సీ అంబులెన్స్ కోసం 108కి ఫోన్ చేయండి.",
+        "ఆసుపత్రిలో ఎన్టీఆర్ వైద్య సేవ డెస్క్ దగ్గర రైస్ కార్డు లేదా హెల్త్ కార్డు చూపించండి."
+      ],
+      "hi": [
+        "इमरजेंसी एम्बुलेंस के लिए 108 पर फ़ोन करें।",
+        "अस्पताल में एनटीआर वैद्य सेवा डेस्क पर राइस कार्ड या हेल्थ कार्ड दिखाएँ।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "108 is for emergencies. For scheme questions, call 104.",
+      "te": "108 ఎమర్జెన్సీల కోసం. పథకం గురించి సందేహాలకు 104కి ఫోన్ చేయండి.",
+      "hi": "108 इमरजेंसी के लिए है। योजना के सवालों के लिए 104 पर फ़ोन करें।"
+    },
+    "contact": {
+      "phone": "108",
+      "url": null
+    },
+    "source": {
+      "name": "Dr NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/entitlements_asri",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-helpline"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-pension-dialysis",
+    "stop": "pay",
+    "record_type": "cash_support",
+    "scheme_name": "NTR Bharosa Pension",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "dialysis",
+      "kidney"
+    ],
+    "service_tags": [
+      "monthly pension",
+      "dialysis",
+      "chronic kidney disease",
+      "CKD",
+      "Sachivalayam"
+    ],
+    "title": {
+      "en": "Monthly pension for people on dialysis: NTR Bharosa",
+      "te": "డయాలసిస్ చేయించుకునే వారికి నెలవారీ పింఛను: ఎన్టీఆర్ భరోసా",
+      "hi": "डायलिसिस करा रहे लोगों के लिए हर महीने पेंशन: एनटीआर भरोसा"
+    },
+    "summary": {
+      "en": "State pension of ₹10,000 a month for people with chronic kidney disease who are on dialysis in government or network hospitals.",
+      "te": "ప్రభుత్వ లేదా నెట్‌వర్క్ ఆసుపత్రుల్లో డయాలసిస్ చేయించుకుంటున్న దీర్ఘకాల కిడ్నీ వ్యాధి ఉన్నవారికి నెలకు ₹10,000 రాష్ట్ర పింఛను.",
+      "hi": "सरकारी या नेटवर्क अस्पतालों में डायलिसिस करा रहे पुरानी किडनी बीमारी वाले लोगों के लिए ₹10,000 महीने की राज्य पेंशन।"
+    },
+    "gives": {
+      "en": "₹10,000 a month",
+      "te": "నెలకు ₹10,000",
+      "hi": "₹10,000 हर महीने"
+    },
+    "who": {
+      "en": "Meant for people with chronic kidney disease undergoing dialysis in government or network hospitals.",
+      "te": "ప్రభుత్వ లేదా నెట్‌వర్క్ ఆసుపత్రుల్లో డయాలసిస్ చేయించుకుంటున్న దీర్ఘకాల కిడ్నీ వ్యాధి ఉన్నవారి కోసం.",
+      "hi": "सरकारी या नेटवर्क अस्पतालों में डायलिसिस करा रहे पुरानी किडनी बीमारी वाले लोगों के लिए।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Apply at your Grama or Ward Sachivalayam. The page names no document list, so ask there what to bring.",
+      "te": "మీ గ్రామ లేదా వార్డు సచివాలయంలో దరఖాస్తు చేయండి. ఏ పత్రాలు కావాలో పేజీలో లేదు, కాబట్టి ఏమి తీసుకెళ్ళాలో అక్కడే అడగండి.",
+      "hi": "अपने ग्राम या वार्ड सचिवालय में आवेदन करें। पेज पर कागज़ों की कोई सूची नहीं है, इसलिए वहीं पूछें कि क्या लेकर जाना है।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "Eluru district, Government of Andhra Pradesh: NTR Bharosa Pension Scheme",
+      "url": "https://eluru.ap.gov.in/scheme/ntr-bharosa-pension-scheme/",
+      "published": "2025-07-04",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs-dialysis",
+      "ap-ntrvs-hospitals",
+      "in-pmndp",
+      "ap-dialysis-centres"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-pension-chronic",
+    "stop": "pay",
+    "record_type": "cash_support",
+    "scheme_name": "NTR Bharosa Pension",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "transplant",
+      "kidney"
+    ],
+    "service_tags": [
+      "monthly pension",
+      "kidney transplant",
+      "liver transplant",
+      "heart transplant",
+      "CKDu",
+      "elephantiasis",
+      "Sachivalayam"
+    ],
+    "title": {
+      "en": "Monthly pension for transplant and serious kidney illness",
+      "te": "ట్రాన్స్‌ప్లాంట్, తీవ్ర కిడ్నీ వ్యాధికి నెలవారీ పింఛను",
+      "hi": "ट्रांसप्लांट और गंभीर किडनी बीमारी वालों के लिए हर महीने पेंशन"
+    },
+    "summary": {
+      "en": "NTR Bharosa pays ₹10,000 a month to people who had a kidney, liver or heart transplant, and to some people with serious kidney disease who are not on dialysis.",
+      "te": "కిడ్నీ, లివర్ లేదా గుండె ట్రాన్స్‌ప్లాంట్ అయినవారికి, డయాలసిస్ చేయించుకోని కొంతమంది తీవ్ర కిడ్నీ వ్యాధి ఉన్నవారికి ఎన్టీఆర్ భరోసా నెలకు ₹10,000 ఇస్తుంది.",
+      "hi": "एनटीआर भरोसा उन लोगों को ₹10,000 महीना देती है जिनका किडनी, लिवर या दिल का ट्रांसप्लांट हुआ है, और गंभीर किडनी बीमारी वाले कुछ ऐसे लोगों को जो डायलिसिस पर नहीं हैं।"
+    },
+    "gives": {
+      "en": "₹10,000 a month",
+      "te": "నెలకు ₹10,000",
+      "hi": "₹10,000 हर महीने"
+    },
+    "who": {
+      "en": "Meant for people after a kidney, liver or heart transplant, people with serious kidney disease (CKDu) not on dialysis, and people with bilateral grade 4 elephantiasis.",
+      "te": "కిడ్నీ, లివర్ లేదా గుండె ట్రాన్స్‌ప్లాంట్ అయినవారు, డయాలసిస్ చేయించుకోని తీవ్ర కిడ్నీ వ్యాధి (CKDu) ఉన్నవారు, రెండు వైపులా గ్రేడ్ 4 బోదకాలు ఉన్నవారి కోసం.",
+      "hi": "किडनी, लिवर या दिल के ट्रांसप्लांट के बाद के लोगों, डायलिसिस पर न रहने वाले गंभीर किडनी बीमारी (CKDu) वाले लोगों, और दोनों तरफ़ ग्रेड 4 हाथीपाँव वाले लोगों के लिए।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Kidney disease not on dialysis must meet test limits on the page, such as serum creatinine above 5 mg. Apply at your Grama or Ward Sachivalayam.",
+      "te": "డయాలసిస్ చేయించుకోని కిడ్నీ వ్యాధి అయితే, టెస్ట్ ఫలితాలు పేజీలో ఇచ్చిన షరతులకు సరిపోవాలి, ఉదాహరణకు సీరం క్రియాటినిన్ 5 mg కంటే ఎక్కువ ఉండాలి. మీ గ్రామ లేదా వార్డు సచివాలయంలో దరఖాస్తు చేయండి.",
+      "hi": "अगर डायलिसिस नहीं चल रहा, तो पेज पर दी गई जाँच की शर्तें पूरी होनी चाहिए, जैसे सीरम क्रिएटिनिन 5 mg से ज़्यादा हो। अपने ग्राम या वार्ड सचिवालय में आवेदन करें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "Eluru district, Government of Andhra Pradesh: NTR Bharosa Pension Scheme",
+      "url": "https://eluru.ap.gov.in/scheme/ntr-bharosa-pension-scheme/",
+      "published": "2025-07-04",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-hospitals",
+      "ap-pension-dialysis"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-pension-disability",
+    "stop": "pay",
+    "record_type": "cash_support",
+    "scheme_name": "NTR Bharosa Pension",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "disability"
+    ],
+    "service_tags": [
+      "monthly pension",
+      "disability",
+      "differently abled",
+      "leprosy",
+      "Sachivalayam"
+    ],
+    "title": {
+      "en": "Monthly pension for people with disability: NTR Bharosa",
+      "te": "దివ్యాంగులకు నెలవారీ పింఛను: ఎన్టీఆర్ భరోసా",
+      "hi": "दिव्यांग लोगों के लिए हर महीने पेंशन: एनटीआर भरोसा"
+    },
+    "summary": {
+      "en": "NTR Bharosa pays ₹6,000 a month to people with disability and to people with multiple deformities from leprosy. The rate for people who are fully disabled is ₹10,000 a month.",
+      "te": "దివ్యాంగులకు, కుష్టు వ్యాధి వల్ల ఒకటి కంటే ఎక్కువ వైకల్యాలు ఉన్నవారికి ఎన్టీఆర్ భరోసా నెలకు ₹6,000 ఇస్తుంది. పూర్తి వైకల్యం ఉన్నవారికి రేటు నెలకు ₹10,000.",
+      "hi": "एनटीआर भरोसा दिव्यांग लोगों को और कुष्ठ रोग से एक से ज़्यादा विकृति वाले लोगों को ₹6,000 महीना देती है। पूरी तरह दिव्यांग लोगों के लिए यह रकम ₹10,000 महीना है।"
+    },
+    "gives": {
+      "en": "₹6,000 a month",
+      "te": "నెలకు ₹6,000",
+      "hi": "₹6,000 हर महीने"
+    },
+    "who": {
+      "en": "Meant for people with disability and people with multiple deformities from leprosy.",
+      "te": "దివ్యాంగుల కోసం, కుష్టు వ్యాధి వల్ల ఒకటి కంటే ఎక్కువ వైకల్యాలు ఉన్నవారి కోసం.",
+      "hi": "दिव्यांग लोगों और कुष्ठ रोग से एक से ज़्यादा विकृति वाले लोगों के लिए।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The rate depends on the kind of disability. Apply at your Grama or Ward Sachivalayam and ask there which rate applies.",
+      "te": "ఇచ్చే డబ్బు వైకల్యం రకాన్ని బట్టి మారుతుంది. మీ గ్రామ లేదా వార్డు సచివాలయంలో దరఖాస్తు చేసి, ఏ రేటు వర్తిస్తుందో అక్కడే అడగండి.",
+      "hi": "रकम दिव्यांगता के प्रकार पर निर्भर करती है। अपने ग्राम या वार्ड सचिवालय में आवेदन करें और वहीं पूछें कि कौन-सी रकम लागू होती है।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "Eluru district, Government of Andhra Pradesh: NTR Bharosa Pension Scheme",
+      "url": "https://eluru.ap.gov.in/scheme/ntr-bharosa-pension-scheme/",
+      "published": "2025-07-04",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-udid",
+      "ap-ntrvs"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ntrvs-dialysis",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Dr NTR Vaidya Seva",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "dialysis",
+      "kidney"
+    ],
+    "service_tags": [
+      "kidney care",
+      "nephrology",
+      "dialysis",
+      "haemodialysis",
+      "network hospital",
+      "cashless treatment"
+    ],
+    "title": {
+      "en": "Kidney treatment under NTR Vaidya Seva",
+      "te": "ఎన్టీఆర్ వైద్య సేవలో కిడ్నీ వైద్యం",
+      "hi": "एनटीआर वैद्य सेवा में किडनी का इलाज"
+    },
+    "summary": {
+      "en": "Kidney care (nephrology) is one of the 31 categories NTR Vaidya Seva covers at network hospitals. The trust's page does not say which dialysis treatments are covered.",
+      "te": "నెట్‌వర్క్ ఆసుపత్రుల్లో ఎన్టీఆర్ వైద్య సేవ వర్తించే 31 విభాగాల్లో కిడ్నీ వైద్యం (నెఫ్రాలజీ) ఒకటి. ఏ డయాలసిస్ చికిత్సలు ఇందులో వస్తాయో ట్రస్ట్ పేజీలో చెప్పలేదు.",
+      "hi": "नेटवर्क अस्पतालों में एनटीआर वैद्य सेवा जिन 31 विभागों को कवर करती है, उनमें किडनी का इलाज (नेफ्रोलॉजी) एक है। ट्रस्ट के पेज पर यह नहीं लिखा कि डायलिसिस के कौन-से इलाज इसमें आते हैं।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for families covered by NTR Vaidya Seva, such as rice card holders.",
+      "te": "ఎన్టీఆర్ వైద్య సేవ పరిధిలో ఉన్న కుటుంబాల కోసం, ఉదాహరణకు రైస్ కార్డు ఉన్న కుటుంబాలు.",
+      "hi": "एनटीआर वैद्य सेवा में आने वाले परिवारों के लिए, जैसे राइस कार्ड वाले परिवार।"
+    },
+    "steps": {
+      "en": [
+        "Ask the Aarogya Mithra at the hospital desk if dialysis there is under the scheme.",
+        "Call 104 to ask which network hospitals offer kidney care."
+      ],
+      "te": [
+        "అక్కడ చేసే డయాలసిస్ పథకంలో వస్తుందో లేదో ఆసుపత్రి డెస్క్ దగ్గర ఆరోగ్య మిత్రను అడగండి.",
+        "ఏ నెట్‌వర్క్ ఆసుపత్రుల్లో కిడ్నీ వైద్యం ఉందో అడగడానికి 104కి ఫోన్ చేయండి."
+      ],
+      "hi": [
+        "अस्पताल डेस्क पर आरोग्य मित्र से पूछें कि वहाँ का डायलिसिस योजना में आता है या नहीं।",
+        "किन नेटवर्क अस्पतालों में किडनी का इलाज होता है, यह पूछने के लिए 104 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Only listed therapies are covered, and not every hospital is in the network. Ask the Aarogya Mithra desk before starting dialysis.",
+      "te": "జాబితాలో ఉన్న చికిత్సలు మాత్రమే వర్తిస్తాయి, అన్ని ఆసుపత్రులు నెట్‌వర్క్‌లో ఉండవు. డయాలసిస్ మొదలుపెట్టే ముందు ఆరోగ్య మిత్ర డెస్క్‌లో అడగండి.",
+      "hi": "सिर्फ़ सूची वाले इलाज कवर होते हैं, और हर अस्पताल नेटवर्क में नहीं है। डायलिसिस शुरू करने से पहले आरोग्य मित्र डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/asri_hospitalsearch"
+    },
+    "source": {
+      "name": "Dr NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/asri",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs-documents",
+      "ap-ntrvs-helpline",
+      "ap-ntrvs-hospitals",
+      "ap-pension-dialysis",
+      "in-pmndp",
+      "ap-dialysis-centres"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ntrvs-cancer",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Dr NTR Vaidya Seva",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "cancer"
+    ],
+    "service_tags": [
+      "cancer",
+      "medical oncology",
+      "radiation oncology",
+      "surgical oncology",
+      "chemotherapy",
+      "network hospital",
+      "cashless treatment"
+    ],
+    "title": {
+      "en": "Cancer treatment under NTR Vaidya Seva",
+      "te": "ఎన్టీఆర్ వైద్య సేవలో క్యాన్సర్ చికిత్స",
+      "hi": "एनटीआर वैद्य सेवा में कैंसर का इलाज"
+    },
+    "summary": {
+      "en": "NTR Vaidya Seva covers cancer care in three specialties: medical oncology, radiation oncology and surgical oncology, at network hospitals.",
+      "te": "నెట్‌వర్క్ ఆసుపత్రుల్లో ఎన్టీఆర్ వైద్య సేవ మూడు విభాగాల్లో క్యాన్సర్ వైద్యానికి వర్తిస్తుంది: మెడికల్ ఆంకాలజీ, రేడియేషన్ ఆంకాలజీ, సర్జికల్ ఆంకాలజీ.",
+      "hi": "नेटवर्क अस्पतालों में एनटीआर वैद्य सेवा तीन विभागों में कैंसर का इलाज कवर करती है: मेडिकल ऑन्कोलॉजी, रेडिएशन ऑन्कोलॉजी और सर्जिकल ऑन्कोलॉजी।"
+    },
+    "gives": {
+      "en": "Cashless cancer treatment",
+      "te": "క్యాష్‌లెస్ క్యాన్సర్ చికిత్స",
+      "hi": "कैंसर का कैशलेस इलाज"
+    },
+    "who": {
+      "en": "Meant for families covered by NTR Vaidya Seva, such as rice card holders.",
+      "te": "ఎన్టీఆర్ వైద్య సేవ పరిధిలో ఉన్న కుటుంబాల కోసం, ఉదాహరణకు రైస్ కార్డు ఉన్న కుటుంబాలు.",
+      "hi": "एनटीआर वैद्य सेवा में आने वाले परिवारों के लिए, जैसे राइस कार्ड वाले परिवार।"
+    },
+    "steps": {
+      "en": [
+        "Get a referral from a PHC, area hospital or district hospital.",
+        "Meet the Aarogya Mithra at the network hospital help desk.",
+        "Call 104 to ask which network hospitals treat cancer."
+      ],
+      "te": [
+        "పీహెచ్‌సీ, ఏరియా ఆసుపత్రి లేదా జిల్లా ఆసుపత్రి నుంచి రిఫరల్ తీసుకోండి.",
+        "నెట్‌వర్క్ ఆసుపత్రి హెల్ప్ డెస్క్ దగ్గర ఆరోగ్య మిత్రను కలవండి.",
+        "ఏ నెట్‌వర్క్ ఆసుపత్రుల్లో క్యాన్సర్ చికిత్స ఉందో అడగడానికి 104కి ఫోన్ చేయండి."
+      ],
+      "hi": [
+        "पीएचसी, एरिया अस्पताल या ज़िला अस्पताल से रेफ़रल लें।",
+        "नेटवर्क अस्पताल की हेल्प डेस्क पर आरोग्य मित्र से मिलें।",
+        "किन नेटवर्क अस्पतालों में कैंसर का इलाज होता है, यह पूछने के लिए 104 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Only listed therapies are covered. Ask the Aarogya Mithra desk which ones apply before treatment.",
+      "te": "జాబితాలో ఉన్న చికిత్సలు మాత్రమే వర్తిస్తాయి. చికిత్సకు ముందే ఏవి వర్తిస్తాయో ఆరోగ్య మిత్ర డెస్క్‌లో అడగండి.",
+      "hi": "सिर्फ़ सूची वाले इलाज कवर होते हैं। इलाज से पहले आरोग्य मित्र डेस्क पर पूछें कि कौन-से लागू होते हैं।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/asri_hospitalsearch"
+    },
+    "source": {
+      "name": "Dr NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/asri",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs-documents",
+      "ap-ntrvs-helpline",
+      "ap-ntrvs-hospitals",
+      "ap-cancer-visakhapatnam"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ntrvs-heart",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Dr NTR Vaidya Seva",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "heart"
+    ],
+    "service_tags": [
+      "heart surgery",
+      "cardiology",
+      "cardiothoracic surgery",
+      "bypass",
+      "network hospital",
+      "cashless treatment"
+    ],
+    "title": {
+      "en": "Heart treatment and surgery under NTR Vaidya Seva",
+      "te": "ఎన్టీఆర్ వైద్య సేవలో గుండె చికిత్స, ఆపరేషన్",
+      "hi": "एनटीआर वैद्य सेवा में दिल का इलाज और ऑपरेशन"
+    },
+    "summary": {
+      "en": "NTR Vaidya Seva covers cardiology and cardiac and cardiothoracic surgery at network hospitals.",
+      "te": "నెట్‌వర్క్ ఆసుపత్రుల్లో ఎన్టీఆర్ వైద్య సేవ కార్డియాలజీ, గుండె సర్జరీ, కార్డియోథొరాసిక్ సర్జరీకి వర్తిస్తుంది.",
+      "hi": "नेटवर्क अस्पतालों में एनटीआर वैद्य सेवा कार्डियोलॉजी, दिल की सर्जरी और कार्डियोथोरेसिक सर्जरी कवर करती है।"
+    },
+    "gives": {
+      "en": "Cashless heart treatment",
+      "te": "క్యాష్‌లెస్ గుండె చికిత్స",
+      "hi": "दिल का कैशलेस इलाज"
+    },
+    "who": {
+      "en": "Meant for families covered by NTR Vaidya Seva, such as rice card holders.",
+      "te": "ఎన్టీఆర్ వైద్య సేవ పరిధిలో ఉన్న కుటుంబాల కోసం, ఉదాహరణకు రైస్ కార్డు ఉన్న కుటుంబాలు.",
+      "hi": "एनटीआर वैद्य सेवा में आने वाले परिवारों के लिए, जैसे राइस कार्ड वाले परिवार।"
+    },
+    "steps": {
+      "en": [
+        "Get a referral from a PHC, area hospital or district hospital.",
+        "Meet the Aarogya Mithra at the network hospital help desk.",
+        "Call 104 to ask which network hospitals treat heart conditions."
+      ],
+      "te": [
+        "పీహెచ్‌సీ, ఏరియా ఆసుపత్రి లేదా జిల్లా ఆసుపత్రి నుంచి రిఫరల్ తీసుకోండి.",
+        "నెట్‌వర్క్ ఆసుపత్రి హెల్ప్ డెస్క్ దగ్గర ఆరోగ్య మిత్రను కలవండి.",
+        "ఏ నెట్‌వర్క్ ఆసుపత్రుల్లో గుండె జబ్బులకు చికిత్స ఉందో అడగడానికి 104కి ఫోన్ చేయండి."
+      ],
+      "hi": [
+        "पीएचसी, एरिया अस्पताल या ज़िला अस्पताल से रेफ़रल लें।",
+        "नेटवर्क अस्पताल की हेल्प डेस्क पर आरोग्य मित्र से मिलें।",
+        "किन नेटवर्क अस्पतालों में दिल की बीमारियों का इलाज होता है, यह पूछने के लिए 104 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Only listed therapies are covered. In an emergency, go to a network hospital directly or call 108.",
+      "te": "జాబితాలో ఉన్న చికిత్సలు మాత్రమే వర్తిస్తాయి. ఎమర్జెన్సీలో నేరుగా నెట్‌వర్క్ ఆసుపత్రికి వెళ్ళండి లేదా 108కి ఫోన్ చేయండి.",
+      "hi": "सिर्फ़ सूची वाले इलाज कवर होते हैं। इमरजेंसी में सीधे नेटवर्क अस्पताल जाएँ या 108 पर फ़ोन करें।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/asri_hospitalsearch"
+    },
+    "source": {
+      "name": "Dr NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/asri",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs-documents",
+      "ap-ntrvs-helpline",
+      "ap-ntrvs-hospitals",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ntrvs-cochlear",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Dr NTR Vaidya Seva",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "hearing",
+      "child"
+    ],
+    "service_tags": [
+      "cochlear implant",
+      "deaf child",
+      "hearing loss",
+      "ENT surgery",
+      "external processor"
+    ],
+    "title": {
+      "en": "Cochlear implant surgery under NTR Vaidya Seva",
+      "te": "ఎన్టీఆర్ వైద్య సేవలో కాక్లియర్ ఇంప్లాంట్ ఆపరేషన్",
+      "hi": "एनटीआर वैद्य सेवा में कॉक्लियर इम्प्लांट ऑपरेशन"
+    },
+    "summary": {
+      "en": "Cochlear implant surgery is one of the 31 categories NTR Vaidya Seva covers. A trust circular added an extra external processor for children born deaf.",
+      "te": "ఎన్టీఆర్ వైద్య సేవ వర్తించే 31 విభాగాల్లో కాక్లియర్ ఇంప్లాంట్ సర్జరీ ఒకటి. పుట్టుకతో చెవుడు ఉన్న పిల్లలకు అదనంగా ఒక బయటి ప్రాసెసర్‌ను ట్రస్ట్ సర్క్యులర్ ద్వారా చేర్చారు.",
+      "hi": "एनटीआर वैद्य सेवा जिन 31 विभागों को कवर करती है, उनमें कॉक्लियर इम्प्लांट सर्जरी एक है। ट्रस्ट के एक सर्कुलर से जन्म से बहरे बच्चों के लिए एक अतिरिक्त बाहरी प्रोसेसर जोड़ा गया।"
+    },
+    "gives": {
+      "en": "Cochlear implant surgery",
+      "te": "కాక్లియర్ ఇంప్లాంట్ సర్జరీ",
+      "hi": "कॉक्लियर इम्प्लांट सर्जरी"
+    },
+    "who": {
+      "en": "Meant for families covered by NTR Vaidya Seva. The extra processor is meant for children born deaf.",
+      "te": "ఎన్టీఆర్ వైద్య సేవ పరిధిలో ఉన్న కుటుంబాల కోసం. అదనపు ప్రాసెసర్ పుట్టుకతో చెవుడు ఉన్న పిల్లల కోసం.",
+      "hi": "एनटीआर वैद्य सेवा में आने वाले परिवारों के लिए। अतिरिक्त प्रोसेसर जन्म से बहरे बच्चों के लिए है।"
+    },
+    "steps": {
+      "en": [
+        "Meet the Aarogya Mithra at a network hospital that does ENT surgery.",
+        "Call 104 to ask which network hospitals do cochlear implants."
+      ],
+      "te": [
+        "ఈఎన్‌టీ సర్జరీ చేసే నెట్‌వర్క్ ఆసుపత్రిలో ఆరోగ్య మిత్రను కలవండి.",
+        "ఏ నెట్‌వర్క్ ఆసుపత్రుల్లో కాక్లియర్ ఇంప్లాంట్ చేస్తారో అడగడానికి 104కి ఫోన్ చేయండి."
+      ],
+      "hi": [
+        "ईएनटी सर्जरी करने वाले नेटवर्क अस्पताल में आरोग्य मित्र से मिलें।",
+        "किन नेटवर्क अस्पतालों में कॉक्लियर इम्प्लांट होता है, यह पूछने के लिए 104 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The trust follows a separate work flow for cochlear cases, so ask the Aarogya Mithra desk early.",
+      "te": "కాక్లియర్ కేసులకు ట్రస్ట్ వేరే ప్రక్రియ పాటిస్తుంది, కాబట్టి ఆరోగ్య మిత్ర డెస్క్‌లో ముందుగానే అడగండి.",
+      "hi": "कॉक्लियर मामलों के लिए ट्रस्ट अलग प्रक्रिया अपनाता है, इसलिए आरोग्य मित्र डेस्क पर जल्दी पूछ लें।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/asri_hospitalsearch"
+    },
+    "source": {
+      "name": "Dr NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/asri",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs-documents",
+      "ap-ntrvs-helpline",
+      "ap-ntrvs-hospitals"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ntrvs-documents",
+    "stop": "carry",
+    "record_type": "documents",
+    "scheme_name": "Dr NTR Vaidya Seva",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "documents",
+      "rice card",
+      "white card",
+      "health card",
+      "Aarogya Mithra",
+      "Vaidya Mithra",
+      "help desk",
+      "bank passbook"
+    ],
+    "title": {
+      "en": "What to bring for NTR Vaidya Seva, and who to meet",
+      "te": "ఎన్టీఆర్ వైద్య సేవ కోసం ఏమి తీసుకెళ్ళాలి, ఎవరిని కలవాలి",
+      "hi": "एनटीआर वैद्य सेवा के लिए क्या लेकर जाएँ और किससे मिलें"
+    },
+    "summary": {
+      "en": "Bring the rice card, white ration card or NTR Vaidya Seva health card, and any medical reports. At the hospital, find the Vaidya Mithra, who wears an apron, at the help desk near reception.",
+      "te": "రైస్ కార్డు, తెల్ల రేషన్ కార్డు లేదా ఎన్టీఆర్ వైద్య సేవ హెల్త్ కార్డు, మీ దగ్గర ఉన్న మెడికల్ రిపోర్టులు తీసుకెళ్ళండి. ఆసుపత్రిలో రిసెప్షన్ దగ్గర హెల్ప్ డెస్క్‌లో ఆప్రాన్ వేసుకున్న వైద్య మిత్రను కలవండి.",
+      "hi": "राइस कार्ड, सफ़ेद राशन कार्ड या एनटीआर वैद्य सेवा हेल्थ कार्ड, और जो भी मेडिकल रिपोर्ट हों, साथ ले जाएँ। अस्पताल में रिसेप्शन के पास हेल्प डेस्क पर एप्रन पहने वैद्य मित्र को ढूँढें।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for patients and families using NTR Vaidya Seva at a government or network hospital.",
+      "te": "ప్రభుత్వ లేదా నెట్‌వర్క్ ఆసుపత్రిలో ఎన్టీఆర్ వైద్య సేవ వాడుకుంటున్న రోగులు, కుటుంబాల కోసం.",
+      "hi": "सरकारी या नेटवर्क अस्पताल में एनटीआर वैद्य सेवा का इस्तेमाल करने वाले मरीज़ों और परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Go to the NTR Vaidya Seva help desk at the hospital reception.",
+        "Show your card to the Vaidya Mithra, who registers you and takes your photo.",
+        "Give your bank passbook details to the Mithra if you want the recovery allowance."
+      ],
+      "te": [
+        "ఆసుపత్రి రిసెప్షన్ దగ్గర ఉన్న ఎన్టీఆర్ వైద్య సేవ హెల్ప్ డెస్క్‌కి వెళ్ళండి.",
+        "మీ కార్డును వైద్య మిత్రకు చూపించండి. వారు మీ పేరు నమోదు చేసి, ఫోటో తీసుకుంటారు.",
+        "ఆరోగ్య ఆసరా భృతి కావాలంటే మీ బ్యాంక్ పాస్‌బుక్ వివరాలు మిత్రకు ఇవ్వండి."
+      ],
+      "hi": [
+        "अस्पताल के रिसेप्शन पर एनटीआर वैद्य सेवा हेल्प डेस्क पर जाएँ।",
+        "अपना कार्ड वैद्य मित्र को दिखाएँ, जो आपका रजिस्ट्रेशन करते हैं और फ़ोटो लेते हैं।",
+        "अगर आपको रिकवरी भत्ता चाहिए, तो अपनी बैंक पासबुक की जानकारी मित्र को दें।"
+      ]
+    },
+    "carry": {
+      "en": [
+        "Rice card, white ration card or NTR Vaidya Seva health card",
+        "Medical reports, if any",
+        "Bank passbook, for the Aarogya Aasara recovery allowance"
+      ],
+      "te": [
+        "రైస్ కార్డు, తెల్ల రేషన్ కార్డు లేదా ఎన్టీఆర్ వైద్య సేవ హెల్త్ కార్డు",
+        "మెడికల్ రిపోర్టులు (ఉంటే)",
+        "బ్యాంక్ పాస్‌బుక్, ఆరోగ్య ఆసరా భృతి కోసం"
+      ],
+      "hi": [
+        "राइस कार्ड, सफ़ेद राशन कार्ड या एनटीआर वैद्य सेवा हेल्थ कार्ड",
+        "मेडिकल रिपोर्ट, अगर हों",
+        "बैंक पासबुक, आरोग्य आसरा रिकवरी भत्ते के लिए"
+      ]
+    },
+    "caveat": {
+      "en": "At discharge you sign a letter saying you spent no money during the stay. If you were asked to pay, call 104 to complain.",
+      "te": "డిశ్చార్జ్ సమయంలో, ఆసుపత్రిలో ఉన్నన్ని రోజులు మీరు డబ్బు ఏమీ ఖర్చు చేయలేదని ఒక లెటర్ మీద సంతకం చేస్తారు. మిమ్మల్ని డబ్బు కట్టమని అడిగితే, ఫిర్యాదు చేయడానికి 104కి ఫోన్ చేయండి.",
+      "hi": "डिस्चार्ज के समय आप एक पत्र पर साइन करते हैं कि भर्ती के दौरान आपने कोई पैसा खर्च नहीं किया। अगर आपसे पैसे माँगे गए, तो शिकायत के लिए 104 पर फ़ोन करें।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": null
+    },
+    "source": {
+      "name": "Dr NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/faq",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-helpline",
+      "ap-ntrvs-hospitals",
+      "ap-rice-card",
+      "ap-recovery-allowance"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ntrvs-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Dr NTR Vaidya Seva",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "network hospitals",
+      "hospital list",
+      "empanelled hospitals",
+      "specialty search",
+      "district"
+    ],
+    "title": {
+      "en": "Hospitals that take NTR Vaidya Seva: official list",
+      "te": "ఎన్టీఆర్ వైద్య సేవ వర్తించే ఆసుపత్రులు: అధికారిక జాబితా",
+      "hi": "एनटीआर वैद्य सेवा वाले अस्पताल: आधिकारिक सूची"
+    },
+    "summary": {
+      "en": "The trust's website lists empanelled network hospitals by district, location and specialty. The Vaidya Mithra and the 104 helpline also have this list.",
+      "te": "ట్రస్ట్ వెబ్‌సైట్‌లో ఎంప్యానెల్ అయిన నెట్‌వర్క్ ఆసుపత్రుల జాబితా జిల్లా, ప్రాంతం, విభాగం వారీగా ఉంది. వైద్య మిత్ర దగ్గర, 104 హెల్ప్‌లైన్ దగ్గర కూడా ఈ జాబితా ఉంటుంది.",
+      "hi": "ट्रस्ट की वेबसाइट पर नेटवर्क में शामिल अस्पतालों की सूची ज़िले, जगह और विभाग के हिसाब से दी गई है। वैद्य मित्र और 104 हेल्पलाइन के पास भी यह सूची है।"
+    },
+    "gives": {
+      "en": "Network hospital list",
+      "te": "నెట్‌వర్క్ ఆసుపత్రుల జాబితా",
+      "hi": "नेटवर्क अस्पतालों की सूची"
+    },
+    "who": {
+      "en": "Meant for families looking for a hospital that gives cashless treatment under NTR Vaidya Seva.",
+      "te": "ఎన్టీఆర్ వైద్య సేవ కింద క్యాష్‌లెస్ చికిత్స ఇచ్చే ఆసుపత్రి కోసం వెతుకుతున్న కుటుంబాల కోసం.",
+      "hi": "एनटीआर वैद्य सेवा के तहत कैशलेस इलाज देने वाला अस्पताल ढूँढ रहे परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Search the hospital list by district and specialty.",
+        "Call 104 to ask for network hospitals near you."
+      ],
+      "te": [
+        "జిల్లా, విభాగం వారీగా ఆసుపత్రుల జాబితాలో వెతకండి.",
+        "మీ దగ్గర్లోని నెట్‌వర్క్ ఆసుపత్రుల గురించి అడగడానికి 104కి ఫోన్ చేయండి."
+      ],
+      "hi": [
+        "ज़िले और विभाग के हिसाब से अस्पतालों की सूची में खोजें।",
+        "अपने पास के नेटवर्क अस्पतालों के बारे में पूछने के लिए 104 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Hospitals join and leave the network. Ask the hospital help desk before admission.",
+      "te": "ఆసుపత్రులు నెట్‌వర్క్‌లో చేరుతూ, బయటకు వెళ్తూ ఉంటాయి. అడ్మిట్ అయ్యే ముందు ఆసుపత్రి హెల్ప్ డెస్క్‌లో అడగండి.",
+      "hi": "अस्पताल नेटवर्क में जुड़ते और हटते रहते हैं। भर्ती होने से पहले अस्पताल की हेल्प डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/asri_hospitalsearch"
+    },
+    "source": {
+      "name": "Dr NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/faq",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-documents",
+      "ap-ntrvs-helpline"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-recovery-allowance",
+    "stop": "pay",
+    "record_type": "cash_support",
+    "scheme_name": "Aarogya Aasara (post-operative sustenance allowance)",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery"
+    ],
+    "service_tags": [
+      "recovery allowance",
+      "post-operative",
+      "wage loss",
+      "Aarogya Aasara",
+      "bank account"
+    ],
+    "title": {
+      "en": "Money while recovering after surgery: Aarogya Aasara",
+      "te": "ఆపరేషన్ తర్వాత కోలుకునే సమయంలో డబ్బు సాయం: ఆరోగ్య ఆసరా",
+      "hi": "ऑपरेशन के बाद ठीक होने के दौरान पैसे की मदद: आरोग्य आसरा"
+    },
+    "summary": {
+      "en": "After treatment for certain procedures under NTR Vaidya Seva, the trust pays an allowance to make up for income lost during recovery. It is paid into the patient's bank account.",
+      "te": "ఎన్టీఆర్ వైద్య సేవ కింద కొన్ని ప్రొసీజర్లకు చికిత్స అయిన తర్వాత, కోలుకునే రోజుల్లో పోయిన సంపాదనకు బదులుగా ట్రస్ట్ ఒక భృతి చెల్లిస్తుంది. ఇది రోగి బ్యాంక్ ఖాతాలో పడుతుంది.",
+      "hi": "एनटीआर वैद्य सेवा के तहत कुछ प्रोसीजर के इलाज के बाद, ठीक होने के दौरान हुए कमाई के नुकसान की भरपाई के लिए ट्रस्ट एक भत्ता देता है। यह मरीज़ के बैंक खाते में आता है।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for NTR Vaidya Seva patients who had one of the procedures the allowance covers.",
+      "te": "ఈ భృతి వర్తించే ప్రొసీజర్లలో ఏదో ఒకటి చేయించుకున్న ఎన్టీఆర్ వైద్య సేవ రోగుల కోసం.",
+      "hi": "एनटीआर वैद्य सेवा के उन मरीज़ों के लिए जिनका ऐसा कोई प्रोसीजर हुआ है जो इस भत्ते में आता है।"
+    },
+    "steps": {
+      "en": [
+        "Give your bank passbook details to the Aarogya Mithra at the hospital.",
+        "Call 104 for questions or complaints about the allowance."
+      ],
+      "te": [
+        "ఆసుపత్రిలో ఆరోగ్య మిత్రకు మీ బ్యాంక్ పాస్‌బుక్ వివరాలు ఇవ్వండి.",
+        "భృతి గురించి సందేహాలు లేదా ఫిర్యాదుల కోసం 104కి ఫోన్ చేయండి."
+      ],
+      "hi": [
+        "अस्पताल में आरोग्य मित्र को अपनी बैंक पासबुक की जानकारी दें।",
+        "भत्ते से जुड़े सवाल या शिकायत के लिए 104 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [
+        "Bank passbook"
+      ],
+      "te": [
+        "బ్యాంక్ పాస్‌బుక్"
+      ],
+      "hi": [
+        "बैंक पासबुक"
+      ]
+    },
+    "caveat": {
+      "en": "Paid only for some procedures. Ask the Aarogya Mithra if yours is one, before discharge.",
+      "te": "కొన్ని ప్రొసీజర్లకు మాత్రమే ఇస్తారు. మీది వాటిలో ఉందో లేదో డిశ్చార్జ్‌కి ముందే ఆరోగ్య మిత్రను అడగండి.",
+      "hi": "यह सिर्फ़ कुछ प्रोसीजर के लिए दिया जाता है। डिस्चार्ज से पहले आरोग्य मित्र से पूछें कि आपका प्रोसीजर इनमें है या नहीं।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": null
+    },
+    "source": {
+      "name": "Dr NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/entitlements_asri",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-documents",
+      "ap-ntrvs-helpline"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-ehs",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Employees Health Scheme (EHS)",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery"
+    ],
+    "service_tags": [
+      "state government employees",
+      "pensioners",
+      "cashless treatment",
+      "EHS card",
+      "network hospital"
+    ],
+    "title": {
+      "en": "Cashless treatment for state employees: EHS",
+      "te": "రాష్ట్ర ఉద్యోగులకు క్యాష్‌లెస్ చికిత్స: ఈహెచ్‌ఎస్",
+      "hi": "राज्य कर्मचारियों के लिए कैशलेस इलाज: ईएचएस"
+    },
+    "summary": {
+      "en": "The Employees Health Scheme gives cashless treatment to Andhra Pradesh government employees, pensioners and their dependent family, in place of medical reimbursement.",
+      "te": "ఉద్యోగుల ఆరోగ్య పథకం (ఈహెచ్‌ఎస్) ఆంధ్రప్రదేశ్ ప్రభుత్వ ఉద్యోగులు, పింఛనుదారులు, వారిపై ఆధారపడిన కుటుంబ సభ్యులకు మెడికల్ రీయింబర్స్‌మెంట్‌కు బదులుగా క్యాష్‌లెస్ చికిత్స ఇస్తుంది.",
+      "hi": "कर्मचारी स्वास्थ्य योजना (ईएचएस) आंध्र प्रदेश के सरकारी कर्मचारियों, पेंशनरों और उन पर निर्भर परिवार के सदस्यों को मेडिकल रीइम्बर्समेंट की जगह कैशलेस इलाज देती है।"
+    },
+    "gives": {
+      "en": "Cashless hospital treatment",
+      "te": "ఆసుపత్రిలో క్యాష్‌లెస్ వైద్యం",
+      "hi": "अस्पताल में कैशलेस इलाज"
+    },
+    "who": {
+      "en": "Meant for serving and retired Andhra Pradesh state government employees and their dependent family members.",
+      "te": "సర్వీసులో ఉన్న, రిటైర్ అయిన ఆంధ్రప్రదేశ్ రాష్ట్ర ప్రభుత్వ ఉద్యోగులు, వారిపై ఆధారపడిన కుటుంబ సభ్యుల కోసం.",
+      "hi": "आंध्र प्रदेश के मौजूदा और रिटायर्ड राज्य सरकारी कर्मचारियों और उन पर निर्भर परिवार के सदस्यों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Get the EHS card through the trust website.",
+        "Use an empanelled hospital from the EHS hospital list."
+      ],
+      "te": [
+        "ట్రస్ట్ వెబ్‌సైట్ ద్వారా ఈహెచ్‌ఎస్ కార్డు తీసుకోండి.",
+        "ఈహెచ్‌ఎస్ ఆసుపత్రుల జాబితాలో ఉన్న ఎంప్యానెల్ ఆసుపత్రికి వెళ్ళండి."
+      ],
+      "hi": [
+        "ट्रस्ट की वेबसाइट के ज़रिए ईएचएस कार्ड लें।",
+        "ईएचएस अस्पताल सूची में से किसी सूचीबद्ध अस्पताल में जाएँ।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Employees and pensioners pay a monthly contribution of ₹225 or ₹300, by pay grade.",
+      "te": "ఉద్యోగులు, పింఛనుదారులు పే గ్రేడ్‌ను బట్టి నెలకు ₹225 లేదా ₹300 చందా కడతారు.",
+      "hi": "कर्मचारी और पेंशनर वेतन ग्रेड के हिसाब से हर महीने ₹225 या ₹300 का योगदान देते हैं।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/ehs"
+    },
+    "source": {
+      "name": "Dr NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/ehs",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs-hospitals"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-rice-card",
+    "stop": "carry",
+    "record_type": "documents",
+    "scheme_name": "Rice card",
+    "state": "AP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "rice card",
+      "white ration card",
+      "proof",
+      "NTR Vaidya Seva"
+    ],
+    "title": {
+      "en": "Rice card: proof for NTR Vaidya Seva",
+      "te": "రైస్ కార్డు: ఎన్టీఆర్ వైద్య సేవకు రుజువు",
+      "hi": "राइस कार्ड: एनटीआर वैद्य सेवा के लिए सबूत"
+    },
+    "summary": {
+      "en": "The trust's eligibility page lists rice card holders among the families NTR Vaidya Seva is meant for. Carry the rice card when you seek treatment.",
+      "te": "ఎన్టీఆర్ వైద్య సేవ ఏ కుటుంబాల కోసమో ట్రస్ట్ అర్హత పేజీలో ఇచ్చిన జాబితాలో రైస్ కార్డు ఉన్న కుటుంబాలు కూడా ఉన్నాయి. చికిత్సకు వెళ్ళేటప్పుడు రైస్ కార్డు తీసుకెళ్ళండి.",
+      "hi": "ट्रस्ट के पात्रता पेज पर एनटीआर वैद्य सेवा जिन परिवारों के लिए बताई गई है, उनमें राइस कार्ड वाले परिवार भी हैं। इलाज के लिए जाते समय राइस कार्ड साथ ले जाएँ।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for families who hold a rice card in Andhra Pradesh.",
+      "te": "ఆంధ్రప్రదేశ్‌లో రైస్ కార్డు ఉన్న కుటుంబాల కోసం.",
+      "hi": "आंध्र प्रदेश में राइस कार्ड रखने वाले परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Carry the rice card to the PHC, government hospital or network hospital.",
+        "Show it to the Vaidya Mithra at the help desk."
+      ],
+      "te": [
+        "పీహెచ్‌సీ, ప్రభుత్వ ఆసుపత్రి లేదా నెట్‌వర్క్ ఆసుపత్రికి రైస్ కార్డు తీసుకెళ్ళండి.",
+        "హెల్ప్ డెస్క్ దగ్గర వైద్య మిత్రకు దాన్ని చూపించండి."
+      ],
+      "hi": [
+        "पीएचसी, सरकारी अस्पताल या नेटवर्क अस्पताल में राइस कार्ड साथ ले जाएँ।",
+        "हेल्प डेस्क पर वैद्य मित्र को इसे दिखाएँ।"
+      ]
+    },
+    "carry": {
+      "en": [
+        "Rice card"
+      ],
+      "te": [
+        "రైస్ కార్డు"
+      ],
+      "hi": [
+        "राइस कार्ड"
+      ]
+    },
+    "caveat": {
+      "en": "Families without a rice card can ask at the Sachivalayam about the income rules.",
+      "te": "రైస్ కార్డు లేని కుటుంబాలు ఆదాయ నియమాల గురించి సచివాలయంలో అడగవచ్చు.",
+      "hi": "जिन परिवारों के पास राइस कार्ड नहीं है, वे आय के नियमों के बारे में सचिवालय में पूछ सकते हैं।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "Dr NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+      "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/am-i-eligible",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs",
+      "ap-ntrvs-documents"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ap-mothers-vehicle",
+    "stop": "go",
+    "record_type": "service",
+    "scheme_name": "Thalli Bidda Express",
+    "state": "AP",
+    "districts": [
+      "Visakhapatnam"
+    ],
+    "needs": [
+      "pregnancy",
+      "child"
+    ],
+    "service_tags": [
+      "drop back home",
+      "after delivery",
+      "new mother",
+      "public health facility",
+      "transport",
+      "Thalli Bidda"
+    ],
+    "title": {
+      "en": "Ride home after delivery: Thalli Bidda Express",
+      "te": "డెలివరీ తర్వాత ఇంటికి వాహనం: తల్లి బిడ్డ ఎక్స్‌ప్రెస్",
+      "hi": "डिलीवरी के बाद घर तक गाड़ी: तल्ली बिड्डा एक्सप्रेस"
+    },
+    "summary": {
+      "en": "Under Thalli Bidda Express, women who give birth in a public health facility are dropped back home safely.",
+      "te": "తల్లి బిడ్డ ఎక్స్‌ప్రెస్ కింద, ప్రభుత్వ ఆరోగ్య కేంద్రంలో కాన్పు అయిన మహిళలను సురక్షితంగా ఇంటికి చేరుస్తారు.",
+      "hi": "तल्ली बिड्डा एक्सप्रेस के तहत, सरकारी स्वास्थ्य केंद्र में बच्चे को जन्म देने वाली महिलाओं को सुरक्षित घर वापस छोड़ा जाता है।"
+    },
+    "gives": {
+      "en": "Ride home after delivery",
+      "te": "డెలివరీ తర్వాత ఇంటికి వాహనం",
+      "hi": "डिलीवरी के बाद घर तक गाड़ी"
+    },
+    "who": {
+      "en": "Meant for women who give birth in a public health facility.",
+      "te": "ప్రభుత్వ ఆరోగ్య కేంద్రంలో కాన్పు అయ్యే మహిళల కోసం.",
+      "hi": "सरकारी स्वास्थ्य केंद्र में बच्चे को जन्म देने वाली महिलाओं के लिए।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "This comes from the Visakhapatnam district health page, for births in public health facilities. Ask the hospital staff about the vehicle before discharge.",
+      "te": "ఈ సమాచారం విశాఖపట్నం జిల్లా ఆరోగ్య పేజీ నుంచి తీసుకున్నది. ఇది ప్రభుత్వ ఆరోగ్య కేంద్రాల్లో జరిగే కాన్పులకు. డిశ్చార్జ్‌కి ముందే వాహనం గురించి ఆసుపత్రి సిబ్బందిని అడగండి.",
+      "hi": "यह जानकारी विशाखापत्तनम ज़िले के स्वास्थ्य पेज से ली गई है और सरकारी स्वास्थ्य केंद्रों में होने वाले प्रसव के लिए है। डिस्चार्ज से पहले अस्पताल के स्टाफ़ से गाड़ी के बारे में पूछें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "Visakhapatnam district, Government of Andhra Pradesh: Health",
+      "url": "https://visakhapatnam.ap.gov.in/health/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-jssk",
+      "in-jsy",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  }
+]

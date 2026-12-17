@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+brx-1,"आंनि आफानि हप्ताआव खेबथाम खेबब्रै डायलिसिस खालामनो नांगौ, जोंआ बेनि रां होनो हाया, सोर हेफाजाब होगोन",brx,devanagari,in-pmndp,in_scope,IN,"dialysis several times a week, family cannot pay"
+brx-2,"आंनि हिनजावआ उननि दानाव गथ' जोनोम होगोन। हस्पिताल, दावाय आरो गाड़ि भारानि खरसा माखै जागोन, गोसो जोबोद गिनायो",brx,devanagari,in-jssk;in-jsy;in-pmsma;in-pmmvy,in_scope,IN,"birth next month, worry about hospital, medicine and vehicle cost"
+brx-3,"आंनि आयैनि बैसो 72, बिनि अपारेसन खालामनांगौ। बैसो जानाय मानसिफोरनि थाखाय स्वास्थ्यनि कार्ड बादि जेबो दंना",brx,devanagari,in-pmjay-70plus;in-pmjay,in_scope,IN,"mother aged 72 needs operation, health card for old people"
+brx-4,आंनि आदानि टिबि जादों। बिनि दावाय आरो जानाय-लोंनायनि थाखाय बबेयाव हेफाजाब नागिरनो,brx,devanagari,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in_scope,IN,"brother has TB, medicine and food help"
+brx-5,"आंनि बोरायनि मेगनआ धुवां बादि जादों, मोजाङै नुनो हाया। बबेयाव बेसेन गैयै अपारेसन खालामो",brx,devanagari,in-cataract,in_scope,IN,"grandfather's eyes cloudy, where is free operation; kinship word to check"
+brx-6,"बानाया आंनि आबाद गासै नष्ट खालामदों, आबादनि बिमानि रां माबोरै मोननो हागौ",brx,devanagari,,out_of_scope,IN,"crop insurance after flood, not a health need"

@@ -1,0 +1,41 @@
+id,split,question,expected_words
+d01,cal,What are the signs of dengue?,dengue
+d02,cal,डेंगू से कैसे बचें?,dengue
+d03,cal,How do I register for OPD at a government hospital?,opd|regist
+d04,cal,What rights do patients have?,right
+d05,cal,நீரிழிவு நோயின் அறிகுறிகள் என்ன?,diabet
+d06,cal,"A dog bit my son, what should we do first?",rabies|bite
+d07,cal,Which vaccines does a newborn need?,immuni|vaccin
+d08,cal,ক্যান্সারের লক্ষণ কী?,cancer
+d09,cal,మలేరియా లక్షణాలు ఏమిటి?,malaria
+d10,cal,hepatitis b kaise failta hai,hepatitis
+d11,cal,How do I renew my passport?,
+d12,cal,best phone under 15000,
+d13,cal,ट्रेन का टिकट कैसे बुक करें,
+d14,cal,weather tomorrow in Delhi,
+d15,cal,who won the election,
+d16,cal,tractor loan interest rate,
+d17,cal,పాన్ కార్డు ఎలా తీసుకోవాలి,
+d18,cal,recipe for biryani,
+d19,cal,income tax refund status,
+d20,cal,how to learn guitar,
+d21,test,How long does TB treatment take?,tb|tubercul
+d22,test,Can TB spread from one person to another?,tb|tubercul
+d23,test,What are danger signs in pregnancy?,pregnan
+d24,test,When should my baby get the measles vaccine?,immuni|vaccin|measles
+d25,test,"bukhar aur badan dard, dengue ho sakta hai kya",dengue|malaria
+d26,test,மலேரியா எப்படிப் பரவுகிறது?,malaria
+d27,test,হার্ট অ্যাটাকের লক্ষণ কী কী?,heart
+d28,test,एचआईवी कैसे फैलता है?,hiv|aids
+d29,test,"Someone is hurt in a road accident, how can I help?",accident|first aid|emergency
+d30,test,Can a hospital refuse to give me my medical records?,right|record|charter
+d31,test,ప్రభుత్వ ఆసుపత్రిలో ఓపీ సమయాలు ఏమిటి?,opd|timing
+d32,test,How do I complain about a government hospital?,griev|complain
+d33,test,How do I get a driving licence?,
+d34,test,cheap flights to Goa,
+d35,test,क्रिकेट का स्कोर क्या है,
+d36,test,which college is best for engineering,
+d37,test,how to file a police complaint for a lost phone,
+d38,test,விவசாயக் கடன் எப்படிப் பெறுவது?,
+d39,test,good movies to watch,
+d40,test,how to start a small shop,

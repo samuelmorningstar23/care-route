@@ -1,0 +1,5 @@
+# Extra packages for PARAM2_MODE=local (open Param 2 Embedding weights on this machine).
+-r requirements.txt
+torch==2.15.0
+transformers==5.27.1
+safetensors==0.8.0

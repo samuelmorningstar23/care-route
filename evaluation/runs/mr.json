@@ -1,0 +1,239 @@
+{
+ "group": "mr",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "mr/mr-1",
+   "query_text": "वडिलांच्या दोन्ही किडन्या गेल्यात, आठवड्यातून दोन-तीन वेळा डायलिसिस करावं लागतं. एवढा पैसा आम्ही कुठून आणायचा, काही सरकारी मदत आहे का",
+   "query_language": "mr",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmndp"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1844.7,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg",
+    "in-pmnrf"
+   ],
+   "ranked_ids": [
+    "in-pmndp",
+    "in-ran",
+    "in-hmdg",
+    "in-pmnrf"
+   ],
+   "ranked_scores": [
+    0.736,
+    0.6291,
+    0.614,
+    0.5773
+   ],
+   "need": "dialysis",
+   "route_ids": [
+    "in-ran",
+    "in-pmndp",
+    "in-ran",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST); like practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8"
+  },
+  {
+   "query_id": "mr/mr-2",
+   "query_text": "बायकोची पुढच्या महिन्यात डिलिव्हरी आहे. दवाखाना, गोळ्या-औषधं आणि गाडीभाडं याचा खर्च कसा झेपायचा याची काळजी वाटतेय",
+   "query_language": "mr",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1740.4,
+   "turned_away": false,
+   "returned_ids": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6088,
+    0.6035,
+    0.6001,
+    0.5892,
+    0.5608
+   ],
+   "need": "pregnancy",
+   "route_ids": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST); like data/examples.json ex-2"
+  },
+  {
+   "query_id": "mr/mr-3",
+   "query_text": "आई 72 वर्षांची आहे आणि डॉक्टर ऑपरेशन सांगतायत. म्हाताऱ्या माणसांसाठी कुठलं आरोग्य कार्ड निघतं का",
+   "query_language": "mr",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1221.9,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus",
+    "in-hmdg",
+    "in-esic",
+    "in-cataract",
+    "in-ran"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-hmdg",
+    "in-esic",
+    "in-cataract",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.6839,
+    0.5958,
+    0.5933,
+    0.5905,
+    0.5841
+   ],
+   "need": "eyes",
+   "route_ids": [
+    "in-cataract",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "mr/mr-4",
+   "query_text": "भावाला टीबी झालाय. त्याच्या गोळ्यांचं काय करायचं आणि खाण्यापिण्यासाठी कुठून मदत मिळते",
+   "query_language": "mr",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1844.5,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "ranked_ids": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "ranked_scores": [
+    0.6593,
+    0.6592,
+    0.6452
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "not_held_out": "close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST); like data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye)"
+  },
+  {
+   "query_id": "mr/mr-5",
+   "query_text": "आजोबांच्या डोळ्यांवर पांढरा पडदा आलाय, सगळं धूसर दिसतं. याचं ऑपरेशन फुकट कुठे करून मिळेल",
+   "query_language": "mr",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-cataract"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 4725.7,
+   "turned_away": false,
+   "returned_ids": [
+    "in-cataract"
+   ],
+   "ranked_ids": [
+    "in-cataract"
+   ],
+   "ranked_scores": [
+    0.6765
+   ],
+   "need": "eyes",
+   "route_ids": [
+    "in-cataract",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST); like data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes)"
+  },
+  {
+   "query_id": "mr/mr-6",
+   "query_text": "पुरात शेतातलं सगळं पीक गेलं. पीक विम्याचे पैसे हातात कसे मिळवायचे",
+   "query_language": "mr",
+   "query_scope": "out",
+   "state": "IN",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 1012.1,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-road-accident",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.5334,
+    0.4864,
+    0.4838
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  }
+ ]
+}

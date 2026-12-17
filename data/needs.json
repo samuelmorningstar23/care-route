@@ -1,0 +1,292 @@
+[
+  {
+    "id": "dialysis",
+    "label": {
+      "en": "Dialysis",
+      "te": "డయాలసిస్",
+      "hi": "डायलिसिस"
+    },
+    "general": false,
+    "describe": [
+      "Kidneys have failed and the person needs dialysis every week.",
+      "కిడ్నీలు పనిచేయడం లేదు, వారం వారం డయాలసిస్ చేయించాలి.",
+      "गुर्दे खराब हो गए हैं, हर हफ्ते डायलिसिस कराना पड़ता है।"
+    ]
+  },
+  {
+    "id": "kidney",
+    "label": {
+      "en": "Kidney disease",
+      "te": "కిడ్నీ వ్యాధి",
+      "hi": "किडनी की बीमारी"
+    },
+    "general": false,
+    "describe": [
+      "Kidney disease, kidneys not working well.",
+      "కిడ్నీ జబ్బు, కిడ్నీలు పాడయ్యాయి.",
+      "किडनी की बीमारी, गुर्दे ठीक से काम नहीं कर रहे।"
+    ]
+  },
+  {
+    "id": "cancer",
+    "label": {
+      "en": "Cancer",
+      "te": "క్యాన్సర్",
+      "hi": "कैंसर"
+    },
+    "general": false,
+    "describe": [
+      "Cancer: tumour, chemotherapy, radiotherapy or cancer surgery.",
+      "క్యాన్సర్, గడ్డ, కీమోథెరపీ, రేడియేషన్ చికిత్స.",
+      "कैंसर, गाँठ, कीमोथेरेपी, रेडिएशन का इलाज।"
+    ]
+  },
+  {
+    "id": "heart",
+    "label": {
+      "en": "Heart treatment",
+      "te": "గుండె చికిత్స",
+      "hi": "दिल का इलाज"
+    },
+    "general": false,
+    "describe": [
+      "Heart attack, stent, bypass or heart operation.",
+      "గుండెపోటు, గుండె ఆపరేషన్, స్టెంట్, బైపాస్.",
+      "दिल का दौरा, दिल का ऑपरेशन, स्टेंट, बाईपास।"
+    ]
+  },
+  {
+    "id": "pregnancy",
+    "label": {
+      "en": "Pregnancy and birth",
+      "te": "గర్భం, కాన్పు",
+      "hi": "गर्भावस्था और प्रसव"
+    },
+    "general": false,
+    "describe": [
+      "Pregnant woman: check-ups, hospital delivery, labour pains, birth.",
+      "గర్భిణి, కాన్పు, డెలివరీ, ప్రసవం, నెలవారీ చెకప్.",
+      "गर्भवती महिला, डिलीवरी, प्रसव, जच्चा-बच्चा, जाँच।"
+    ]
+  },
+  {
+    "id": "child",
+    "label": {
+      "en": "Newborn and child",
+      "te": "పిల్లల ఆరోగ్యం",
+      "hi": "नवजात और बच्चे"
+    },
+    "general": false,
+    "describe": [
+      "A newborn baby or child is ill or was born with a defect.",
+      "పసిబిడ్డకి లేదా పిల్లలకి జబ్బు, పుట్టుకతో వచ్చిన లోపం.",
+      "नवजात या बच्चे की बीमारी, जन्म से कोई दोष।"
+    ]
+  },
+  {
+    "id": "tb",
+    "label": {
+      "en": "Tuberculosis",
+      "te": "క్షయ (టీబీ)",
+      "hi": "टीबी"
+    },
+    "general": false,
+    "describe": [
+      "Tuberculosis: cough for weeks, TB test, TB medicines.",
+      "టీబీ, క్షయ, వారాల తరబడి దగ్గు, టీబీ మందులు.",
+      "टीबी, हफ्तों से खाँसी, टीबी की दवा।"
+    ]
+  },
+  {
+    "id": "eyes",
+    "label": {
+      "en": "Eye care",
+      "te": "కంటి చికిత్స",
+      "hi": "आँखों का इलाज"
+    },
+    "general": false,
+    "describe": [
+      "Cataract, poor eyesight, eye operation.",
+      "కంటి చూపు మందగించింది, శుక్లం, కంటి ఆపరేషన్.",
+      "मोतियाबिंद, कम दिखना, आँख का ऑपरेशन।"
+    ]
+  },
+  {
+    "id": "surgery",
+    "label": {
+      "en": "Surgery and hospital bills",
+      "te": "ఆపరేషన్, ఆసుపత్రి ఖర్చు",
+      "hi": "ऑपरेशन और अस्पताल का खर्च"
+    },
+    "general": true,
+    "describe": [
+      "An operation or hospital stay costs more than the family can pay.",
+      "ఆపరేషన్, ఆసుపత్రి ఖర్చు భరించలేకపోతున్నాం.",
+      "ऑपरेशन या अस्पताल का खर्च नहीं उठा सकते।"
+    ]
+  },
+  {
+    "id": "medicines",
+    "label": {
+      "en": "Low-cost medicines",
+      "te": "తక్కువ ధర మందులు",
+      "hi": "सस्ती दवाएँ"
+    },
+    "general": true,
+    "describe": [
+      "Monthly medicines cost too much, cheaper medicines needed.",
+      "ప్రతి నెలా మందుల ఖర్చు ఎక్కువ, తక్కువ ధరకి మందులు కావాలి.",
+      "हर महीने दवाइयाँ बहुत महँगी हैं, सस्ती दवा चाहिए।"
+    ]
+  },
+  {
+    "id": "mental",
+    "label": {
+      "en": "Mental health",
+      "te": "మానసిక ఆరోగ్యం",
+      "hi": "मानसिक स्वास्थ्य"
+    },
+    "general": false,
+    "describe": [
+      "Depression, anxiety, sadness or other mental illness.",
+      "మానసిక ఒత్తిడి, దిగులు, డిప్రెషన్, ఆందోళన.",
+      "मानसिक तनाव, उदासी, डिप्रेशन, घबराहट।"
+    ]
+  },
+  {
+    "id": "elderly",
+    "label": {
+      "en": "Older people",
+      "te": "వృద్ధుల ఆరోగ్యం",
+      "hi": "बुज़ुर्गों का इलाज"
+    },
+    "general": true,
+    "describe": [
+      "Treatment for an old parent or grandparent aged 70 or above.",
+      "డెబ్బై ఏళ్లు దాటిన పెద్దవాళ్ళకి వైద్యం.",
+      "सत्तर साल से ऊपर के बुज़ुर्ग का इलाज।"
+    ]
+  },
+  {
+    "id": "disability",
+    "label": {
+      "en": "Disability",
+      "te": "వైకల్యం",
+      "hi": "दिव्यांगता"
+    },
+    "general": false,
+    "describe": [
+      "A disabled person needs a disability certificate, pension or aids.",
+      "దివ్యాంగులకు పెన్షన్, వైకల్య సర్టిఫికెట్.",
+      "दिव्यांग व्यक्ति, विकलांगता प्रमाण पत्र और पेंशन।"
+    ]
+  },
+  {
+    "id": "diabetes",
+    "label": {
+      "en": "Diabetes and blood pressure",
+      "te": "షుగర్, బీపీ",
+      "hi": "शुगर और बीपी"
+    },
+    "general": false,
+    "describe": [
+      "Diabetes, high sugar or high blood pressure.",
+      "షుగర్, బీపీ, మధుమేహం, రక్తపోటు.",
+      "शुगर, मधुमेह, हाई बीपी।"
+    ]
+  },
+  {
+    "id": "hearing",
+    "label": {
+      "en": "Hearing loss",
+      "te": "వినికిడి లోపం",
+      "hi": "सुनने की समस्या"
+    },
+    "general": false,
+    "describe": [
+      "Cannot hear, deafness, hearing aid or cochlear implant.",
+      "చెవులు వినిపించడం లేదు, చెవుడు, కాక్లియర్ ఇంప్లాంట్.",
+      "सुनाई नहीं देता, बहरापन, कॉक्लियर इम्प्लांट।"
+    ]
+  },
+  {
+    "id": "transplant",
+    "label": {
+      "en": "Organ transplant",
+      "te": "అవయవ మార్పిడి",
+      "hi": "अंग प्रत्यारोपण"
+    },
+    "general": false,
+    "describe": [
+      "Kidney, liver or heart transplant, organ donation.",
+      "కిడ్నీ మార్పిడి, కాలేయ మార్పిడి, అవయవ దానం.",
+      "किडनी या लिवर ट्रांसप्लांट, अंगदान।"
+    ]
+  },
+  {
+    "id": "blood",
+    "label": {
+      "en": "Blood disorders",
+      "te": "రక్త వ్యాధులు",
+      "hi": "खून की बीमारियाँ"
+    },
+    "general": false,
+    "describe": [
+      "Sickle cell disease, thalassaemia, anaemia, blood needed.",
+      "సికిల్ సెల్, తలసేమియా, రక్తహీనత, రక్తం కావాలి.",
+      "सिकल सेल, थैलेसीमिया, खून की कमी, खून चाहिए।"
+    ]
+  },
+  {
+    "id": "hiv",
+    "label": {
+      "en": "HIV care",
+      "te": "హెచ్‌ఐవీ చికిత్స",
+      "hi": "एचआईवी का इलाज"
+    },
+    "general": false,
+    "describe": [
+      "HIV or AIDS test, treatment and medicines.",
+      "హెచ్‌ఐవీ, ఎయిడ్స్ పరీక్ష, మందులు.",
+      "एचआईवी, एड्स की जाँच और दवा।"
+    ]
+  },
+  {
+    "id": "emergency",
+    "label": {
+      "en": "Accident and emergency",
+      "te": "ప్రమాదం, అత్యవసరం",
+      "hi": "दुर्घटना और आपातकाल"
+    },
+    "general": false,
+    "describe": [
+      "Road accident or sudden emergency, ambulance needed.",
+      "రోడ్డు ప్రమాదం, అత్యవసరం, అంబులెన్స్ కావాలి.",
+      "सड़क दुर्घटना, इमरजेंसी, एम्बुलेंस चाहिए।"
+    ]
+  },
+  {
+    "id": "doctor",
+    "label": {
+      "en": "Talk to a doctor",
+      "te": "డాక్టర్ సలహా",
+      "hi": "डॉक्टर की सलाह"
+    },
+    "general": true,
+    "describe": [
+      "Wants to speak to a doctor by phone or video.",
+      "ఫోన్‌లో లేదా వీడియోలో డాక్టర్‌తో మాట్లాడాలి.",
+      "फ़ोन या वीडियो पर डॉक्टर से बात करनी है।"
+    ]
+  },
+  {
+    "id": "any",
+    "label": {
+      "en": "Health help",
+      "te": "ఆరోగ్య సహాయం",
+      "hi": "स्वास्थ्य सहायता"
+    },
+    "general": true,
+    "describe": []
+  }
+]

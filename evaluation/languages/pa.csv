@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+pa-1,"ਪਿਤਾ ਜੀ ਦਾ ਹਫ਼ਤੇ ਚ ਦੋ ਤਿੰਨ ਵਾਰ ਡਾਇਲਸਿਸ ਹੁੰਦਾ ਏ, ਘਰ ਦੀ ਸਾਰੀ ਜਮ੍ਹਾਂ ਪੂੰਜੀ ਲੱਗ ਗਈ, ਹੁਣ ਪੈਸੇ ਨਹੀਂ ਹੈਗੇ, ਕੋਈ ਰਾਹ ਦੱਸੋ",pa,gurmukhi,in-pmndp,in,IN,"dialysis several times a week, family cannot pay"
+pa-2,"ਘਰਵਾਲੀ ਦੀ ਅਗਲੇ ਮਹੀਨੇ ਡਿਲੀਵਰੀ ਆ, ਹਸਪਤਾਲ, ਦਵਾਈਆਂ ਤੇ ਗੱਡੀ ਦੇ ਕਿਰਾਏ ਦਾ ਫ਼ਿਕਰ ਲੱਗਾ, ਸਰਕਾਰ ਵੱਲੋਂ ਕੁਝ ਹੁੰਦਾ?",pa,gurmukhi,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"wife due next month, hospital, medicine and vehicle costs"
+pa-3,"ਮਾਤਾ ਜੀ 72 ਸਾਲ ਦੇ ਨੇ, ਡਾਕਟਰ ਨੇ ਅਪਰੇਸ਼ਨ ਦੱਸਿਆ, ਬਜ਼ੁਰਗਾਂ ਵਾਸਤੇ ਕੋਈ ਸਿਹਤ ਕਾਰਡ ਬਣਦਾ ਕਿ ਨਹੀਂ",pa,gurmukhi,in-pmjay-70plus;in-pmjay,in,IN,"mother aged 72 needs operation, health card for old people"
+pa-4,"ਮੇਰੇ ਭਰਾ ਨੂੰ ਟੀਬੀ ਨਿਕਲੀ ਆ, ਦਵਾਈ ਕਿੱਥੋਂ ਲਈਏ ਤੇ ਖਾਣ-ਪੀਣ ਵਾਸਤੇ ਵੀ ਕੋਈ ਮਦਦ ਮਿਲਦੀ ਆ?",pa,gurmukhi,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"brother has TB, medicine and food help"
+pa-5,"ਦਾਦਾ ਜੀ ਨੂੰ ਧੁੰਦਲਾ ਦਿਸਦਾ, ਅੱਖਾਂ ਚ ਮੋਤੀਆ ਆ ਗਿਆ ਲੱਗਦਾ, ਅੱਖ ਬਣਵਾਉਣੀ ਆ, ਬਿਨਾਂ ਪੈਸਿਆਂ ਤੋਂ ਕਿੱਥੇ ਬਣਦੀ ਆ",pa,gurmukhi,in-cataract,in,IN,"grandfather cloudy eyes, where is the operation free"
+pa-6,"ਹੜ੍ਹ ਨਾਲ ਝੋਨੇ ਦੀ ਸਾਰੀ ਫ਼ਸਲ ਮਾਰੀ ਗਈ, ਫ਼ਸਲ ਬੀਮੇ ਦੇ ਪੈਸੇ ਕਿਵੇਂ ਕਲੇਮ ਕਰੀਏ",pa,gurmukhi,,out,IN,"crop insurance after flood, should be turned away"

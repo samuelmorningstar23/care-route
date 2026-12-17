@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+as-1,"দেউতাৰ সপ্তাহত দুই-তিনিবাৰকৈ ডায়েলিছিছ কৰাব লাগে, ইমানবোৰ টকা আমাৰ হাতত নাই। চৰকাৰৰ ফালৰ পৰা কিবা উপায় আছে নেকি",as,bengali,in-pmndp,in,IN,"father needs dialysis several times a week, family cannot pay"
+as-2,"অহা মাহত মোৰ ঘৈণীৰ সন্তান হ'ব। হাস্পতাল, দৰব আৰু গাড়ী ভাড়াৰ খৰচ কেনেকৈ যোগাৰ কৰিম ভাবি চিন্তাত আছোঁ, কিবা সাহায্য পোৱা যায় নেকি",as,bengali,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"wife gives birth next month, worried about hospital, medicine and vehicle costs"
+as-3,"মাৰ বয়স 72 বছৰ, ডাক্তৰে অপাৰেচন কৰিব লাগিব বুলি কৈছে। বুঢ়া মানুহৰ বাবে কিবা হেল্থ কাৰ্ড আছে নেকি",as,bengali,in-pmjay-70plus;in-pmjay,in,IN,"mother aged 72 needs an operation, health card for old people"
+as-4,"ভাইটিৰ টিবি ধৰা পৰিছে। দৰব কিনিব লাগিব, খোৱা-বোৱাৰ বাবেও কিবা সহায় পাব পাৰি নেকি",as,bengali,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"brother has TB, needs medicine and help with food"
+as-5,"ককাদেউতাৰ চকু দুটা ঘোলা হৈ গৈছে, সকলো কুঁৱলী কুঁৱলী দেখে। মাগনাকৈ চকুৰ অপাৰেচন ক'ত কৰে",as,bengali,in-cataract,in,IN,"grandfather's eyes gone cloudy, where is the operation done free"
+as-6,"বানপানীত খেতি-বাতি সকলো নষ্ট হ'ল, শস্য বীমাৰ টকা কেনেকৈ পাম",as,bengali,,out,IN,"crop insurance after flood, not a health need"

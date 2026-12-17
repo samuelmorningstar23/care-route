@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+kn-1,"ಅಪ್ಪನಿಗೆ ವಾರಕ್ಕೆ ಎರಡು ಮೂರು ಸಲ ಡಯಾಲಿಸಿಸ್ ಮಾಡಿಸಬೇಕು ಅಂತ ಡಾಕ್ಟರ್ ಹೇಳಿದ್ದಾರೆ. ಅಷ್ಟು ದುಡ್ಡು ನಮ್ಹತ್ರ ಇಲ್ಲ, ಏನು ಮಾಡೋದು",kn,kannada,in-pmndp,in_scope,IN,"kn agent; dialysis several times a week, family cannot pay; colloquial"
+kn-2,"ಹೆಂಡತಿಗೆ ಮುಂದಿನ ತಿಂಗಳು ಡೆಲಿವರಿ. ಆಸ್ಪತ್ರೆ ಬಿಲ್ಲು, ಮಾತ್ರೆ, ಗಾಡಿ ಬಾಡಿಗೆ ಎಲ್ಲಾ ಹೇಗೆ ಹೊಂದಿಸೋದು ಅಂತ ಭಯ ಆಗ್ತಿದೆ",kn,kannada,in-jssk;in-jsy;in-pmsma;in-pmmvy,in_scope,IN,"kn agent; delivery next month, worried about hospital, medicine and vehicle costs"
+kn-3,"ನಮ್ಮಮ್ಮನಿಗೆ 72 ವರ್ಷ, ಆಪರೇಷನ್ ಮಾಡಬೇಕು ಅಂದಿದ್ದಾರೆ. ವಯಸ್ಸಾದವರಿಗೆ ಅಂತ ಏನಾದ್ರೂ ಹೆಲ್ತ್ ಕಾರ್ಡ್ ಇದೆಯಾ",kn,kannada,in-pmjay-70plus;in-pmjay,in_scope,IN,"kn agent; mother aged 72 needs operation, asks about a health card for old people"
+kn-4,"ಅಣ್ಣನಿಗೆ ಟಿಬಿ ಬಂದಿದೆ. ಮಾತ್ರೆ ಎಲ್ಲಿ ಕೊಡ್ತಾರೆ, ಊಟಕ್ಕೂ ಏನಾದ್ರೂ ಸಹಾಯ ಸಿಗುತ್ತಾ",kn,kannada,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in_scope,IN,"kn agent; brother has TB, needs medicine and food support"
+kn-5,"ಅಜ್ಜನಿಗೆ ಕಣ್ಣು ಮಂಜು ಮಂಜಾಗಿ ಕಾಣ್ತಿದೆ, ಆಪರೇಷನ್ ಮಾಡಬೇಕಂತೆ. ಎಲ್ಲಿ ಫ್ರೀಯಾಗಿ ಮಾಡ್ತಾರೆ",kn,kannada,in-cataract,in_scope,IN,"kn agent; grandfather's eyes cloudy, asks where the operation is free; does not name cataract"
+kn-6,ನೆರೆ ಬಂದು ಹೊಲದ ಬೆಳೆ ಎಲ್ಲಾ ಕೊಚ್ಚಿಹೋಯ್ತು. ಬೆಳೆ ವಿಮೆ ಹಣ ಹೇಗೆ ಪಡೆಯೋದು,kn,kannada,,out_of_scope,IN,"kn agent; crop insurance after flood, not a health need"

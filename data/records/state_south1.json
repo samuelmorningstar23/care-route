@@ -1,0 +1,768 @@
+[
+  {
+    "id": "tn-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)",
+    "state": "TN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "CMCHIS",
+      "CM health insurance",
+      "empanelled hospital",
+      "government hospital",
+      "private hospital",
+      "hospitalization"
+    ],
+    "title": {
+      "en": "Hospital treatment cover in Tamil Nadu: CMCHIS",
+      "hi": "तमिलनाडु में अस्पताल इलाज का बीमा: मुख्यमंत्री व्यापक स्वास्थ्य बीमा योजना",
+      "ta": "தமிழ்நாட்டில் மருத்துவமனை சிகிச்சைக் காப்பீடு: முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம்"
+    },
+    "summary": {
+      "en": "Tamil Nadu government health insurance scheme. It pays hospital costs for enrolled families at empanelled government and private hospitals, as set out in the scheme rules.",
+      "hi": "यह तमिलनाडु सरकार की स्वास्थ्य बीमा योजना है। योजना में जुड़े परिवारों के लिए यह सूची वाले सरकारी और निजी अस्पतालों में, योजना के नियमों के अनुसार, अस्पताल का खर्च उठाती है।",
+      "ta": "இது தமிழ்நாடு அரசின் மருத்துவக் காப்பீட்டுத் திட்டம். திட்டத்தில் சேர்ந்த குடும்பங்களுக்கு, பட்டியலில் உள்ள அரசு மற்றும் தனியார் மருத்துவமனைகளில், திட்ட விதிகளின்படி மருத்துவமனைச் செலவை இது ஏற்கிறது."
+    },
+    "gives": {
+      "en": "Hospital costs paid at listed hospitals",
+      "hi": "सूची वाले अस्पतालों में अस्पताल का खर्च",
+      "ta": "பட்டியலில் உள்ள மருத்துவமனைகளில் மருத்துவமனைச் செலவு"
+    },
+    "who": {
+      "en": "Meant for families enrolled in the scheme in Tamil Nadu.",
+      "hi": "तमिलनाडु में इस योजना में जुड़े परिवारों के लिए।",
+      "ta": "தமிழ்நாட்டில் இந்தத் திட்டத்தில் சேர்ந்துள்ள குடும்பங்களுக்கானது."
+    },
+    "steps": {
+      "en": [
+        "Call the toll-free line 1800 425 3993 to ask about enrolment and hospitals.",
+        "Go to an empanelled government or private hospital."
+      ],
+      "hi": [
+        "नाम जुड़वाने और अस्पतालों के बारे में पूछने के लिए टोल फ़्री नंबर 1800 425 3993 पर फ़ोन करें।",
+        "सूची वाले सरकारी या निजी अस्पताल जाएँ।"
+      ],
+      "ta": [
+        "திட்டத்தில் சேர்வது, மருத்துவமனைகள் பற்றி அறிய 1800 425 3993 என்ற கட்டணமில்லா எண்ணை அழையுங்கள்.",
+        "பட்டியலில் உள்ள அரசு அல்லது தனியார் மருத்துவமனைக்குச் செல்லுங்கள்."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "ta": []
+    },
+    "caveat": {
+      "en": "The district page does not give the cover amount. Ask the toll-free line or the hospital desk what is covered before admission.",
+      "hi": "ज़िले के पेज पर बीमा की रकम नहीं दी गई है। भर्ती से पहले टोल फ़्री नंबर या अस्पताल की डेस्क पर पूछें कि क्या-क्या कवर होता है।",
+      "ta": "மாவட்டப் பக்கத்தில் காப்பீட்டுத் தொகை கொடுக்கப்படவில்லை. மருத்துவமனையில் சேரும் முன், எது காப்பீட்டில் வரும் என்று கட்டணமில்லா எண்ணிலோ மருத்துவமனை உதவி மையத்திலோ கேளுங்கள்."
+    },
+    "contact": {
+      "phone": "1800-425-3993",
+      "url": "https://www.cmchistn.com/"
+    },
+    "source": {
+      "name": "Madurai district, Government of Tamil Nadu: Chief Ministers Comprehensive Health Insurance Scheme",
+      "url": "https://madurai.nic.in/?p=23383",
+      "published": "2018-07-12",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "tn-helpline",
+      "tn-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "ta": "agent_reviewed"
+    }
+  },
+  {
+    "id": "tn-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)",
+    "state": "TN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "CMCHIS helpline",
+      "toll free",
+      "24 hour call centre",
+      "Tamil"
+    ],
+    "title": {
+      "en": "CM health insurance helpline: 1800 425 3993",
+      "hi": "मुख्यमंत्री स्वास्थ्य बीमा हेल्पलाइन: 1800 425 3993",
+      "ta": "முதலமைச்சர் மருத்துவக் காப்பீடு உதவி எண்: 1800 425 3993"
+    },
+    "summary": {
+      "en": "A 24 hour toll-free call centre for the Chief Minister's Comprehensive Health Insurance Scheme. Staff can answer in Tamil.",
+      "hi": "मुख्यमंत्री व्यापक स्वास्थ्य बीमा योजना के लिए 24 घंटे चलने वाला टोल फ़्री कॉल सेंटर। यहाँ तमिल में जवाब मिलता है।",
+      "ta": "முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டத்துக்கான 24 மணி நேரக் கட்டணமில்லா அழைப்பு மையம். தமிழில் பதில் சொல்வார்கள்."
+    },
+    "gives": {
+      "en": "Toll-free call, 24 hours",
+      "hi": "24 घंटे टोल फ़्री कॉल",
+      "ta": "24 மணி நேரக் கட்டணமில்லா அழைப்பு"
+    },
+    "who": {
+      "en": "Meant for families in Tamil Nadu with questions about the scheme.",
+      "hi": "तमिलनाडु के उन परिवारों के लिए जिनके पास इस योजना के बारे में सवाल हैं।",
+      "ta": "இந்தத் திட்டம் பற்றிக் கேள்வி உள்ள தமிழ்நாட்டுக் குடும்பங்களுக்கானது."
+    },
+    "steps": {
+      "en": [
+        "Call 1800 425 3993.",
+        "Ask your question in Tamil if you prefer."
+      ],
+      "hi": [
+        "1800 425 3993 पर फ़ोन करें।",
+        "चाहें तो तमिल में सवाल पूछें।"
+      ],
+      "ta": [
+        "1800 425 3993 என்ற எண்ணை அழையுங்கள்.",
+        "விரும்பினால் தமிழில் கேள்வி கேளுங்கள்."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "ta": []
+    },
+    "caveat": {
+      "en": "The call centre answers in Tamil. The page does not mention other languages.",
+      "hi": "कॉल सेंटर तमिल में जवाब देता है। पेज पर दूसरी भाषाओं के बारे में कुछ नहीं लिखा है।",
+      "ta": "அழைப்பு மையம் தமிழில் பதில் சொல்லும். மற்ற மொழிகள் பற்றிப் பக்கத்தில் எதுவும் இல்லை."
+    },
+    "contact": {
+      "phone": "1800-425-3993",
+      "url": "https://madurai.nic.in/?p=23383"
+    },
+    "source": {
+      "name": "Madurai district, Government of Tamil Nadu: Chief Ministers Comprehensive Health Insurance Scheme",
+      "url": "https://madurai.nic.in/?p=23383",
+      "published": "2018-07-12",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "tn-cover",
+      "tn-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "ta": "agent_reviewed"
+    }
+  },
+  {
+    "id": "tn-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)",
+    "state": "TN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospitals",
+      "hospital list",
+      "grade-wise list",
+      "speciality-wise list",
+      "CMCHIS"
+    ],
+    "title": {
+      "en": "Hospitals that take CMCHIS: official list",
+      "hi": "मुख्यमंत्री बीमा योजना वाले अस्पताल: आधिकारिक सूची",
+      "ta": "முதலமைச்சர் காப்பீடு ஏற்கும் மருத்துவமனைகள்: அதிகாரப்பூர்வப் பட்டியல்"
+    },
+    "summary": {
+      "en": "The scheme website has a list of empanelled hospitals, with separate lists by grade and by specialty.",
+      "hi": "योजना की वेबसाइट पर सूचीबद्ध अस्पतालों की सूची है, और ग्रेड व विशेषज्ञता के हिसाब से अलग सूचियाँ भी हैं।",
+      "ta": "திட்ட இணையதளத்தில் பட்டியலில் உள்ள மருத்துவமனைகளின் பட்டியல் உள்ளது. தரம் வாரியாகவும் சிறப்புப் பிரிவு வாரியாகவும் தனிப் பட்டியல்களும் உள்ளன."
+    },
+    "gives": {
+      "en": "Empanelled hospital list",
+      "hi": "सूचीबद्ध अस्पतालों की सूची",
+      "ta": "பட்டியலில் உள்ள மருத்துவமனைகளின் பட்டியல்"
+    },
+    "who": {
+      "en": "Meant for families looking for a hospital that takes the CM health insurance scheme.",
+      "hi": "उन परिवारों के लिए जो मुख्यमंत्री बीमा योजना वाला अस्पताल ढूँढ रहे हैं।",
+      "ta": "முதலமைச்சர் மருத்துவக் காப்பீட்டை ஏற்கும் மருத்துவமனையைத் தேடும் குடும்பங்களுக்கானது."
+    },
+    "steps": {
+      "en": [
+        "Open the hospital list on the scheme website.",
+        "Call 1800 425 3993 to ask about a hospital."
+      ],
+      "hi": [
+        "योजना की वेबसाइट पर अस्पतालों की सूची खोलें।",
+        "किसी अस्पताल के बारे में पूछने के लिए 1800 425 3993 पर फ़ोन करें।"
+      ],
+      "ta": [
+        "திட்ட இணையதளத்தில் மருத்துவமனைப் பட்டியலைத் திறங்கள்.",
+        "ஒரு மருத்துவமனை பற்றிக் கேட்க 1800 425 3993 என்ற எண்ணை அழையுங்கள்."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "ta": []
+    },
+    "caveat": {
+      "en": "Hospitals join and leave the list. Ask the hospital desk before admission.",
+      "hi": "अस्पताल सूची में जुड़ते और हटते रहते हैं। भर्ती से पहले अस्पताल की डेस्क पर पूछें।",
+      "ta": "மருத்துவமனைகள் பட்டியலில் சேர்வதும் விலகுவதும் உண்டு. மருத்துவமனையில் சேரும் முன் உதவி மையத்தில் கேளுங்கள்."
+    },
+    "contact": {
+      "phone": "1800-425-3993",
+      "url": "https://www.cmchistn.com/empanelment/hospital-list"
+    },
+    "source": {
+      "name": "Chief Minister's Comprehensive Health Insurance Scheme website, Government of Tamil Nadu",
+      "url": "https://www.cmchistn.com/empanelment/hospital-list",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "tn-cover",
+      "tn-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "ta": "agent_reviewed"
+    }
+  },
+  {
+    "id": "py-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Ayushman Bharat PM-JAY in Puducherry",
+    "state": "PY",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "AB-PMJAY",
+      "Ayushman Bharat",
+      "medical assistance scheme",
+      "Puducherry health department",
+      "hospital cover"
+    ],
+    "title": {
+      "en": "Hospital cover in Puducherry: Ayushman Bharat PM-JAY",
+      "hi": "पुदुच्चेरी में अस्पताल इलाज का बीमा: आयुष्मान भारत पीएम-जेएवाई",
+      "ta": "புதுச்சேரியில் மருத்துவமனைக் காப்பீடு: ஆயுஷ்மான் பாரத் பிஎம்-ஜேஏஒய்"
+    },
+    "summary": {
+      "en": "Puducherry runs Ayushman Bharat PM-JAY through its health department. A 2021 order joined the UT's own medical assistance scheme with PM-JAY.",
+      "hi": "पुदुच्चेरी अपने स्वास्थ्य विभाग के ज़रिए आयुष्मान भारत पीएम-जेएवाई चलाता है। 2021 के एक आदेश से केंद्र शासित प्रदेश की अपनी चिकित्सा सहायता योजना को पीएम-जेएवाई के साथ जोड़ा गया।",
+      "ta": "புதுச்சேரி அரசு தன் சுகாதாரத் துறை மூலம் ஆயுஷ்மான் பாரத் பிஎம்-ஜேஏஒய் திட்டத்தை நடத்துகிறது. 2021 ஆணைப்படி, யூனியன் பிரதேசத்தின் சொந்த மருத்துவ உதவித் திட்டம் பிஎம்-ஜேஏஒய்-உடன் இணைக்கப்பட்டது."
+    },
+    "gives": {
+      "en": "PM-JAY hospital cover",
+      "hi": "पीएम-जेएवाई अस्पताल बीमा",
+      "ta": "பிஎம்-ஜேஏஒய் மருத்துவமனைக் காப்பீடு"
+    },
+    "who": {
+      "en": "Meant for PM-JAY beneficiary families in Puducherry.",
+      "hi": "पुदुच्चेरी के पीएम-जेएवाई लाभार्थी परिवारों के लिए।",
+      "ta": "புதுச்சேரியில் பிஎம்-ஜேஏஒய் பயனாளிக் குடும்பங்களுக்கானது."
+    },
+    "steps": {
+      "en": [
+        "Open the health department's PM-JAY page to see the orders.",
+        "Ask at the hospital desk if the hospital takes PM-JAY."
+      ],
+      "hi": [
+        "आदेश देखने के लिए स्वास्थ्य विभाग का पीएम-जेएवाई पेज खोलें।",
+        "अस्पताल की डेस्क पर पूछें कि वहाँ पीएम-जेएवाई चलता है या नहीं।"
+      ],
+      "ta": [
+        "ஆணைகளைப் பார்க்க சுகாதாரத் துறையின் பிஎம்-ஜேஏஒய் பக்கத்தைத் திறங்கள்.",
+        "அந்த மருத்துவமனையில் பிஎம்-ஜேஏஒய் ஏற்கப்படுமா என்று உதவி மையத்தில் கேளுங்கள்."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "ta": []
+    },
+    "caveat": {
+      "en": "The Puducherry page lists orders, not the cover amount. See the India-wide PM-JAY record or ask the hospital desk.",
+      "hi": "पुदुच्चेरी के पेज पर सिर्फ़ आदेश हैं, बीमा की रकम नहीं। पूरे भारत वाला पीएम-जेएवाई रिकॉर्ड देखें या अस्पताल की डेस्क पर पूछें।",
+      "ta": "புதுச்சேரி பக்கத்தில் ஆணைகள் மட்டுமே உள்ளன, காப்பீட்டுத் தொகை இல்லை. நாடு முழுவதற்குமான பிஎம்-ஜேஏஒய் தகவலைப் பாருங்கள் அல்லது மருத்துவமனை உதவி மையத்தில் கேளுங்கள்."
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://health.py.gov.in/ab-pmjay"
+    },
+    "source": {
+      "name": "Health Department, Government of Puducherry: Ayushman Bharat PM-JAY",
+      "url": "https://health.py.gov.in/ab-pmjay",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-pmjay",
+      "in-pmjay-helpline",
+      "in-pmjay-hospitals",
+      "in-pmjay-70plus"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "ta": "agent_reviewed"
+    }
+  },
+  {
+    "id": "kl-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Karunya Arogya Suraksha Padhathi (KASP)",
+    "state": "KL",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "KASP",
+      "Karunya Arogya Suraksha Padhathi",
+      "PM-JAY",
+      "cashless treatment",
+      "empanelled hospital",
+      "State Health Agency Kerala"
+    ],
+    "title": {
+      "en": "Cashless hospital cover in Kerala: KASP",
+      "hi": "केरल में कैशलेस अस्पताल इलाज का बीमा: कारुण्य आरोग्य सुरक्षा पद्धति",
+      "ml": "കേരളത്തിൽ പണമടയ്ക്കാതെയുള്ള ആശുപത്രി ചികിത്സ: കാരുണ്യ ആരോഗ്യ സുരക്ഷാ പദ്ധതി"
+    },
+    "summary": {
+      "en": "Kerala government health scheme, run together with Ayushman Bharat PM-JAY. It pays for hospital stays at listed public and private hospitals, and for tests and medicines 3 days before and 15 days after.",
+      "hi": "यह केरल सरकार की स्वास्थ्य योजना है, जो आयुष्मान भारत पीएम-जेएवाई के साथ चलती है। यह सूची वाले सरकारी और निजी अस्पतालों में भर्ती का खर्च देती है, और भर्ती से 3 दिन पहले और 15 दिन बाद की जाँच और दवाइयों का भी।",
+      "ml": "ആയുഷ്മാൻ ഭാരത് പി.എം.ജെ.എ.വൈയുമായി ചേർന്ന് നടത്തുന്ന കേരള സർക്കാരിന്റെ ആരോഗ്യ പദ്ധതിയാണിത്. പട്ടികയിലുള്ള സർക്കാർ, സ്വകാര്യ ആശുപത്രികളിലെ കിടത്തിച്ചികിത്സയ്ക്കും, അതിന് 3 ദിവസം മുമ്പും 15 ദിവസം ശേഷവുമുള്ള പരിശോധനകൾക്കും മരുന്നുകൾക്കും പണം നൽകുന്നു."
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a year per family",
+      "hi": "हर परिवार को साल में ₹5 लाख तक",
+      "ml": "ഒരു കുടുംബത്തിന് വർഷം ₹5 ലക്ഷം വരെ"
+    },
+    "who": {
+      "en": "Meant for over 42 lakh poor and vulnerable families, the bottom 40% of Kerala's people. There is no limit on family size, age or gender.",
+      "hi": "केरल की आबादी के सबसे नीचे के 40% हिस्से वाले, 42 लाख से ज़्यादा गरीब और कमज़ोर परिवारों के लिए। परिवार के आकार, उम्र या लिंग की कोई सीमा नहीं है।",
+      "ml": "കേരള ജനസംഖ്യയിലെ ഏറ്റവും താഴെയുള്ള 40% വരുന്ന, 42 ലക്ഷത്തിലധികം പാവപ്പെട്ടവരും ദുർബലരുമായ കുടുംബങ്ങൾക്കായി. കുടുംബാംഗങ്ങളുടെ എണ്ണം, പ്രായം, ലിംഗം എന്നിവയ്ക്ക് പരിധിയില്ല."
+    },
+    "steps": {
+      "en": [
+        "Find an empanelled hospital in your district on the State Health Agency list.",
+        "Ask at the hospital desk for cashless treatment under KASP.",
+        "Call Disha 1056 (toll free) for help."
+      ],
+      "hi": [
+        "स्टेट हेल्थ एजेंसी की सूची में अपने ज़िले का सूचीबद्ध अस्पताल ढूँढें।",
+        "अस्पताल की डेस्क पर KASP के तहत कैशलेस इलाज के लिए पूछें।",
+        "मदद के लिए दिशा 1056 (टोल फ़्री) पर फ़ोन करें।"
+      ],
+      "ml": [
+        "സ്റ്റേറ്റ് ഹെൽത്ത് ഏജൻസിയുടെ പട്ടികയിൽ നിങ്ങളുടെ ജില്ലയിലെ എംപാനൽ ചെയ്ത ആശുപത്രി കണ്ടെത്തുക.",
+        "കാസ്പ് വഴി പണമടയ്ക്കാതെയുള്ള ചികിത്സയ്ക്കായി ആശുപത്രിയിലെ ഹെൽപ്പ് ഡെസ്കിൽ ചോദിക്കുക.",
+        "സഹായത്തിന് ദിശ 1056 (ടോൾ ഫ്രീ) നമ്പറിൽ വിളിക്കുക."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "ml": []
+    },
+    "caveat": {
+      "en": "The ₹5 lakh is shared by the whole family each year. Cashless care is only at empanelled hospitals, so ask the hospital desk before admission.",
+      "hi": "₹5 लाख की रकम पूरे परिवार के लिए साल भर में मिलाकर है। कैशलेस इलाज सिर्फ़ सूचीबद्ध अस्पतालों में मिलता है, इसलिए भर्ती से पहले अस्पताल की डेस्क पर पूछें।",
+      "ml": "₹5 ലക്ഷം ഒരു വർഷം കുടുംബത്തിലെ എല്ലാവർക്കും കൂടിയുള്ളതാണ്. പണമടയ്ക്കാതെയുള്ള ചികിത്സ എംപാനൽ ചെയ്ത ആശുപത്രികളിൽ മാത്രമാണ്, അതിനാൽ അഡ്മിറ്റ് ആകുന്നതിന് മുമ്പ് ആശുപത്രി ഹെൽപ്പ് ഡെസ്കിൽ ചോദിക്കുക."
+    },
+    "contact": {
+      "phone": "1056",
+      "url": "https://sha.kerala.gov.in/?page_id=110&lang=en"
+    },
+    "source": {
+      "name": "State Health Agency Kerala: Karunya Arogya Suraksha Padhathi",
+      "url": "https://sha.kerala.gov.in/?page_id=110&lang=en",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "kl-helpline",
+      "kl-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "ml": "agent_reviewed"
+    }
+  },
+  {
+    "id": "kl-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Karunya Arogya Suraksha Padhathi (KASP)",
+    "state": "KL",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "Disha 1056",
+      "toll free",
+      "KASP helpline",
+      "State Health Agency Kerala"
+    ],
+    "title": {
+      "en": "Kerala health scheme helpline: Disha 1056",
+      "hi": "केरल स्वास्थ्य योजना हेल्पलाइन: दिशा 1056",
+      "ml": "കേരള ആരോഗ്യ പദ്ധതി ഹെൽപ്പ്‌ലൈൻ: ദിശ 1056"
+    },
+    "summary": {
+      "en": "The State Health Agency Kerala gives Disha 1056 as its toll-free number for beneficiaries. The office numbers are 0471 2960221 and 0471 4063121.",
+      "hi": "केरल स्टेट हेल्थ एजेंसी ने लाभार्थियों के लिए दिशा 1056 टोल फ़्री नंबर दिया है। दफ़्तर के नंबर 0471 2960221 और 0471 4063121 हैं।",
+      "ml": "ഗുണഭോക്താക്കൾക്കായി സ്റ്റേറ്റ് ഹെൽത്ത് ഏജൻസി നൽകുന്ന ടോൾ ഫ്രീ നമ്പർ ദിശ 1056 ആണ്. ഓഫീസ് നമ്പറുകൾ 0471 2960221, 0471 4063121."
+    },
+    "gives": {
+      "en": "Toll-free call: 1056",
+      "hi": "टोल फ़्री नंबर: 1056",
+      "ml": "ടോൾ ഫ്രീ നമ്പർ: 1056"
+    },
+    "who": {
+      "en": "Meant for KASP and PM-JAY beneficiaries in Kerala and their families.",
+      "hi": "केरल में KASP और पीएम-जेएवाई के लाभार्थियों और उनके परिवारों के लिए।",
+      "ml": "കേരളത്തിലെ കാസ്പ്, പി.എം.ജെ.എ.വൈ ഗുണഭോക്താക്കൾക്കും അവരുടെ കുടുംബങ്ങൾക്കും."
+    },
+    "steps": {
+      "en": [
+        "Call Disha 1056 (toll free).",
+        "Call 0471 4063121 to reach the State Health Agency office."
+      ],
+      "hi": [
+        "दिशा 1056 (टोल फ़्री) पर फ़ोन करें।",
+        "स्टेट हेल्थ एजेंसी के दफ़्तर से बात करने के लिए 0471 4063121 पर फ़ोन करें।"
+      ],
+      "ml": [
+        "ദിശ 1056 (ടോൾ ഫ്രീ) നമ്പറിൽ വിളിക്കുക.",
+        "സ്റ്റേറ്റ് ഹെൽത്ത് ഏജൻസി ഓഫീസുമായി ബന്ധപ്പെടാൻ 0471 4063121 നമ്പറിൽ വിളിക്കുക."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "ml": []
+    },
+    "caveat": {
+      "en": "The page does not give call hours. If the line is busy, try the office number.",
+      "hi": "इस पेज पर कॉल का समय नहीं दिया गया है। लाइन न मिले तो दफ़्तर के नंबर पर फ़ोन करें।",
+      "ml": "വിളിക്കാവുന്ന സമയം ഈ പേജിൽ നൽകിയിട്ടില്ല. ലൈൻ കിട്ടിയില്ലെങ്കിൽ ഓഫീസ് നമ്പറിൽ വിളിക്കുക."
+    },
+    "contact": {
+      "phone": "1056",
+      "url": "https://sha.kerala.gov.in/?page_id=200&lang=en"
+    },
+    "source": {
+      "name": "State Health Agency Kerala: For Beneficiaries",
+      "url": "https://sha.kerala.gov.in/?page_id=200&lang=en",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "kl-cover",
+      "kl-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "ml": "agent_reviewed"
+    }
+  },
+  {
+    "id": "kl-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Karunya Arogya Suraksha Padhathi (KASP)",
+    "state": "KL",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospitals",
+      "hospital list",
+      "public hospitals",
+      "private hospitals",
+      "district",
+      "AB-PMJAY"
+    ],
+    "title": {
+      "en": "Hospitals that take KASP: official list by district",
+      "hi": "KASP वाले अस्पताल: ज़िले के हिसाब से आधिकारिक सूची",
+      "ml": "കാസ്പ് ലഭിക്കുന്ന ആശുപത്രികൾ: ജില്ല തിരിച്ചുള്ള ഔദ്യോഗിക പട്ടിക"
+    },
+    "summary": {
+      "en": "The State Health Agency Kerala lists empanelled public and private hospitals under AB-PMJAY for each of the 14 districts.",
+      "hi": "केरल स्टेट हेल्थ एजेंसी सभी 14 ज़िलों के लिए AB-PMJAY में शामिल सरकारी और निजी अस्पतालों की सूची देती है।",
+      "ml": "എബി-പിഎംജെഎവൈ പ്രകാരം എംപാനൽ ചെയ്ത സർക്കാർ, സ്വകാര്യ ആശുപത്രികളുടെ പട്ടിക 14 ജില്ലകൾക്കും വെവ്വേറെ സ്റ്റേറ്റ് ഹെൽത്ത് ഏജൻസി നൽകുന്നു."
+    },
+    "gives": {
+      "en": "Empanelled hospital list",
+      "hi": "सूचीबद्ध अस्पतालों की सूची",
+      "ml": "എംപാനൽ ചെയ്ത ആശുപത്രികളുടെ പട്ടിക"
+    },
+    "who": {
+      "en": "Meant for families looking for a hospital that gives cashless treatment under KASP or PM-JAY.",
+      "hi": "उन परिवारों के लिए जो KASP या पीएम-जेएवाई के तहत कैशलेस इलाज देने वाला अस्पताल ढूँढ रहे हैं।",
+      "ml": "കാസ്പ് അല്ലെങ്കിൽ പി.എം.ജെ.എ.വൈ വഴി പണമടയ്ക്കാതെ ചികിത്സ നൽകുന്ന ആശുപത്രി തിരയുന്ന കുടുംബങ്ങൾക്കായി."
+    },
+    "steps": {
+      "en": [
+        "Open the list and pick your district.",
+        "Choose public or private hospitals.",
+        "Call Disha 1056 to ask about a hospital."
+      ],
+      "hi": [
+        "सूची खोलें और अपना ज़िला चुनें।",
+        "सरकारी या निजी अस्पताल चुनें।",
+        "किसी अस्पताल के बारे में पूछने के लिए दिशा 1056 पर फ़ोन करें।"
+      ],
+      "ml": [
+        "പട്ടിക തുറന്ന് നിങ്ങളുടെ ജില്ല തിരഞ്ഞെടുക്കുക.",
+        "സർക്കാർ അല്ലെങ്കിൽ സ്വകാര്യ ആശുപത്രികൾ തിരഞ്ഞെടുക്കുക.",
+        "ഒരു ആശുപത്രിയെക്കുറിച്ച് അറിയാൻ ദിശ 1056-ൽ വിളിക്കുക."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "ml": []
+    },
+    "caveat": {
+      "en": "Hospitals can be removed from the network, and the agency keeps a separate de-empanelled list. Ask the hospital desk before admission.",
+      "hi": "अस्पताल नेटवर्क से हटाए भी जाते हैं, और एजेंसी हटाए गए अस्पतालों की अलग सूची रखती है। भर्ती से पहले अस्पताल की डेस्क पर पूछें।",
+      "ml": "ആശുപത്രികളെ പട്ടികയിൽ നിന്ന് ഒഴിവാക്കാറുണ്ട്. ഒഴിവാക്കിയ ആശുപത്രികളുടെ പ്രത്യേക പട്ടികയും ഏജൻസിക്കുണ്ട്. അഡ്മിറ്റ് ആകുന്നതിന് മുമ്പ് ആശുപത്രി ഹെൽപ്പ് ഡെസ്കിൽ ചോദിക്കുക."
+    },
+    "contact": {
+      "phone": "1056",
+      "url": "https://sha.kerala.gov.in/?page_id=134&lang=en"
+    },
+    "source": {
+      "name": "State Health Agency Kerala: List of Empanelled Hospitals",
+      "url": "https://sha.kerala.gov.in/?page_id=134&lang=en",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "kl-cover",
+      "kl-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "ml": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ld-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Free public healthcare and Ayushman Bharat PM-JAY, Lakshadweep",
+    "state": "LD",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "dialysis",
+      "any"
+    ],
+    "service_tags": [
+      "free hospital care",
+      "general ward",
+      "PM-JAY",
+      "cashless treatment",
+      "free dialysis",
+      "IGH Kavaratti",
+      "RGSH"
+    ],
+    "title": {
+      "en": "Free government hospital care in Lakshadweep, and PM-JAY",
+      "hi": "लक्षद्वीप में सरकारी अस्पतालों में मुफ़्त इलाज, साथ में पीएम-जेएवाई",
+      "ml": "ലക്ഷദ്വീപിൽ സർക്കാർ ആശുപത്രികളിൽ സൗജന്യ ചികിത്സ, ഒപ്പം പി.എം.ജെ.എ.വൈ"
+    },
+    "summary": {
+      "en": "In Lakshadweep, consultations at PHCs and CHCs, tests and general ward stays are free. PM-JAY gives cashless treatment at designated hospitals.",
+      "hi": "लक्षद्वीप में पीएचसी और सीएचसी में डॉक्टर को दिखाना, जाँच और जनरल वार्ड में भर्ती मुफ़्त है। पीएम-जेएवाई से तय अस्पतालों में कैशलेस इलाज मिलता है।",
+      "ml": "ലക്ഷദ്വീപിൽ പി.എച്ച്.സി, സി.എച്ച്.സി എന്നിവിടങ്ങളിൽ ഡോക്ടറെ കാണുന്നതും പരിശോധനകളും ജനറൽ വാർഡിലെ കിടത്തിച്ചികിത്സയും സൗജന്യമാണ്. നിശ്ചയിച്ച ആശുപത്രികളിൽ പി.എം.ജെ.എ.വൈ വഴി പണമടയ്ക്കാതെ ചികിത്സ കിട്ടും."
+    },
+    "gives": {
+      "en": "Free general ward stay at government hospitals",
+      "hi": "सरकारी अस्पतालों के जनरल वार्ड में मुफ़्त भर्ती",
+      "ml": "സർക്കാർ ആശുപത്രികളിൽ ജനറൽ വാർഡിൽ സൗജന്യ കിടത്തിച്ചികിത്സ"
+    },
+    "who": {
+      "en": "Meant for people using government health centres in Lakshadweep. PM-JAY cashless care is meant for PM-JAY beneficiaries.",
+      "hi": "लक्षद्वीप के सरकारी स्वास्थ्य केंद्रों में आने वाले लोगों के लिए। पीएम-जेएवाई का कैशलेस इलाज पीएम-जेएवाई लाभार्थियों के लिए है।",
+      "ml": "ലക്ഷദ്വീപിലെ സർക്കാർ ആരോഗ്യ കേന്ദ്രങ്ങളിൽ എത്തുന്നവർക്കായി. പി.എം.ജെ.എ.വൈ വഴിയുള്ള പണമടയ്ക്കാത്ത ചികിത്സ പി.എം.ജെ.എ.വൈ ഗുണഭോക്താക്കൾക്കാണ്."
+    },
+    "steps": {
+      "en": [
+        "Go to the nearest PHC, CHC or government hospital.",
+        "Go to IGH Kavaratti or RGSH for dialysis, which is free there.",
+        "Dial 14555 to ask about PM-JAY."
+      ],
+      "hi": [
+        "पास के पीएचसी, सीएचसी या सरकारी अस्पताल जाएँ।",
+        "डायलिसिस के लिए आईजीएच कवरत्ती या आरजीएसएच जाएँ, वहाँ यह मुफ़्त है।",
+        "पीएम-जेएवाई के बारे में पूछने के लिए 14555 पर फ़ोन करें।"
+      ],
+      "ml": [
+        "അടുത്തുള്ള പി.എച്ച്.സി, സി.എച്ച്.സി അല്ലെങ്കിൽ സർക്കാർ ആശുപത്രിയിൽ പോകുക.",
+        "ഡയാലിസിസിനായി ഐ.ജി.എച്ച് കവരത്തിയിലോ ആർ.ജി.എസ്.എച്ചിലോ പോകുക, അവിടെ ഇത് സൗജന്യമാണ്.",
+        "പി.എം.ജെ.എ.വൈയെക്കുറിച്ച് അറിയാൻ 14555 ഡയൽ ചെയ്യുക."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "ml": []
+    },
+    "caveat": {
+      "en": "Free stays are in the general ward. PM-JAY cashless care is only at designated hospitals.",
+      "hi": "मुफ़्त भर्ती जनरल वार्ड में है। पीएम-जेएवाई का कैशलेस इलाज सिर्फ़ तय अस्पतालों में मिलता है।",
+      "ml": "സൗജന്യ കിടത്തിച്ചികിത്സ ജനറൽ വാർഡിലാണ്. പി.എം.ജെ.എ.വൈ വഴിയുള്ള പണമടയ്ക്കാത്ത ചികിത്സ നിശ്ചയിച്ച ആശുപത്രികളിൽ മാത്രം."
+    },
+    "contact": {
+      "phone": "14555",
+      "url": "https://lakshadweep.gov.in/?p=46860"
+    },
+    "source": {
+      "name": "Department of Health Services, UT Administration of Lakshadweep",
+      "url": "https://lakshadweep.gov.in/?p=46860",
+      "published": "2026-09-29",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ld-helpline",
+      "in-pmjay",
+      "in-pmjay-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "ml": "agent_reviewed"
+    }
+  },
+  {
+    "id": "ld-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Ayushman Bharat PM-JAY, Lakshadweep",
+    "state": "LD",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "PM-JAY helpline",
+      "14555",
+      "Ayushman Bharat",
+      "Lakshadweep health department"
+    ],
+    "title": {
+      "en": "PM-JAY helpline for Lakshadweep: 14555",
+      "hi": "लक्षद्वीप के लिए पीएम-जेएवाई हेल्पलाइन: 14555",
+      "ml": "ലക്ഷദ്വീപിനുള്ള പി.എം.ജെ.എ.വൈ ഹെൽപ്പ്‌ലൈൻ: 14555"
+    },
+    "summary": {
+      "en": "The Lakshadweep health department page asks PM-JAY beneficiaries to dial 14555.",
+      "hi": "लक्षद्वीप स्वास्थ्य विभाग के पेज पर पीएम-जेएवाई लाभार्थियों को 14555 डायल करने को कहा गया है।",
+      "ml": "പി.എം.ജെ.എ.വൈ ഗുണഭോക്താക്കൾ 14555 ഡയൽ ചെയ്യണമെന്ന് ലക്ഷദ്വീപ് ആരോഗ്യ വകുപ്പിന്റെ പേജിൽ പറയുന്നു."
+    },
+    "gives": {
+      "en": "Phone: 14555",
+      "hi": "फ़ोन: 14555",
+      "ml": "ഫോൺ: 14555"
+    },
+    "who": {
+      "en": "Meant for PM-JAY beneficiaries in Lakshadweep.",
+      "hi": "लक्षद्वीप के पीएम-जेएवाई लाभार्थियों के लिए।",
+      "ml": "ലക്ഷദ്വീപിലെ പി.എം.ജെ.എ.വൈ ഗുണഭോക്താക്കൾക്കായി."
+    },
+    "steps": {
+      "en": [
+        "Dial 14555.",
+        "Ask which designated hospital gives cashless treatment."
+      ],
+      "hi": [
+        "14555 डायल करें।",
+        "पूछें कि किस तय अस्पताल में कैशलेस इलाज मिलता है।"
+      ],
+      "ml": [
+        "14555 ഡയൽ ചെയ്യുക.",
+        "ഏത് നിശ്ചയിച്ച ആശുപത്രിയിലാണ് പണമടയ്ക്കാതെ ചികിത്സ കിട്ടുന്നതെന്ന് ചോദിക്കുക."
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "ml": []
+    },
+    "caveat": {
+      "en": "The page does not give call hours.",
+      "hi": "पेज पर कॉल का समय नहीं दिया गया है।",
+      "ml": "വിളിക്കാവുന്ന സമയം പേജിൽ നൽകിയിട്ടില്ല."
+    },
+    "contact": {
+      "phone": "14555",
+      "url": "https://lakshadweep.gov.in/?p=46860"
+    },
+    "source": {
+      "name": "Department of Health Services, UT Administration of Lakshadweep",
+      "url": "https://lakshadweep.gov.in/?p=46860",
+      "published": "2026-09-29",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ld-cover",
+      "in-pmjay-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "ml": "agent_reviewed"
+    }
+  }
+]

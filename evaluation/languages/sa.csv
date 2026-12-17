@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+sa-1,"पितुः सप्ताहे अनेकवारं डायलिसिस करणीयम्, किन्तु अस्माकं समीपे तावत् धनं नास्ति, किं करवाम",sa,devanagari,in-pmndp,in,IN,"Sanskrit written by sa agent; father, dialysis several times a week, family cannot pay"
+sa-2,"पत्न्याः आगामिनि मासे प्रसवः भविष्यति, अस्पताले औषधेषु गाडी-भाटके च कियत् धनं गमिष्यति इति चिन्ता अस्ति",sa,devanagari,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"Sanskrit written by sa agent; wife gives birth next month, worry about hospital, medicine and vehicle costs"
+sa-3,"मम माता 72 वर्षीया, तस्याः ऑपरेशन् अवश्यं करणीयम्। वृद्धानां कृते किमपि स्वास्थ्य-कार्ड् अस्ति वा",sa,devanagari,in-pmjay-70plus;in-pmjay,in,IN,"Sanskrit written by sa agent; mother aged 72 needs an operation, health card for old people"
+sa-4,"भ्रातुः टीबी जातम्। गोलिकाः कुतः प्राप्स्यामः, खाद्याय अपि किञ्चित् साहाय्यं लभ्यते वा",sa,devanagari,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"Sanskrit written by sa agent; brother has TB, needs medicine and help with food"
+sa-5,"पितामहस्य नेत्रयोः धूसरं पटलम् आगतम्, स्पष्टं न पश्यति। शुल्कं विना ऑपरेशन् कुत्र भवति",sa,devanagari,in-cataract,in,IN,"Sanskrit written by sa agent; grandfather's eyes have gone cloudy, where is the operation free"
+sa-6,"जलप्लावनेन क्षेत्रे सस्यं नष्टम्, सस्य-बीमायाः धनं कथं प्राप्नुमः",sa,devanagari,,out,IN,Sanskrit written by sa agent; out of scope: crop insurance money after flood

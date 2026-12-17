@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+ur-1,ابا کو ہر ہفتے کئی بار ڈائلیسس کرانا پڑتا ہے، گھر میں اتنے پیسے نہیں ہیں، کوئی سرکاری مدد ہے کیا,ur,arabic,in-pmndp,in,IN,"father, dialysis several times a week, family cannot pay"
+ur-2,اگلے مہینے بیوی کی ڈیلیوری ہے، اسپتال، دوائی اور گاڑی کا خرچ کیسے پورا ہوگا، سرکار کی طرف سے کچھ انتظام ہے,ur,arabic,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"wife gives birth next month, worried about hospital, medicine and vehicle costs"
+ur-3,امی کی عمر 72 سال ہے اور ڈاکٹر نے آپریشن بولا ہے، بوڑھوں کے لیے کوئی ہیلتھ کارڈ بنتا ہے کیا,ur,arabic,in-pmjay-70plus;in-pmjay,in,IN,"mother aged 72 needs an operation, asks about a health card for old people"
+ur-4,بھائی کو ٹی بی نکلی ہے، دوائیں چاہییں اور کھانے پینے کے لیے بھی تھوڑی مدد ہو جائے تو اچھا ہو,ur,arabic,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"brother has TB, needs medicine and help with food"
+ur-5,دادا کو دھندلا دکھنے لگا ہے، آنکھ میں جالا سا آ گیا ہے، مفت آپریشن کہاں ہوتا ہے,ur,arabic,in-cataract,in,IN,"grandfather's eyes gone cloudy, where is the free operation"
+ur-6,سیلاب میں ساری فصل برباد ہو گئی، فصل بیمہ کا پیسہ کیسے ملے گا,ur,arabic,,out,IN,"crop insurance after flood, not health, should be turned away"

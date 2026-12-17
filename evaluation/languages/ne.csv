@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+ne-1,"बुबाको मिर्गौलाले काम गर्न छोड्यो, हप्तामा दुई तीन पटक डायलसिस गराउनुपर्छ रे, हामीसँग तिर्ने पैसा छैन के गर्ने",ne,devanagari,in-pmndp,in,IN,"Nepali; father needs dialysis several times a week, family cannot pay"
+ne-2,"श्रीमतीको अर्को महिना बच्चा जन्मिँदैछ, अस्पतालको बिल, औषधि अनि गाडी भाडा कसरी जुटाउने भनेर चिन्ता लागेको छ",ne,devanagari,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"Nepali; wife gives birth next month, worried about hospital, medicine and vehicle costs"
+ne-3,"आमा 72 वर्षको हुनुभयो, डाक्टरले अपरेसन गर्नुपर्छ भन्नुभयो, बुढाबुढीका लागि कुनै स्वास्थ्य कार्ड बन्छ कि",ne,devanagari,in-pmjay-70plus;in-pmjay,in,IN,"Nepali; mother aged 72 needs an operation, asks about a health card for old people"
+ne-4,"भाइलाई टीबी लाग्यो, औषधि कहाँ पाइन्छ र खानपिनका लागि पनि केही सहयोग हुन्छ कि",ne,devanagari,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"Nepali; brother has TB, needs medicine and help with food"
+ne-5,"हजुरबुबाको आँखामा जाली परेर सबै धमिलो देख्नुहुन्छ, पैसा नलाग्ने गरी आँखाको अपरेसन कहाँ गर्छन्",ne,devanagari,in-cataract,in,IN,"Nepali; grandfather's eyes clouded ('jali', everyday word for cataract), asks where the operation is done free"
+ne-6,"बाढीले धानखेत सबै बगाइदियो, बालीको बीमाको पैसा कसरी निकाल्ने हो",ne,devanagari,,out,IN,"Nepali; crop insurance after a flood, not a health need"

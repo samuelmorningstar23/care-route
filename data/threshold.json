@@ -1,0 +1,33 @@
+{
+  "default": 0.55605,
+  "by_script": {
+    "latin": 0.55605,
+    "telugu": 0.55605,
+    "devanagari": 0.55605,
+    "arabic": 0.55605,
+    "bengali": 0.55605,
+    "gujarati": 0.55605,
+    "gurmukhi": 0.55605,
+    "kannada": 0.55605,
+    "malayalam": 0.55605,
+    "odia": 0.55605,
+    "tamil": 0.55605
+  },
+  "notes": {
+    "latin": "default used: only 4 in-scope and 2 out-of-scope questions",
+    "telugu": "default used: only 4 in-scope and 2 out-of-scope questions",
+    "devanagari": "default used: only 5 in-scope and 2 out-of-scope questions",
+    "arabic": "default used: only 1 in-scope and 0 out-of-scope questions",
+    "bengali": "default used: only 0 in-scope and 2 out-of-scope questions",
+    "gujarati": "default used: only 0 in-scope and 1 out-of-scope questions",
+    "gurmukhi": "default used: only 0 in-scope and 1 out-of-scope questions",
+    "kannada": "default used: only 0 in-scope and 1 out-of-scope questions",
+    "malayalam": "default used: only 1 in-scope and 0 out-of-scope questions",
+    "odia": "default used: only 1 in-scope and 0 out-of-scope questions",
+    "tamil": "default used: only 1 in-scope and 0 out-of-scope questions"
+  },
+  "method": "balanced accuracy between in-scope and out-of-scope best scores, lowest value on a tie; a script needs 4 in-scope and 4 out-of-scope calibration questions for its own value",
+  "calibration_questions": 28,
+  "made_at": "2026-12-17T20:26:47+0530",
+  "documents": 0.5694
+}

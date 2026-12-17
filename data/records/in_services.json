@@ -1,0 +1,1333 @@
+[
+  {
+    "id": "in-pmndp",
+    "stop": "go",
+    "record_type": "service",
+    "scheme_name": "Pradhan Mantri National Dialysis Programme",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "dialysis",
+      "kidney"
+    ],
+    "service_tags": [
+      "haemodialysis",
+      "peritoneal dialysis",
+      "district hospital",
+      "free dialysis",
+      "BPL",
+      "kidney failure",
+      "National Health Mission"
+    ],
+    "title": {
+      "en": "Free dialysis at district hospitals (PMNDP)",
+      "te": "జిల్లా ఆసుపత్రుల్లో ఉచిత డయాలసిస్ (PMNDP)",
+      "hi": "ज़िला अस्पतालों में मुफ़्त डायलिसिस (PMNDP)"
+    },
+    "summary": {
+      "en": "A national programme that runs dialysis centres at district hospitals under the National Health Mission. It offers haemodialysis and peritoneal dialysis, free for poor families.",
+      "te": "జాతీయ ఆరోగ్య మిషన్ కింద జిల్లా ఆసుపత్రుల్లో డయాలసిస్ సెంటర్లు నడిపే జాతీయ కార్యక్రమం. ఇక్కడ హీమోడయాలసిస్, పెరిటోనియల్ డయాలసిస్ చేస్తారు, పేద కుటుంబాలకు ఉచితం.",
+      "hi": "राष्ट्रीय स्वास्थ्य मिशन के तहत ज़िला अस्पतालों में डायलिसिस सेंटर चलाने वाला राष्ट्रीय कार्यक्रम। इसमें हीमोडायलिसिस और पेरिटोनियल डायलिसिस होता है, गरीब परिवारों के लिए मुफ़्त।"
+    },
+    "gives": {
+      "en": "Free dialysis for BPL patients",
+      "te": "బీపీఎల్ రోగులకు ఉచిత డయాలసిస్",
+      "hi": "बीपीएल मरीज़ों के लिए मुफ़्त डायलिसिस"
+    },
+    "who": {
+      "en": "Meant for patients who need dialysis. The page names poor (BPL) patients for free dialysis.",
+      "te": "డయాలసిస్ అవసరమైన రోగుల కోసం. ఉచిత డయాలసిస్ పేద (బీపీఎల్) రోగులకు అని పేజీలో ఉంది.",
+      "hi": "यह उन मरीज़ों के लिए है जिन्हें डायलिसिस की ज़रूरत है। पेज पर मुफ़्त डायलिसिस गरीब (बीपीएल) मरीज़ों के लिए बताया गया है।"
+    },
+    "steps": {
+      "en": [
+        "Go to the dialysis centre at your district hospital.",
+        "Ask the centre if you need dialysis in another place. Any centre can take you if it has a free slot."
+      ],
+      "te": [
+        "మీ జిల్లా ఆసుపత్రిలోని డయాలసిస్ సెంటర్‌కి వెళ్ళండి.",
+        "వేరే ఊరిలో డయాలసిస్ కావాలంటే సెంటర్‌లో అడగండి. ఖాళీ స్లాట్ ఉంటే ఏ సెంటర్ అయినా మిమ్మల్ని తీసుకోవచ్చు."
+      ],
+      "hi": [
+        "अपने ज़िला अस्पताल के डायलिसिस सेंटर पर जाएँ।",
+        "अगर किसी दूसरी जगह डायलिसिस करवाना हो तो सेंटर पर पूछें। खाली स्लॉट हो तो कोई भी सेंटर आपको ले सकता है।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The page says it is free for poor (BPL) patients. A centre in another place can take you only if it has a free slot.",
+      "te": "పేద (బీపీఎల్) రోగులకు ఉచితం అని పేజీలో ఉంది. వేరే ఊరి సెంటర్‌లో ఖాళీ స్లాట్ ఉంటేనే మిమ్మల్ని తీసుకోగలరు.",
+      "hi": "पेज के अनुसार यह गरीब (बीपीएल) मरीज़ों के लिए मुफ़्त है। दूसरी जगह का सेंटर तभी ले सकता है जब वहाँ खाली स्लॉट हो।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://pmndp.mohfw.gov.in/"
+    },
+    "source": {
+      "name": "Pradhan Mantri National Dialysis Programme, Ministry of Health and Family Welfare",
+      "url": "https://pmndp.mohfw.gov.in/en/about-us",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-ntrvs-dialysis",
+      "ap-pension-dialysis",
+      "in-pmjay",
+      "ap-ntrvs-helpline"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-jssk",
+    "stop": "pay",
+    "record_type": "scheme",
+    "scheme_name": "Janani Shishu Suraksha Karyakram",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "pregnancy",
+      "child"
+    ],
+    "service_tags": [
+      "free delivery",
+      "caesarean section",
+      "free medicines",
+      "free tests",
+      "free diet",
+      "free blood",
+      "free transport",
+      "sick newborn",
+      "infant",
+      "government hospital"
+    ],
+    "title": {
+      "en": "Free delivery and care for sick babies (JSSK)",
+      "te": "ప్రసవం, జబ్బుపడిన పసిపిల్లల వైద్యం ఉచితం (JSSK)",
+      "hi": "डिलीवरी और बीमार शिशुओं का इलाज मुफ़्त (JSSK)"
+    },
+    "summary": {
+      "en": "The scheme makes delivery in public health institutions free, including caesarean section. Sick newborns and infants up to one year have the same kind of free care there.",
+      "te": "ఈ పథకం కింద ప్రభుత్వ ఆసుపత్రులు, ఆరోగ్య కేంద్రాల్లో ప్రసవం ఉచితం, సిజేరియన్ ఆపరేషన్ కూడా. అప్పుడే పుట్టిన పిల్లలకు, ఏడాది లోపు పిల్లలకు జబ్బు చేస్తే, వారికి కూడా అక్కడ ఇలాగే ఉచిత వైద్యం ఉంటుంది.",
+      "hi": "इस योजना में सरकारी अस्पतालों और स्वास्थ्य केंद्रों में डिलीवरी मुफ़्त है, सिज़ेरियन ऑपरेशन भी। बीमार नवजात और एक साल तक के बच्चों की भी वहाँ इसी तरह मुफ़्त देखभाल होती है।"
+    },
+    "gives": {
+      "en": "Free delivery, including caesarean",
+      "te": "ఉచిత ప్రసవం, సిజేరియన్ కూడా",
+      "hi": "मुफ़्त डिलीवरी, सिज़ेरियन भी"
+    },
+    "who": {
+      "en": "Meant for pregnant women and sick infants up to one year who go to public health institutions.",
+      "te": "ప్రభుత్వ ఆసుపత్రులు, ఆరోగ్య కేంద్రాలకు వెళ్ళే గర్భిణులు, జబ్బుపడిన ఏడాది లోపు పిల్లల కోసం.",
+      "hi": "यह सरकारी अस्पतालों और स्वास्थ्य केंद्रों में जाने वाली गर्भवती महिलाओं और एक साल तक के बीमार बच्चों के लिए है।"
+    },
+    "steps": {
+      "en": [
+        "Go to a government hospital or health centre for delivery.",
+        "Ask for the free transport from home to the hospital, and between hospitals if you are referred."
+      ],
+      "te": [
+        "ప్రసవం కోసం ప్రభుత్వ ఆసుపత్రికి లేదా ఆరోగ్య కేంద్రానికి వెళ్ళండి.",
+        "ఇంటి నుంచి ఆసుపత్రికి ఉచిత వాహనం అడగండి. వేరే ఆసుపత్రికి పంపిస్తే, అక్కడికి కూడా అడగండి."
+      ],
+      "hi": [
+        "डिलीवरी के लिए सरकारी अस्पताल या स्वास्थ्य केंद्र जाएँ।",
+        "घर से अस्पताल तक मुफ़्त गाड़ी के लिए पूछें, और दूसरे अस्पताल भेजा जाए तो वहाँ तक के लिए भी।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Covers public health institutions. Free diet is for 3 days after a normal delivery and 7 days after a caesarean section.",
+      "te": "ప్రభుత్వ ఆసుపత్రులు, ఆరోగ్య కేంద్రాలకు వర్తిస్తుంది. ఉచిత భోజనం నార్మల్ డెలివరీ తర్వాత 3 రోజులు, సిజేరియన్ తర్వాత 7 రోజులు.",
+      "hi": "यह सरकारी अस्पतालों और स्वास्थ्य केंद्रों पर लागू है। मुफ़्त खाना नॉर्मल डिलीवरी के बाद 3 दिन और सिज़ेरियन के बाद 7 दिन के लिए है।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "National Health Mission, Ministry of Health and Family Welfare",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=842&lid=308",
+      "published": "2026-12-14",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-jsy",
+      "in-pmsma",
+      "in-pmmvy",
+      "ap-mothers-vehicle",
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-jsy",
+    "stop": "pay",
+    "record_type": "cash_support",
+    "scheme_name": "Janani Suraksha Yojana",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "pregnancy"
+    ],
+    "service_tags": [
+      "cash for delivery",
+      "institutional delivery",
+      "government health centre",
+      "ASHA",
+      "BPL",
+      "SC",
+      "ST",
+      "mother"
+    ],
+    "title": {
+      "en": "Cash for giving birth in a hospital (JSY)",
+      "te": "ఆసుపత్రిలో ప్రసవానికి నగదు సహాయం (జననీ సురక్ష యోజన)",
+      "hi": "अस्पताल में डिलीवरी पर नकद राशि (जननी सुरक्षा योजना)"
+    },
+    "summary": {
+      "en": "Janani Suraksha Yojana pays the mother a cash amount for delivering in a government health centre or an accredited private hospital. The amount depends on the state and on rural or urban area.",
+      "te": "ప్రభుత్వ ఆరోగ్య కేంద్రంలో లేదా గుర్తింపు ఉన్న ప్రైవేట్ ఆసుపత్రిలో ప్రసవం అయితే జననీ సురక్ష యోజన తల్లికి కొంత నగదు ఇస్తుంది. ఎంత అనేది రాష్ట్రాన్ని బట్టి, పల్లె లేదా పట్టణాన్ని బట్టి మారుతుంది.",
+      "hi": "सरकारी स्वास्थ्य केंद्र या मान्यता प्राप्त प्राइवेट अस्पताल में डिलीवरी पर जननी सुरक्षा योजना माँ को नकद राशि देती है। राशि राज्य पर और गाँव या शहर पर निर्भर करती है।"
+    },
+    "gives": {
+      "en": "₹600 - ₹1,400",
+      "te": "₹600 - ₹1,400",
+      "hi": "₹600 - ₹1,400"
+    },
+    "who": {
+      "en": "Meant for pregnant women who deliver in a government health centre or an accredited private hospital.",
+      "te": "ప్రభుత్వ ఆరోగ్య కేంద్రంలో లేదా గుర్తింపు ఉన్న ప్రైవేట్ ఆసుపత్రిలో ప్రసవించే గర్భిణుల కోసం.",
+      "hi": "यह उन गर्भवती महिलाओं के लिए है जो सरकारी स्वास्थ्य केंद्र या मान्यता प्राप्त प्राइवेट अस्पताल में डिलीवरी कराती हैं।"
+    },
+    "steps": {
+      "en": [
+        "Deliver at a government health centre or an accredited private hospital.",
+        "Ask the health centre staff about the JSY payment."
+      ],
+      "te": [
+        "ప్రభుత్వ ఆరోగ్య కేంద్రంలో లేదా గుర్తింపు ఉన్న ప్రైవేట్ ఆసుపత్రిలో ప్రసవం చేయించుకోండి.",
+        "జననీ సురక్ష యోజన డబ్బు గురించి ఆరోగ్య కేంద్రం సిబ్బందిని అడగండి."
+      ],
+      "hi": [
+        "सरकारी स्वास्थ्य केंद्र या मान्यता प्राप्त प्राइवेट अस्पताल में डिलीवरी कराएँ।",
+        "जननी सुरक्षा योजना की राशि के बारे में स्वास्थ्य केंद्र के स्टाफ़ से पूछें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "In some states it is only for BPL, SC and ST women. Ask the health centre staff which amount applies in your state.",
+      "te": "కొన్ని రాష్ట్రాల్లో ఇది BPL, SC, ST మహిళలకు మాత్రమే. మీ రాష్ట్రంలో ఏ మొత్తం వర్తిస్తుందో ఆరోగ్య కేంద్రం సిబ్బందిని అడగండి.",
+      "hi": "कुछ राज्यों में यह सिर्फ़ BPL, SC और ST महिलाओं के लिए है। आपके राज्य में कौन सी रकम लागू है, यह स्वास्थ्य केंद्र के कर्मचारियों से पूछें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "National Health Mission, Ministry of Health and Family Welfare",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=841&lid=309",
+      "published": "2026-12-14",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-jssk",
+      "in-pmsma",
+      "in-pmmvy"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-pmsma",
+    "stop": "go",
+    "record_type": "service",
+    "scheme_name": "Pradhan Mantri Surakshit Matritva Abhiyan",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "pregnancy"
+    ],
+    "service_tags": [
+      "antenatal check-up",
+      "pregnancy check-up",
+      "9th of every month",
+      "tests",
+      "medicines",
+      "government health facility",
+      "second trimester",
+      "third trimester"
+    ],
+    "title": {
+      "en": "Free pregnancy check-up on the 9th of every month (PMSMA)",
+      "te": "ప్రతి నెలా 9వ తేదీన గర్భిణులకు ఉచిత చెకప్ (PMSMA)",
+      "hi": "हर महीने की 9 तारीख को मुफ़्त गर्भावस्था जाँच (PMSMA)"
+    },
+    "summary": {
+      "en": "Government health facilities give pregnant women a free antenatal check-up, with tests and medicines, on the 9th of every month.",
+      "te": "ప్రతి నెలా 9వ తేదీన ప్రభుత్వ ఆసుపత్రులు, ఆరోగ్య కేంద్రాల్లో గర్భిణులకు టెస్టులు, మందులతో సహా ఉచితంగా చెకప్ చేస్తారు.",
+      "hi": "हर महीने की 9 तारीख को सरकारी स्वास्थ्य केंद्रों में गर्भवती महिलाओं की मुफ़्त जाँच होती है, टेस्ट और दवाओं के साथ।"
+    },
+    "gives": {
+      "en": "Free pregnancy check-up on the 9th",
+      "te": "9వ తేదీన గర్భిణులకు ఉచిత చెకప్",
+      "hi": "9 तारीख को मुफ़्त गर्भावस्था जाँच"
+    },
+    "who": {
+      "en": "Meant for pregnant women in the 2nd or 3rd trimester.",
+      "te": "గర్భం దాల్చి 3 నెలలు దాటిన (2వ లేదా 3వ త్రైమాసికంలో ఉన్న) మహిళల కోసం.",
+      "hi": "यह दूसरी या तीसरी तिमाही की गर्भवती महिलाओं के लिए है।"
+    },
+    "steps": {
+      "en": [
+        "Go to a government health facility on the 9th of the month.",
+        "Ask for the PMSMA antenatal check-up."
+      ],
+      "te": [
+        "నెలలో 9వ తేదీన ప్రభుత్వ ఆసుపత్రికి లేదా ఆరోగ్య కేంద్రానికి వెళ్ళండి.",
+        "PMSMA కింద గర్భిణుల చెకప్ చేయమని అడగండి."
+      ],
+      "hi": [
+        "महीने की 9 तारीख को सरकारी स्वास्थ्य केंद्र जाएँ।",
+        "PMSMA वाली गर्भावस्था जाँच के लिए कहें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Held only on the 9th of each month, at designated government health facilities.",
+      "te": "ఈ చెకప్ ప్రతి నెలా 9వ తేదీన మాత్రమే, ఎంపిక చేసిన ప్రభుత్వ ఆసుపత్రులు, ఆరోగ్య కేంద్రాల్లో జరుగుతుంది.",
+      "hi": "यह सिर्फ़ हर महीने की 9 तारीख को, चुने हुए सरकारी स्वास्थ्य केंद्रों में होती है।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://pmsma.mohfw.gov.in/"
+    },
+    "source": {
+      "name": "Pradhan Mantri Surakshit Matritva Abhiyan, Ministry of Health and Family Welfare",
+      "url": "https://pmsma.mohfw.gov.in/about-scheme/",
+      "published": "2025-06-17",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-jssk",
+      "in-jsy",
+      "in-pmmvy"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-tb-treatment",
+    "stop": "go",
+    "record_type": "service",
+    "scheme_name": "National TB Elimination Programme",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "tb"
+    ],
+    "service_tags": [
+      "TB test",
+      "TB treatment",
+      "free TB medicines",
+      "tuberculosis",
+      "government health facility",
+      "TB Mukt Bharat"
+    ],
+    "title": {
+      "en": "Free TB tests and treatment at health centres",
+      "te": "ఆరోగ్య కేంద్రాల్లో ఉచిత టీబీ పరీక్షలు, చికిత్స",
+      "hi": "स्वास्थ्य केंद्रों पर मुफ़्त टीबी जाँच और इलाज"
+    },
+    "summary": {
+      "en": "The Central TB Division says TB tests and treatment are free at all health facility centres. It asks people with TB to complete their treatment.",
+      "te": "అన్ని ఆరోగ్య కేంద్రాల్లో టీబీ పరీక్షలు, చికిత్స ఉచితం అని సెంట్రల్ టీబీ డివిజన్ చెబుతోంది. టీబీ ఉన్నవాళ్ళు చికిత్స పూర్తి చేయాలని కోరుతోంది.",
+      "hi": "सेंट्रल टीबी डिवीज़न के अनुसार सभी स्वास्थ्य केंद्रों पर टीबी की जाँच और इलाज मुफ़्त है। साथ ही टीबी के मरीज़ों से इलाज पूरा करने को कहा गया है।"
+    },
+    "gives": {
+      "en": "Free TB tests and treatment",
+      "te": "ఉచిత టీబీ పరీక్షలు, చికిత్స",
+      "hi": "मुफ़्त टीबी जाँच और इलाज"
+    },
+    "who": {
+      "en": "Meant for anyone who has TB or may have TB.",
+      "te": "టీబీ ఉన్నవారి కోసం, లేదా టీబీ ఉండొచ్చు అనిపించే ఎవరి కోసమైనా.",
+      "hi": "यह उन सभी के लिए है जिन्हें टीबी है या हो सकती है।"
+    },
+    "steps": {
+      "en": [
+        "Go to the nearest health centre and ask for a TB test.",
+        "Call the TB helpline, 1800-11-6666, if you have questions."
+      ],
+      "te": [
+        "దగ్గరలోని ఆరోగ్య కేంద్రానికి వెళ్ళి టీబీ పరీక్ష అడగండి.",
+        "సందేహాలు ఉంటే టీబీ హెల్ప్‌లైన్ 1800-11-6666 కి ఫోన్ చేయండి."
+      ],
+      "hi": [
+        "पास के स्वास्थ्य केंद्र जाकर टीबी जाँच के लिए कहें।",
+        "कोई सवाल हो तो टीबी हेल्पलाइन 1800-11-6666 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The page does not list which centres do which tests. Ask at the nearest health centre.",
+      "te": "ఏ కేంద్రంలో ఏ పరీక్షలు చేస్తారో పేజీలో లేదు. దగ్గరలోని ఆరోగ్య కేంద్రంలో అడగండి.",
+      "hi": "कौन-सा केंद्र कौन-सी जाँच करता है, यह पेज पर नहीं दिया है। पास के स्वास्थ्य केंद्र पर पूछें।"
+    },
+    "contact": {
+      "phone": "1800-11-6666",
+      "url": "https://tbcindia.mohfw.gov.in/"
+    },
+    "source": {
+      "name": "Central TB Division, Ministry of Health and Family Welfare",
+      "url": "https://tbcindia.mohfw.gov.in/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-tb-nutrition",
+      "in-tb-helpline"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-tb-nutrition",
+    "stop": "pay",
+    "record_type": "cash_support",
+    "scheme_name": "Ni-kshay Poshan Yojana",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "tb"
+    ],
+    "service_tags": [
+      "nutrition support",
+      "monthly payment",
+      "TB patient",
+      "Ni-kshay portal",
+      "direct benefit transfer",
+      "notified TB patient"
+    ],
+    "title": {
+      "en": "Monthly nutrition money for TB patients (Ni-kshay Poshan)",
+      "te": "టీబీ రోగులకు పోషకాహారం కోసం నెలనెలా డబ్బు (నిక్షయ్ పోషణ్)",
+      "hi": "टीबी मरीज़ों को पोषण के लिए हर महीने पैसे (नि-क्षय पोषण)"
+    },
+    "summary": {
+      "en": "The scheme pays each notified TB patient ₹1,000 a month for nutrition while the patient is on treatment. It went up from ₹500 on 1 November 2024.",
+      "te": "ఈ పథకం నమోదైన ప్రతి టీబీ రోగికి చికిత్స జరుగుతున్నంత కాలం పోషకాహారం కోసం నెలకు ₹1,000 ఇస్తుంది. ఇంతకుముందు ఇది ₹500 ఉండేది, 1 నవంబర్ 2024 నుంచి పెంచారు.",
+      "hi": "यह योजना हर दर्ज (नोटिफ़ाइड) टीबी मरीज़ को इलाज चलने तक पोषण के लिए हर महीने ₹1,000 देती है। पहले यह राशि ₹500 थी, 1 नवंबर 2024 से बढ़ाई गई।"
+    },
+    "gives": {
+      "en": "₹1,000 a month during treatment",
+      "te": "చికిత్స సమయంలో నెలకు ₹1,000",
+      "hi": "इलाज के दौरान हर महीने ₹1,000"
+    },
+    "who": {
+      "en": "Meant for TB patients notified under the National TB Elimination Programme and registered on the Ni-kshay portal.",
+      "te": "జాతీయ టీబీ నిర్మూలన కార్యక్రమం కింద నమోదై, నిక్షయ్ పోర్టల్‌లో రిజిస్టర్ అయిన టీబీ రోగుల కోసం.",
+      "hi": "यह राष्ट्रीय टीबी उन्मूलन कार्यक्रम के तहत दर्ज (नोटिफ़ाइड) और नि-क्षय पोर्टल पर रजिस्टर्ड टीबी मरीज़ों के लिए है।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Paid only while the patient is on treatment. The patient must be registered on the Ni-kshay portal.",
+      "te": "చికిత్స జరుగుతున్నంత కాలం మాత్రమే ఇస్తారు. రోగి నిక్షయ్ పోర్టల్‌లో రిజిస్టర్ అయి ఉండాలి.",
+      "hi": "पैसे सिर्फ़ इलाज चलने तक मिलते हैं। मरीज़ का नि-क्षय पोर्टल पर रजिस्टर्ड होना ज़रूरी है।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "National Health Mission, Uttarakhand (state page for the national scheme)",
+      "url": "https://nhm.uk.gov.in/?p=1023",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-tb-treatment",
+      "in-tb-helpline"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-tb-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Ni-kshay Sampark",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "tb"
+    ],
+    "service_tags": [
+      "TB helpline",
+      "Nikshay Sampark",
+      "toll-free",
+      "tuberculosis"
+    ],
+    "title": {
+      "en": "TB helpline (Ni-kshay Sampark)",
+      "te": "టీబీ హెల్ప్‌లైన్ (నిక్షయ్ సంపర్క్)",
+      "hi": "टीबी हेल्पलाइन (नि-क्षय संपर्क)"
+    },
+    "summary": {
+      "en": "The national TB helpline listed by the Central TB Division.",
+      "te": "సెంట్రల్ టీబీ డివిజన్ ఇచ్చిన జాతీయ టీబీ హెల్ప్‌లైన్.",
+      "hi": "सेंट्रल टीबी डिवीज़न की सूची में दी गई राष्ट्रीय टीबी हेल्पलाइन।"
+    },
+    "gives": {
+      "en": "1800-11-6666",
+      "te": "1800-11-6666",
+      "hi": "1800-11-6666"
+    },
+    "who": {
+      "en": "Meant for people with questions about TB tests, treatment and support.",
+      "te": "టీబీ పరీక్షలు, చికిత్స, సహాయం గురించి సందేహాలు ఉన్నవారి కోసం.",
+      "hi": "यह उन लोगों के लिए है जो टीबी की जाँच, इलाज और सहायता के बारे में कुछ पूछना चाहते हैं।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The page does not list call hours.",
+      "te": "ఏ సమయంలో ఫోన్ చేయవచ్చో పేజీలో లేదు.",
+      "hi": "पेज पर फ़ोन करने का समय नहीं दिया है।"
+    },
+    "contact": {
+      "phone": "1800-11-6666",
+      "url": "https://tbcindia.mohfw.gov.in/"
+    },
+    "source": {
+      "name": "Central TB Division, Ministry of Health and Family Welfare",
+      "url": "https://tbcindia.mohfw.gov.in/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-tb-treatment",
+      "in-tb-nutrition"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-hiv-treatment",
+    "stop": "go",
+    "record_type": "service",
+    "scheme_name": "Free ART initiative, National AIDS Control Programme",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "hiv"
+    ],
+    "service_tags": [
+      "ART centre",
+      "antiretroviral therapy",
+      "free HIV medicines",
+      "Link ART centre",
+      "HIV tests",
+      "PPTCT",
+      "NACO"
+    ],
+    "title": {
+      "en": "Free HIV medicines at ART centres",
+      "te": "ఏఆర్టీ సెంటర్లలో ఉచిత హెచ్ఐవి మందులు",
+      "hi": "एआरटी सेंटरों पर मुफ़्त एचआईवी दवाएँ"
+    },
+    "summary": {
+      "en": "Government ART centres give free, lifelong HIV medicines and free tests to people living with HIV. NACO lists 691 ART centres and 1,261 Link ART centres (December 2022).",
+      "te": "ప్రభుత్వ ఏఆర్టీ సెంటర్లు హెచ్ఐవితో జీవిస్తున్నవారికి జీవితాంతం ఉచితంగా హెచ్ఐవి మందులు, ఉచిత పరీక్షలు ఇస్తాయి. నాకో జాబితాలో 691 ఏఆర్టీ సెంటర్లు, 1,261 లింక్ ఏఆర్టీ సెంటర్లు ఉన్నాయి (డిసెంబర్ 2022).",
+      "hi": "सरकारी एआरटी सेंटर एचआईवी के साथ जी रहे लोगों को जीवन भर मुफ़्त एचआईवी दवाएँ और मुफ़्त जाँच देते हैं। नाको की सूची में 691 एआरटी सेंटर और 1,261 लिंक एआरटी सेंटर हैं (दिसंबर 2022)।"
+    },
+    "gives": {
+      "en": "Free lifelong HIV medicines",
+      "te": "జీవితాంతం ఉచిత హెచ్ఐవి మందులు",
+      "hi": "जीवन भर मुफ़्त एचआईवी दवाएँ"
+    },
+    "who": {
+      "en": "Meant for people living with HIV.",
+      "te": "హెచ్ఐవితో జీవిస్తున్నవారి కోసం.",
+      "hi": "यह एचआईवी के साथ जी रहे लोगों के लिए है।"
+    },
+    "steps": {
+      "en": [
+        "Go to the nearest ART centre or Link ART centre.",
+        "Call 1097 to find the nearest ART centre."
+      ],
+      "te": [
+        "దగ్గరలోని ఏఆర్టీ సెంటర్‌కి లేదా లింక్ ఏఆర్టీ సెంటర్‌కి వెళ్ళండి.",
+        "దగ్గరలోని ఏఆర్టీ సెంటర్ ఎక్కడుందో తెలుసుకోవడానికి 1097 కి ఫోన్ చేయండి."
+      ],
+      "hi": [
+        "पास के एआरटी सेंटर या लिंक एआरटी सेंटर जाएँ।",
+        "पास का एआरटी सेंटर जानने के लिए 1097 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Centre numbers on the page are from December 2022, so check the nearest centre before you travel.",
+      "te": "పేజీలోని సెంటర్ల సంఖ్య డిసెంబర్ 2022 నాటిది. బయలుదేరే ముందు దగ్గరలోని సెంటర్ గురించి కనుక్కోండి.",
+      "hi": "पेज पर सेंटरों की गिनती दिसंबर 2022 की है, इसलिए निकलने से पहले पास के सेंटर के बारे में पता कर लें।"
+    },
+    "contact": {
+      "phone": "1097",
+      "url": "https://naco.mohfw.gov.in/"
+    },
+    "source": {
+      "name": "National AIDS Control Organisation, Ministry of Health and Family Welfare",
+      "url": "https://naco.mohfw.gov.in/division/care-support-and-treatment/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-hiv-helpline"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-hiv-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "National AIDS Helpline",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "hiv"
+    ],
+    "service_tags": [
+      "HIV helpline",
+      "AIDS helpline",
+      "toll-free",
+      "1097",
+      "ART centre locations",
+      "ICTC locations"
+    ],
+    "title": {
+      "en": "National AIDS helpline 1097",
+      "te": "జాతీయ ఎయిడ్స్ హెల్ప్‌లైన్ 1097",
+      "hi": "राष्ट्रीय एड्स हेल्पलाइन 1097"
+    },
+    "summary": {
+      "en": "A toll-free national HIV and AIDS helpline run by NACO. It can tell you where the nearest testing and ART centres are, in your language.",
+      "te": "నాకో నడిపే జాతీయ హెచ్ఐవి, ఎయిడ్స్ టోల్ ఫ్రీ హెల్ప్‌లైన్. దగ్గరలోని పరీక్ష కేంద్రాలు, ఏఆర్టీ సెంటర్లు ఎక్కడ ఉన్నాయో మీ భాషలో చెప్పగలరు.",
+      "hi": "नाको की राष्ट्रीय एचआईवी और एड्स टोल-फ़्री हेल्पलाइन। यह आपकी भाषा में बता सकती है कि पास के जाँच केंद्र और एआरटी सेंटर कहाँ हैं।"
+    },
+    "gives": {
+      "en": "1097, toll-free",
+      "te": "1097, టోల్ ఫ్రీ",
+      "hi": "1097, टोल-फ़्री"
+    },
+    "who": {
+      "en": "Meant for anyone in India with questions about HIV and AIDS.",
+      "te": "భారతదేశంలో హెచ్ఐవి, ఎయిడ్స్ గురించి సందేహాలు ఉన్న ఎవరికైనా.",
+      "hi": "यह भारत में हर उस व्यक्ति के लिए है जो एचआईवी और एड्स के बारे में कुछ पूछना चाहता है।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "It is a short code. Dial just 1097 from any mobile or landline.",
+      "te": "ఇది చిన్న నంబర్. ఏ మొబైల్ నుంచైనా, ల్యాండ్‌లైన్ నుంచైనా నేరుగా 1097 డయల్ చేయండి.",
+      "hi": "यह छोटा नंबर है। किसी भी मोबाइल या लैंडलाइन से बस 1097 डायल करें।"
+    },
+    "contact": {
+      "phone": "1097",
+      "url": "https://naco.mohfw.gov.in/"
+    },
+    "source": {
+      "name": "National AIDS Control Organisation, Ministry of Health and Family Welfare",
+      "url": "https://naco.mohfw.gov.in/living-with-hiv-aids/hotlines-helplines/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-hiv-treatment"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-telemanas",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Tele MANAS",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "mental"
+    ],
+    "service_tags": [
+      "mental health helpline",
+      "Tele MANAS",
+      "counselling",
+      "toll-free",
+      "24x7",
+      "14416"
+    ],
+    "title": {
+      "en": "Mental health helpline (Tele MANAS)",
+      "te": "మానసిక ఆరోగ్య హెల్ప్‌లైన్ (టెలి మానస్)",
+      "hi": "मानसिक स्वास्थ्य हेल्पलाइन (टेली मानस)"
+    },
+    "summary": {
+      "en": "The national tele mental health service. Anyone can call the toll-free number, day or night, to talk about mental health.",
+      "te": "జాతీయ టెలి మానసిక ఆరోగ్య సేవ. మానసిక ఆరోగ్యం గురించి మాట్లాడడానికి ఎవరైనా పగలు, రాత్రి ఎప్పుడైనా టోల్ ఫ్రీ నంబర్‌కి ఫోన్ చేయవచ్చు.",
+      "hi": "राष्ट्रीय टेली मानसिक स्वास्थ्य सेवा। मानसिक स्वास्थ्य पर बात करने के लिए कोई भी, दिन हो या रात, टोल-फ़्री नंबर पर फ़ोन कर सकता है।"
+    },
+    "gives": {
+      "en": "14416 or 1800-89-14416",
+      "te": "14416 లేదా 1800-89-14416",
+      "hi": "14416 या 1800-89-14416"
+    },
+    "who": {
+      "en": "Meant for anyone who wants help with mental health.",
+      "te": "మానసిక ఆరోగ్యం విషయంలో సహాయం కావాలనుకునే ఎవరికైనా.",
+      "hi": "यह उन सभी के लिए है जो मानसिक स्वास्थ्य के लिए मदद चाहते हैं।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "contact": {
+      "phone": "14416",
+      "url": "https://telemanas.mohfw.gov.in/"
+    },
+    "source": {
+      "name": "Directorate General of Health Services, Ministry of Health and Family Welfare",
+      "url": "https://dghs.mohfw.gov.in/national-mental-health-programme.php",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-rbsk",
+    "stop": "go",
+    "record_type": "service",
+    "scheme_name": "Rashtriya Bal Swasthya Karyakram",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "child"
+    ],
+    "service_tags": [
+      "child health screening",
+      "birth defects",
+      "deficiencies",
+      "diseases",
+      "development delay",
+      "disability",
+      "mobile health team",
+      "Anganwadi",
+      "school health",
+      "free surgery",
+      "DEIC"
+    ],
+    "title": {
+      "en": "Free health check and treatment for children (RBSK)",
+      "te": "పిల్లలకు ఉచిత ఆరోగ్య పరీక్ష, చికిత్స (RBSK)",
+      "hi": "बच्चों की मुफ़्त स्वास्थ्य जाँच और इलाज (RBSK)"
+    },
+    "summary": {
+      "en": "Mobile health teams check children from birth to 18 years for defects at birth, deficiencies, diseases and development delays. For 38 listed conditions, the programme offers referral and treatment, including surgery, free of cost.",
+      "te": "మొబైల్ హెల్త్ టీమ్‌లు పుట్టినప్పటి నుంచి 18 ఏళ్ల వరకు పిల్లలకు పుట్టుకతో వచ్చే లోపాలు, పోషక లోపాలు, వ్యాధులు, ఎదుగుదలలో ఆలస్యం ఉన్నాయేమో పరీక్షిస్తాయి. జాబితాలోని 38 సమస్యలకు ఈ కార్యక్రమం రిఫరల్, చికిత్స, ఆపరేషన్‌తో సహా, ఉచితంగా అందిస్తుంది.",
+      "hi": "मोबाइल हेल्थ टीमें जन्म से 18 साल तक के बच्चों में जन्मजात दोषों, कमियों, बीमारियों और विकास में देरी की जाँच करती हैं। सूची की 38 समस्याओं के लिए यह कार्यक्रम रेफ़रल और इलाज, ऑपरेशन समेत, मुफ़्त देता है।"
+    },
+    "gives": {
+      "en": "Free check-ups and treatment",
+      "te": "ఉచిత పరీక్షలు, చికిత్స",
+      "hi": "मुफ़्त जाँच और इलाज"
+    },
+    "who": {
+      "en": "Meant for children from birth to 18 years.",
+      "te": "పుట్టినప్పటి నుంచి 18 ఏళ్ల వరకు పిల్లల కోసం.",
+      "hi": "यह जन्म से 18 साल तक के बच्चों के लिए है।"
+    },
+    "steps": {
+      "en": [
+        "Ask for the newborn check at the hospital or health centre where the baby is born.",
+        "Get your child checked at the Anganwadi centre or government school.",
+        "If a problem is found, ask about follow-up care at the District Early Intervention Centre (DEIC)."
+      ],
+      "te": [
+        "బిడ్డ పుట్టిన ఆసుపత్రిలో లేదా ఆరోగ్య కేంద్రంలోనే అప్పుడే పుట్టిన బిడ్డకు పరీక్ష చేయమని అడగండి.",
+        "అంగన్‌వాడీ కేంద్రంలో లేదా ప్రభుత్వ బడిలో మీ పిల్లలకు పరీక్ష చేయించండి.",
+        "ఏదైనా సమస్య కనిపిస్తే, జిల్లా ఎర్లీ ఇంటర్వెన్షన్ సెంటర్ (DEIC)లో తర్వాతి చికిత్స గురించి అడగండి."
+      ],
+      "hi": [
+        "बच्चा जिस अस्पताल या स्वास्थ्य केंद्र में पैदा हो, वहीं नवजात की जाँच के लिए कहें।",
+        "आंगनवाड़ी केंद्र या सरकारी स्कूल में अपने बच्चे की जाँच कराएँ।",
+        "कोई समस्या मिले तो ज़िला अर्ली इंटरवेंशन सेंटर (DEIC) में आगे की देखभाल के बारे में पूछें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The page lists check-ups where babies are born, at Anganwadi centres and at government schools. Ask there when the next one is.",
+      "te": "బిడ్డలు పుట్టే చోట, అంగన్‌వాడీ కేంద్రాల్లో, ప్రభుత్వ బడుల్లో పరీక్షలు ఉంటాయని పేజీలో ఉంది. తర్వాతి పరీక్ష ఎప్పుడో అక్కడే అడగండి.",
+      "hi": "पेज में जाँच की ये जगहें बताई गई हैं: जहाँ बच्चे पैदा होते हैं, आंगनवाड़ी केंद्र और सरकारी स्कूल। अगली जाँच कब है, वहीं पूछें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "National Health Mission: Rashtriya Bal Swasthya Karyakram",
+      "url": "https://nhm.gov.in/index4.php?lang=1&level=0&linkid=499&lid=773",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-jssk",
+      "ap-ntrvs-cochlear"
+    ],
+    "translation_status": {
+      "te": "drafted",
+      "hi": "drafted"
+    }
+  },
+  {
+    "id": "in-pmmvy",
+    "stop": "pay",
+    "record_type": "cash_support",
+    "scheme_name": "Pradhan Mantri Matru Vandana Yojana",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "pregnancy"
+    ],
+    "service_tags": [
+      "maternity benefit",
+      "cash for pregnant women",
+      "lactating mother",
+      "first child",
+      "Anganwadi",
+      "bank account",
+      "direct benefit transfer"
+    ],
+    "title": {
+      "en": "Cash support for a mother's first child (PMMVY)",
+      "te": "మొదటి బిడ్డ కోసం తల్లికి నగదు సహాయం (PMMVY)",
+      "hi": "माँ को पहले बच्चे के लिए नकद सहायता (PMMVY)"
+    },
+    "summary": {
+      "en": "Pradhan Mantri Matru Vandana Yojana pays cash into the bank account of pregnant women and new mothers for the first living child. Payment depends on conditions about the health of mother and child.",
+      "te": "ప్రధాన మంత్రి మాతృ వందన యోజన బతికి ఉన్న మొదటి బిడ్డ కోసం గర్భిణుల, బాలింతల బ్యాంక్ ఖాతాలో డబ్బు వేస్తుంది. డబ్బు ఇవ్వడం తల్లీబిడ్డల ఆరోగ్యానికి సంబంధించిన షరతుల మీద ఆధారపడి ఉంటుంది.",
+      "hi": "प्रधानमंत्री मातृ वंदना योजना पहले जीवित बच्चे के लिए गर्भवती महिलाओं और नई माँओं के बैंक खाते में पैसे भेजती है। भुगतान माँ और बच्चे की सेहत से जुड़ी शर्तों पर निर्भर है।"
+    },
+    "gives": {
+      "en": "₹5,000 for the first living child",
+      "te": "బతికి ఉన్న మొదటి బిడ్డకు ₹5,000",
+      "hi": "पहले जीवित बच्चे के लिए ₹5,000"
+    },
+    "who": {
+      "en": "Meant for pregnant women and breastfeeding mothers, for the first living child of the family. The page leaves out women in regular central or state government or PSU jobs.",
+      "te": "గర్భిణులు, పాలిచ్చే తల్లుల కోసం. ఇది కుటుంబంలో బతికి ఉన్న మొదటి బిడ్డ కోసం. కేంద్ర లేదా రాష్ట్ర ప్రభుత్వంలో గానీ, PSUలో గానీ రెగ్యులర్ ఉద్యోగం చేసే మహిళలకు ఇది వర్తించదని పేజీలో ఉంది.",
+      "hi": "यह परिवार के पहले जीवित बच्चे के लिए, गर्भवती महिलाओं और दूध पिलाने वाली माँओं के लिए है। पेज के अनुसार केंद्र या राज्य सरकार या PSU में नियमित नौकरी वाली महिलाएँ इसमें शामिल नहीं हैं।"
+    },
+    "steps": {
+      "en": [
+        "Register the pregnancy early at the Anganwadi centre or an approved health facility.",
+        "Ask the Anganwadi worker which check-ups and papers each payment needs."
+      ],
+      "te": [
+        "గర్భాన్ని త్వరగా అంగన్‌వాడీ కేంద్రంలో లేదా ఆమోదించిన ఆరోగ్య కేంద్రంలో నమోదు చేయించండి.",
+        "ప్రతి విడత డబ్బుకు ఏ పరీక్షలు, ఏ కాగితాలు కావాలో అంగన్‌వాడీ కార్యకర్తను అడగండి."
+      ],
+      "hi": [
+        "गर्भावस्था का रजिस्ट्रेशन जल्दी ही आंगनवाड़ी केंद्र या मान्य स्वास्थ्य केंद्र पर कराएँ।",
+        "आंगनवाड़ी कार्यकर्ता से पूछें कि हर किस्त के लिए कौन-सी जाँच और कौन-से कागज़ चाहिए।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "This page is from Delhi's department and shows older instalment rules. Ask the Anganwadi centre for the current rules and form.",
+      "te": "ఈ పేజీ ఢిల్లీ ప్రభుత్వ విభాగానిది. ఇందులో విడతల పాత నియమాలు ఉన్నాయి. ఇప్పటి నియమాలు, ఫారం కోసం అంగన్‌వాడీ కేంద్రంలో అడగండి.",
+      "hi": "यह पेज दिल्ली के विभाग का है और इसमें किस्तों के पुराने नियम हैं। अभी के नियम और फ़ॉर्म के लिए आंगनवाड़ी केंद्र पर पूछें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "Department of Women and Child Development, Government of NCT of Delhi (state page for the national scheme)",
+      "url": "https://wcd.delhi.gov.in/wcd/pmmvy-pradhan-mantri-matru-vandana-yojana",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-jsy",
+      "in-jssk",
+      "in-pmsma"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-blood-bank",
+    "stop": "go",
+    "record_type": "service",
+    "scheme_name": "e-RaktKosh",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "blood",
+      "emergency"
+    ],
+    "service_tags": [
+      "blood availability",
+      "blood bank directory",
+      "blood stock",
+      "blood donation",
+      "thalassemia",
+      "e-RaktKosh"
+    ],
+    "title": {
+      "en": "Check blood stock at blood banks online (e-RaktKosh)",
+      "te": "బ్లడ్ బ్యాంకుల్లో రక్తం నిల్వ ఆన్‌లైన్‌లో చూడండి (ఈ-రక్తకోష్)",
+      "hi": "ब्लड बैंकों में खून का स्टॉक ऑनलाइन देखें (ई-रक्तकोष)"
+    },
+    "summary": {
+      "en": "The national blood bank system of the Ministry of Health. Its website shows blood availability and a directory of blood banks.",
+      "te": "ఆరోగ్య మంత్రిత్వ శాఖ జాతీయ బ్లడ్ బ్యాంక్ వ్యవస్థ. దీని వెబ్‌సైట్‌లో ఏ రక్తం అందుబాటులో ఉందో, బ్లడ్ బ్యాంకుల జాబితా చూడొచ్చు.",
+      "hi": "स्वास्थ्य मंत्रालय का राष्ट्रीय ब्लड बैंक सिस्टम। इसकी वेबसाइट पर खून की उपलब्धता और ब्लड बैंकों की सूची दिखती है।"
+    },
+    "gives": {
+      "en": "Blood stock and blood bank list",
+      "te": "రక్తం నిల్వ, బ్లడ్ బ్యాంకుల జాబితా",
+      "hi": "खून का स्टॉक और ब्लड बैंकों की सूची"
+    },
+    "who": {
+      "en": "Meant for anyone looking for blood or a blood bank.",
+      "te": "రక్తం కోసం లేదా బ్లడ్ బ్యాంక్ కోసం వెతుకుతున్న ఎవరికైనా.",
+      "hi": "यह खून या ब्लड बैंक ढूँढ रहे किसी के लिए भी है।"
+    },
+    "steps": {
+      "en": [
+        "Open the e-RaktKosh website.",
+        "Choose Blood Availability or Blood Bank Directory under Looking for Blood."
+      ],
+      "te": [
+        "ఈ-రక్తకోష్ వెబ్‌సైట్ తెరవండి.",
+        "'Looking for Blood' కింద 'Blood Availability' లేదా 'Blood Bank Directory' ఎంచుకోండి."
+      ],
+      "hi": [
+        "ई-रक्तकोष वेबसाइट खोलें।",
+        "'Looking for Blood' के नीचे 'Blood Availability' या 'Blood Bank Directory' चुनें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Stock shown online can change. Confirm with the blood bank before you travel.",
+      "te": "ఆన్‌లైన్‌లో చూపే నిల్వ మారవచ్చు. బయలుదేరే ముందు బ్లడ్ బ్యాంక్‌లో అడిగి తెలుసుకోండి.",
+      "hi": "ऑनलाइन दिखने वाला स्टॉक बदल सकता है। निकलने से पहले ब्लड बैंक से पक्का कर लें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://eraktkosh.mohfw.gov.in/"
+    },
+    "source": {
+      "name": "e-RaktKosh, Ministry of Health and Family Welfare",
+      "url": "https://eraktkosh.mohfw.gov.in/BLDAHIMS/bloodbank/about.cnt",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-108"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-cataract",
+    "stop": "go",
+    "record_type": "service",
+    "scheme_name": "National Programme for Control of Blindness and Visual Impairment",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "eyes"
+    ],
+    "service_tags": [
+      "cataract surgery",
+      "cataract screening camp",
+      "district hospital",
+      "eye department",
+      "blindness control"
+    ],
+    "title": {
+      "en": "Cataract surgery under the blindness control programme",
+      "te": "అంధత్వ నివారణ కార్యక్రమం కింద కాటరాక్ట్ (శుక్లం) ఆపరేషన్",
+      "hi": "अंधता नियंत्रण कार्यक्रम के तहत मोतियाबिंद का ऑपरेशन"
+    },
+    "summary": {
+      "en": "The national blindness control programme runs a campaign to do more cataract surgeries across India.",
+      "te": "జాతీయ అంధత్వ నివారణ కార్యక్రమం దేశమంతటా ఎక్కువ కాటరాక్ట్ (శుక్లం) ఆపరేషన్లు చేయడానికి ఒక ప్రచారం నడుపుతోంది.",
+      "hi": "राष्ट्रीय अंधता नियंत्रण कार्यक्रम पूरे देश में मोतियाबिंद के ज़्यादा ऑपरेशन करने के लिए एक अभियान चलाता है।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for people with cataract.",
+      "te": "కాటరాక్ట్ (శుక్లం) ఉన్నవారి కోసం.",
+      "hi": "यह मोतियाबिंद वाले लोगों के लिए है।"
+    },
+    "steps": {
+      "en": [
+        "Go to a cataract screening camp or the eye department of the district hospital.",
+        "Ask if the surgery is free under the blindness control programme."
+      ],
+      "te": [
+        "కాటరాక్ట్ పరీక్ష శిబిరానికి లేదా జిల్లా ఆసుపత్రి కంటి విభాగానికి వెళ్ళండి.",
+        "అంధత్వ నివారణ కార్యక్రమం కింద ఆపరేషన్ ఉచితమేనా అని అడగండి."
+      ],
+      "hi": [
+        "मोतियाबिंद जाँच कैंप या ज़िला अस्पताल के आँखों के विभाग में जाएँ।",
+        "पूछें कि क्या अंधता नियंत्रण कार्यक्रम के तहत ऑपरेशन मुफ़्त है।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The page does not say the surgery is free. Ask the eye department of your district hospital about the cost.",
+      "te": "ఆపరేషన్ ఉచితమని ఈ పేజీలో లేదు. ఖర్చు ఎంతో మీ జిల్లా ఆసుపత్రి కంటి విభాగంలో అడగండి.",
+      "hi": "पेज पर यह नहीं लिखा कि ऑपरेशन मुफ़्त है। खर्च के बारे में अपने ज़िला अस्पताल के आँखों के विभाग में पूछें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "Directorate General of Health Services, MoHFW: Ophthalmology Division (NPCBVI)",
+      "url": "https://dghs.mohfw.gov.in/opthalmology-division.php",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [],
+    "translation_status": {
+      "te": "drafted",
+      "hi": "drafted"
+    }
+  },
+  {
+    "id": "in-road-accident",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Cashless Treatment of Road Accident Victims Scheme, 2025 (PM RAHAT)",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "emergency"
+    ],
+    "service_tags": [
+      "road accident",
+      "cashless treatment",
+      "accident victim",
+      "motor vehicle accident",
+      "empanelled hospital",
+      "PM-JAY hospital",
+      "PM RAHAT"
+    ],
+    "title": {
+      "en": "Cashless hospital care after a road accident (PM RAHAT)",
+      "te": "రోడ్డు ప్రమాదం తర్వాత ఆసుపత్రిలో నగదు రహిత చికిత్స (పీఎం రాహత్)",
+      "hi": "सड़क हादसे के बाद अस्पताल में कैशलेस इलाज (पीएम राहत)"
+    },
+    "summary": {
+      "en": "The scheme covers cashless treatment for people hurt in a road accident caused by a motor vehicle, at hospitals empanelled under it. Ayushman Bharat PM-JAY hospitals count as empanelled.",
+      "te": "మోటారు వాహనం వల్ల జరిగిన రోడ్డు ప్రమాదంలో గాయపడినవారికి, పథకంలో నమోదైన ఆసుపత్రుల్లో నగదు రహిత చికిత్సను ఈ పథకం కవర్ చేస్తుంది. ఆయుష్మాన్ భారత్ PM-JAY ఆసుపత్రులను కూడా నమోదైనవిగానే లెక్కిస్తారు.",
+      "hi": "यह योजना मोटर वाहन से हुए सड़क हादसे में घायल लोगों के लिए, इसमें शामिल अस्पतालों में कैशलेस इलाज कवर करती है। आयुष्मान भारत PM-JAY अस्पताल भी इसमें शामिल माने जाते हैं।"
+    },
+    "gives": {
+      "en": "Up to ₹1.5 lakh for up to 7 days",
+      "te": "₹1.5 లక్షల వరకు, 7 రోజుల వరకు",
+      "hi": "₹1.5 लाख तक, 7 दिन तक"
+    },
+    "who": {
+      "en": "Meant for anyone hurt in a road accident caused by a motor vehicle, on any road in India.",
+      "te": "భారతదేశంలో ఏ రోడ్డు మీదైనా మోటారు వాహనం వల్ల జరిగిన ప్రమాదంలో గాయపడిన ఎవరికైనా.",
+      "hi": "यह भारत की किसी भी सड़क पर मोटर वाहन से हुए हादसे में घायल किसी भी व्यक्ति के लिए है।"
+    },
+    "steps": {
+      "en": [
+        "Take the injured person to a hospital empanelled under the scheme, such as an Ayushman Bharat PM-JAY hospital.",
+        "Ask the hospital to start cashless treatment under the scheme."
+      ],
+      "te": [
+        "గాయపడినవారిని ఈ పథకంలో నమోదైన ఆసుపత్రికి, ఉదాహరణకు ఆయుష్మాన్ భారత్ PM-JAY ఆసుపత్రికి తీసుకెళ్ళండి.",
+        "ఈ పథకం కింద నగదు రహిత చికిత్స మొదలుపెట్టమని ఆసుపత్రిని అడగండి."
+      ],
+      "hi": [
+        "घायल व्यक्ति को इस योजना में शामिल अस्पताल ले जाएँ, जैसे आयुष्मान भारत PM-JAY अस्पताल।",
+        "अस्पताल से इस योजना के तहत कैशलेस इलाज शुरू करने को कहें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Cover ends at 7 days or ₹1.5 lakh, whichever limit is reached first.",
+      "te": "7 రోజులు లేదా ₹1.5 లక్షలు, ఏది ముందు పూర్తయితే అక్కడితో కవర్ ఆగిపోతుంది.",
+      "hi": "7 दिन या ₹1.5 लाख, जो सीमा पहले पूरी हो, वहीं कवर ख़त्म हो जाता है।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "Transport Department, Government of Uttarakhand (state page for the national scheme)",
+      "url": "https://transport.uk.gov.in/scheme/scheme-for-cashless-treatment-of-road-accident-victims/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-108",
+      "in-pmjay-hospitals",
+      "in-blood-bank"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-udid",
+    "stop": "carry",
+    "record_type": "documents",
+    "scheme_name": "Unique Disability ID (UDID)",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "disability"
+    ],
+    "service_tags": [
+      "disability certificate",
+      "UDID card",
+      "Swavlamban card",
+      "persons with disabilities",
+      "21 disabilities",
+      "online application"
+    ],
+    "title": {
+      "en": "Disability certificate and UDID card",
+      "te": "వైకల్య సర్టిఫికెట్, UDID కార్డు",
+      "hi": "दिव्यांगता प्रमाणपत्र और UDID कार्ड"
+    },
+    "summary": {
+      "en": "The Unique Disability ID project gives persons with disabilities a disability certificate and a UDID card through one national portal. Applications can be made online, and offline applications are also allowed.",
+      "te": "యూనిక్ డిసేబిలిటీ ఐడీ (UDID) ప్రాజెక్ట్ ఒకే జాతీయ పోర్టల్ ద్వారా దివ్యాంగులకు వైకల్య సర్టిఫికెట్, UDID కార్డు ఇస్తుంది. ఆన్‌లైన్‌లో దరఖాస్తు చేయవచ్చు, ఆఫ్‌లైన్‌లో కూడా దరఖాస్తు చేయవచ్చు.",
+      "hi": "यूनिक डिसेबिलिटी आईडी (UDID) प्रोजेक्ट एक ही राष्ट्रीय पोर्टल से दिव्यांग लोगों को दिव्यांगता प्रमाणपत्र और UDID कार्ड देता है। आवेदन ऑनलाइन किया जा सकता है, और ऑफ़लाइन आवेदन की भी अनुमति है।"
+    },
+    "gives": {
+      "en": "Disability certificate and UDID card",
+      "te": "వైకల్య సర్టిఫికెట్, UDID కార్డు",
+      "hi": "दिव्यांगता प्रमाणपत्र और UDID कार्ड"
+    },
+    "who": {
+      "en": "Meant for persons with any of the disabilities listed by the department, currently 21.",
+      "te": "విభాగం జాబితాలోని వైకల్యాల్లో (ప్రస్తుతం 21) ఏదైనా ఉన్నవారి కోసం.",
+      "hi": "यह उन लोगों के लिए है जिन्हें विभाग की सूची में दी गई दिव्यांगताओं (अभी 21) में से कोई भी दिव्यांगता है।"
+    },
+    "steps": {
+      "en": [
+        "Register on the UDID portal, swavlambancard.gov.in.",
+        "Log in and apply for the disability certificate and UDID card.",
+        "Track the application and download the certificate on the portal."
+      ],
+      "te": [
+        "UDID పోర్టల్ swavlambancard.gov.in లో రిజిస్టర్ చేసుకోండి.",
+        "లాగిన్ అయి వైకల్య సర్టిఫికెట్, UDID కార్డు కోసం దరఖాస్తు చేయండి.",
+        "పోర్టల్‌లో దరఖాస్తు ఏ దశలో ఉందో చూసుకోండి, సర్టిఫికెట్ డౌన్‌లోడ్ చేసుకోండి."
+      ],
+      "hi": [
+        "UDID पोर्टल swavlambancard.gov.in पर रजिस्टर करें।",
+        "लॉग इन करके दिव्यांगता प्रमाणपत्र और UDID कार्ड के लिए आवेदन करें।",
+        "पोर्टल पर आवेदन की स्थिति देखें और प्रमाणपत्र डाउनलोड करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The department has warned about fraudulent UDID cards and certificates. Apply only through the official portal.",
+      "te": "నకిలీ UDID కార్డులు, సర్టిఫికెట్ల గురించి విభాగం హెచ్చరించింది. అధికారిక పోర్టల్ ద్వారా మాత్రమే దరఖాస్తు చేయండి.",
+      "hi": "विभाग ने नकली UDID कार्ड और प्रमाणपत्रों के बारे में चेतावनी दी है। सिर्फ़ आधिकारिक पोर्टल से ही आवेदन करें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://www.swavlambancard.gov.in/"
+    },
+    "source": {
+      "name": "Department of Empowerment of Persons with Disabilities, Government of India",
+      "url": "https://depwd.gov.in/unique-disability-id-udid/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "ap-pension-disability",
+      "ap-ntrvs-cochlear"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  }
+]

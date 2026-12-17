@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "in-pmjay",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "heart",
+      "cancer"
+    ],
+    "service_tags": [
+      "hospital cover",
+      "cashless treatment",
+      "secondary and tertiary care",
+      "Ayushman card",
+      "empanelled hospitals",
+      "government hospitals"
+    ],
+    "title": {
+      "en": "Cashless hospital treatment cover (Ayushman Bharat PM-JAY)",
+      "te": "ఆసుపత్రి చికిత్సకు నగదు రహిత కవర్ (ఆయుష్మాన్ భారత్ PM-JAY)",
+      "hi": "अस्पताल में कैशलेस इलाज का कवर (आयुष्मान भारत PM-JAY)"
+    },
+    "summary": {
+      "en": "PM-JAY pays for listed hospital treatments without cash at the counter, at government hospitals and empanelled private hospitals. The cover is for the whole family, each year.",
+      "te": "జాబితాలో ఉన్న ఆసుపత్రి చికిత్సల ఖర్చును PM-JAY చెల్లిస్తుంది, కౌంటర్ దగ్గర నగదు కట్టకుండానే. ఇది ప్రభుత్వ ఆసుపత్రుల్లో, ఎంప్యానెల్డ్ ప్రైవేట్ ఆసుపత్రుల్లో వర్తిస్తుంది. ఈ కవర్ ప్రతి ఏడాది కుటుంబం మొత్తానికి ఉంటుంది.",
+      "hi": "सूची में दिए गए इलाज के लिए अस्पताल का खर्च PM-JAY उठाती है, काउंटर पर नकद दिए बिना। यह सरकारी अस्पतालों और एम्पैनल्ड प्राइवेट अस्पतालों में लागू है। यह कवर पूरे परिवार के लिए है, हर साल।"
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a family a year",
+      "te": "ఒక్కో కుటుంబానికి ఏడాదికి ₹5 లక్షల వరకు",
+      "hi": "एक परिवार के लिए साल में ₹5 लाख तक"
+    },
+    "who": {
+      "en": "Meant for families listed under the scheme, such as those in specific categories of the SECC-2011 database.",
+      "te": "పథకం జాబితాలో పేరున్న కుటుంబాల కోసం, ఉదాహరణకు SECC-2011 డేటాబేస్‌లోని కొన్ని ప్రత్యేక వర్గాల కుటుంబాలు.",
+      "hi": "योजना की सूची में दर्ज परिवारों के लिए है, जैसे SECC-2011 डेटाबेस की कुछ खास श्रेणियों वाले परिवार।"
+    },
+    "steps": {
+      "en": [
+        "Check if your family is listed on mera.pmjay.gov.in",
+        "Get the Ayushman card at the Ayushman kiosk in an empanelled hospital or at a Common Services Centre",
+        "Look up empanelled hospitals in your district on hospitals.pmjay.gov.in"
+      ],
+      "te": [
+        "mera.pmjay.gov.in లో మీ కుటుంబం పేరు జాబితాలో ఉందో లేదో చూసుకోండి",
+        "ఎంప్యానెల్డ్ ఆసుపత్రిలోని ఆయుష్మాన్ కియోస్క్ దగ్గర గానీ, కామన్ సర్వీస్ సెంటర్ దగ్గర గానీ ఆయుష్మాన్ కార్డు తీసుకోండి",
+        "hospitals.pmjay.gov.in లో మీ జిల్లాలోని ఎంప్యానెల్డ్ ఆసుపత్రులను వెతకండి"
+      ],
+      "hi": [
+        "mera.pmjay.gov.in पर देखें कि आपके परिवार का नाम सूची में है या नहीं",
+        "एम्पैनल्ड अस्पताल के आयुष्मान कियोस्क या कॉमन सर्विस सेंटर पर आयुष्मान कार्ड बनवाएँ",
+        "hospitals.pmjay.gov.in पर अपने ज़िले के एम्पैनल्ड अस्पताल देखें"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Costs above ₹5 lakh a year for the family have to be paid by the family. OPD visits are not covered.",
+      "te": "కుటుంబానికి ఏడాదికి ₹5 లక్షలు దాటిన ఖర్చును కుటుంబమే కట్టుకోవాలి. ఓపీ (OPD) లో చూపించుకోవడానికి కవర్ లేదు.",
+      "hi": "परिवार के लिए साल में ₹5 लाख से ऊपर का खर्च परिवार को खुद देना होगा। ओपीडी (OPD) में दिखाने का खर्च इसमें शामिल नहीं है।"
+    },
+    "contact": {
+      "phone": "14555",
+      "url": "https://mera.pmjay.gov.in/search/login"
+    },
+    "source": {
+      "name": "Ayushman Bharat Haryana: Frequently asked questions",
+      "url": "https://ayushmanbharat.haryana.gov.in/frequently-asked-questions/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-pmjay-documents",
+      "in-pmjay-helpline",
+      "in-pmjay-hospitals",
+      "in-pmjay-70plus",
+      "in-ran"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-pmjay-70plus",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Ayushman Vay Vandana (AB PM-JAY for people aged 70 and above)",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "elderly",
+      "surgery"
+    ],
+    "service_tags": [
+      "senior citizens",
+      "age 70 and above",
+      "hospital cover",
+      "cashless treatment",
+      "Ayushman Vay Vandana card",
+      "top-up cover",
+      "cataract surgery",
+      "haemodialysis"
+    ],
+    "title": {
+      "en": "Hospital cover for people aged 70+ (Ayushman Vay Vandana)",
+      "te": "70+ ఏళ్ల వారికి ఆసుపత్రి కవర్ (ఆయుష్మాన్ వయ వందన)",
+      "hi": "70+ उम्र के लोगों के लिए अस्पताल कवर (आयुष्मान वय वंदना)"
+    },
+    "summary": {
+      "en": "Ayushman Vay Vandana extends PM-JAY cashless hospital cover to people aged 70 and above, whatever the family income. In families already in PM-JAY, there is a separate top-up for the person aged 70+.",
+      "te": "ఆయుష్మాన్ వయ వందన ద్వారా PM-JAY నగదు రహిత ఆసుపత్రి కవర్ 70 ఏళ్లు, ఆపై వయసు ఉన్నవారికి కూడా వర్తిస్తుంది, కుటుంబ ఆదాయం ఎంతైనా సరే. ఇప్పటికే PM-JAY లో ఉన్న కుటుంబాల్లో 70+ వయసు వ్యక్తికి వేరుగా టాప్-అప్ ఉంటుంది.",
+      "hi": "आयुष्मान वय वंदना के तहत PM-JAY का बिना नकद अस्पताल कवर 70 साल और उससे ज़्यादा उम्र के लोगों तक बढ़ाया गया है, परिवार की आमदनी चाहे जितनी हो। जो परिवार पहले से PM-JAY में हैं, उनमें 70+ उम्र वाले व्यक्ति के लिए अलग टॉप-अप है।"
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a family a year",
+      "te": "ఒక్కో కుటుంబానికి ఏడాదికి ₹5 లక్షల వరకు",
+      "hi": "एक परिवार के लिए साल में ₹5 लाख तक"
+    },
+    "who": {
+      "en": "Meant for people aged 70 and above, whatever their income.",
+      "te": "70 ఏళ్లు, ఆపై వయసు ఉన్నవారి కోసం, వారి ఆదాయం ఎంతైనా సరే.",
+      "hi": "70 साल और उससे ज़्यादा उम्र के लोगों के लिए है, उनकी आमदनी चाहे जितनी हो।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "In a family already covered by PM-JAY, the extra ₹5 lakh top-up is only for the person aged 70+, not for the rest of the family.",
+      "te": "ఇప్పటికే PM-JAY కవర్ ఉన్న కుటుంబంలో, అదనపు ₹5 లక్షల టాప్-అప్ 70+ వయసు వ్యక్తికి మాత్రమే, మిగతా కుటుంబ సభ్యులకు కాదు.",
+      "hi": "जिस परिवार को पहले से PM-JAY कवर है, उसमें ₹5 लाख का अतिरिक्त टॉप-अप सिर्फ़ 70+ उम्र वाले व्यक्ति के लिए है, परिवार के बाकी लोगों के लिए नहीं।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "PIB: Ayushman Vay Vandana marks two years (Ministry of Health and Family Welfare)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2330009",
+      "published": "2026-10-29",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-pmjay",
+      "in-pmjay-hospitals",
+      "in-pmjay-helpline"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-pmjay-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "AB PM-JAY hospital search",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospitals",
+      "hospital list",
+      "search by district",
+      "PM-JAY network",
+      "Ayushman card hospitals"
+    ],
+    "title": {
+      "en": "Find a hospital that takes the Ayushman card (PM-JAY)",
+      "te": "ఆయుష్మాన్ కార్డు చెల్లే ఆసుపత్రిని వెతకండి (PM-JAY)",
+      "hi": "आयुष्मान कार्ड लेने वाला अस्पताल खोजें (PM-JAY)"
+    },
+    "summary": {
+      "en": "The official PM-JAY hospital search lists empanelled hospitals in and around your district. PM-JAY treatment is given at government hospitals and empanelled private hospitals.",
+      "te": "PM-JAY అధికారిక ఆసుపత్రి సెర్చ్‌లో మీ జిల్లాలో, చుట్టుపక్కల ఉన్న ఎంప్యానెల్డ్ ఆసుపత్రుల జాబితా ఉంటుంది. PM-JAY చికిత్స ప్రభుత్వ ఆసుపత్రుల్లో, ఎంప్యానెల్డ్ ప్రైవేట్ ఆసుపత్రుల్లో ఇస్తారు.",
+      "hi": "PM-JAY की आधिकारिक अस्पताल खोज में आपके ज़िले और आसपास के एम्पैनल्ड अस्पतालों की सूची है। PM-JAY का इलाज सरकारी अस्पतालों और एम्पैनल्ड प्राइवेट अस्पतालों में होता है।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for families looking for a hospital in the PM-JAY network.",
+      "te": "PM-JAY నెట్‌వర్క్‌లోని ఆసుపత్రి కోసం చూస్తున్న కుటుంబాల కోసం.",
+      "hi": "उन परिवारों के लिए है जो PM-JAY नेटवर्क का अस्पताल ढूँढ रहे हैं।"
+    },
+    "steps": {
+      "en": [
+        "Open hospitals.pmjay.gov.in/Search",
+        "Look up the hospitals in and around your district"
+      ],
+      "te": [
+        "hospitals.pmjay.gov.in/Search తెరవండి",
+        "మీ జిల్లాలో, చుట్టుపక్కల ఉన్న ఆసుపత్రులను వెతకండి"
+      ],
+      "hi": [
+        "hospitals.pmjay.gov.in/Search खोलें",
+        "अपने ज़िले और आसपास के अस्पताल देखें"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Ask at the hospital's Ayushman kiosk whether your treatment is covered there before admission.",
+      "te": "అడ్మిషన్‌కి ముందే, మీ చికిత్స అక్కడ కవర్ అవుతుందో లేదో ఆసుపత్రిలోని ఆయుష్మాన్ కియోస్క్ దగ్గర అడగండి.",
+      "hi": "भर्ती होने से पहले अस्पताल के आयुष्मान कियोस्क पर पूछ लें कि आपका इलाज वहाँ कवर होता है या नहीं।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://hospitals.pmjay.gov.in/Search/"
+    },
+    "source": {
+      "name": "Ayushman Bharat Haryana: Frequently asked questions",
+      "url": "https://ayushmanbharat.haryana.gov.in/frequently-asked-questions/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-pmjay",
+      "in-pmjay-70plus",
+      "in-pmjay-documents",
+      "in-pmjay-helpline"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-pmjay-documents",
+    "stop": "carry",
+    "record_type": "documents",
+    "scheme_name": "AB PM-JAY",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "documents",
+      "Ayushman card",
+      "ration card",
+      "Aadhaar",
+      "entitlement letter",
+      "Common Services Centre"
+    ],
+    "title": {
+      "en": "Papers to bring for the Ayushman card (PM-JAY)",
+      "te": "ఆయుష్మాన్ కార్డు కోసం తీసుకెళ్లాల్సిన పత్రాలు (PM-JAY)",
+      "hi": "आयुष्मान कार्ड के लिए साथ ले जाने वाले कागज़ (PM-JAY)"
+    },
+    "summary": {
+      "en": "These are the most common papers used to check if a family is on the PM-JAY list. The card is made at the Ayushman kiosk in empanelled hospitals or at Common Services Centres.",
+      "te": "కుటుంబం PM-JAY జాబితాలో ఉందో లేదో చూడటానికి ఎక్కువగా వాడే పత్రాలు ఇవి. కార్డును ఎంప్యానెల్డ్ ఆసుపత్రుల్లోని ఆయుష్మాన్ కియోస్క్‌లో గానీ, కామన్ సర్వీస్ సెంటర్లలో గానీ తయారు చేసి ఇస్తారు.",
+      "hi": "परिवार PM-JAY सूची में है या नहीं, यह जाँचने के लिए ये सबसे आम कागज़ हैं। कार्ड एम्पैनल्ड अस्पतालों के आयुष्मान कियोस्क या कॉमन सर्विस सेंटर पर बनता है।"
+    },
+    "gives": {
+      "en": "",
+      "te": "",
+      "hi": ""
+    },
+    "who": {
+      "en": "Meant for families getting or using an Ayushman card.",
+      "te": "ఆయుష్మాన్ కార్డు తీసుకుంటున్న లేదా వాడుతున్న కుటుంబాల కోసం.",
+      "hi": "आयुष्मान कार्ड बनवाने या इस्तेमाल करने वाले परिवारों के लिए है।"
+    },
+    "steps": {
+      "en": [
+        "Take these papers to the Ayushman kiosk in an empanelled hospital or a Common Services Centre",
+        "Ask the kiosk to check your family on the PM-JAY list"
+      ],
+      "te": [
+        "ఈ పత్రాలను ఎంప్యానెల్డ్ ఆసుపత్రిలోని ఆయుష్మాన్ కియోస్క్‌కి గానీ, కామన్ సర్వీస్ సెంటర్‌కి గానీ తీసుకెళ్లండి",
+        "PM-JAY జాబితాలో మీ కుటుంబం ఉందో లేదో చూడమని కియోస్క్‌లో అడగండి"
+      ],
+      "hi": [
+        "ये कागज़ एम्पैनल्ड अस्पताल के आयुष्मान कियोस्क या कॉमन सर्विस सेंटर पर ले जाएँ",
+        "कियोस्क पर कहें कि वे PM-JAY सूची में आपके परिवार का नाम जाँच दें"
+      ]
+    },
+    "carry": {
+      "en": [
+        "PM/CM entitlement letter",
+        "Ration card",
+        "Aadhaar card (for identification only)"
+      ],
+      "te": [
+        "PM/CM లేఖ (ఎంటైటిల్‌మెంట్ లెటర్)",
+        "రేషన్ కార్డు",
+        "ఆధార్ కార్డు (గుర్తింపు కోసం మాత్రమే)"
+      ],
+      "hi": [
+        "PM/CM पत्र (एंटाइटलमेंट लेटर)",
+        "राशन कार्ड",
+        "आधार कार्ड (सिर्फ़ पहचान के लिए)"
+      ]
+    },
+    "caveat": {
+      "en": "This list is from the Haryana PM-JAY page. Ask the Ayushman kiosk which papers your state asks for.",
+      "te": "ఈ జాబితా హర్యానా PM-JAY పేజీ నుంచి తీసుకున్నది. మీ రాష్ట్రంలో ఏ పత్రాలు అడుగుతారో ఆయుష్మాన్ కియోస్క్‌లో అడగండి.",
+      "hi": "यह सूची हरियाणा के PM-JAY पेज से है। आपका राज्य कौन से कागज़ माँगता है, यह आयुष्मान कियोस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "Ayushman Bharat Haryana: Frequently asked questions",
+      "url": "https://ayushmanbharat.haryana.gov.in/frequently-asked-questions/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-pmjay",
+      "in-pmjay-70plus",
+      "in-pmjay-hospitals",
+      "in-pmjay-helpline"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-pmjay-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "AB PM-JAY toll-free call centre",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "helpline",
+      "toll-free",
+      "PM-JAY",
+      "Ayushman card",
+      "grievance",
+      "complaint"
+    ],
+    "title": {
+      "en": "PM-JAY toll-free helpline 14555",
+      "te": "PM-JAY టోల్ ఫ్రీ హెల్ప్‌లైన్ 14555",
+      "hi": "PM-JAY टोल-फ्री हेल्पलाइन 14555"
+    },
+    "summary": {
+      "en": "A toll-free number for questions about PM-JAY and the Ayushman card. Complaints against a hospital can also be filed online on the PM-JAY grievance site.",
+      "te": "PM-JAY, ఆయుష్మాన్ కార్డు గురించి సందేహాలకు టోల్ ఫ్రీ నంబర్. ఆసుపత్రి మీద ఫిర్యాదును PM-JAY ఫిర్యాదుల వెబ్‌సైట్‌లో ఆన్‌లైన్‌లో కూడా ఇవ్వవచ్చు.",
+      "hi": "PM-JAY और आयुष्मान कार्ड से जुड़े सवालों के लिए टोल-फ्री नंबर। किसी अस्पताल के ख़िलाफ़ शिकायत PM-JAY की शिकायत वेबसाइट पर ऑनलाइन भी दर्ज की जा सकती है।"
+    },
+    "gives": {
+      "en": "Toll-free 14555",
+      "te": "టోల్ ఫ్రీ 14555",
+      "hi": "टोल-फ्री 14555"
+    },
+    "who": {
+      "en": "Meant for PM-JAY families with questions or complaints.",
+      "te": "సందేహాలు లేదా ఫిర్యాదులు ఉన్న PM-JAY కుటుంబాల కోసం.",
+      "hi": "सवाल या शिकायत वाले PM-JAY परिवारों के लिए है।"
+    },
+    "steps": {
+      "en": [
+        "Call 14555 or 1800-111-565",
+        "File a complaint against a hospital at cgrms.pmjay.gov.in"
+      ],
+      "te": [
+        "14555 లేదా 1800-111-565 కి ఫోన్ చేయండి",
+        "ఆసుపత్రి మీద ఫిర్యాదును cgrms.pmjay.gov.in లో ఇవ్వండి"
+      ],
+      "hi": [
+        "14555 या 1800-111-565 पर फ़ोन करें",
+        "अस्पताल के ख़िलाफ़ शिकायत cgrms.pmjay.gov.in पर दर्ज करें"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The official page does not give call hours. The other toll-free number is 1800-111-565.",
+      "te": "ఏ సమయంలో ఫోన్ చేయవచ్చో అధికారిక పేజీలో లేదు. ఇంకో టోల్ ఫ్రీ నంబర్ 1800-111-565.",
+      "hi": "आधिकारिक पेज पर फ़ोन करने का समय नहीं दिया गया है। दूसरा टोल-फ्री नंबर 1800-111-565 है।"
+    },
+    "contact": {
+      "phone": "14555",
+      "url": "https://cgrms.pmjay.gov.in/GRMS/loginnew.htm"
+    },
+    "source": {
+      "name": "Ayushman Bharat Haryana: Frequently asked questions",
+      "url": "https://ayushmanbharat.haryana.gov.in/frequently-asked-questions/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-pmjay",
+      "in-pmjay-70plus",
+      "in-pmjay-hospitals",
+      "in-pmjay-documents"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-janaushadhi",
+    "stop": "go",
+    "record_type": "service",
+    "scheme_name": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "medicines",
+      "diabetes"
+    ],
+    "service_tags": [
+      "generic medicines",
+      "Jan Aushadhi Kendra",
+      "low-cost medicines",
+      "pharmacy",
+      "surgical items",
+      "anti-diabetic",
+      "cardiovascular",
+      "anti-cancer"
+    ],
+    "title": {
+      "en": "Low-cost generic medicines at Jan Aushadhi Kendras",
+      "te": "జన ఔషధి కేంద్రాల్లో తక్కువ ధరకు జనరిక్ మందులు",
+      "hi": "जन औषधि केंद्रों पर सस्ती जेनेरिक दवाइयाँ"
+    },
+    "summary": {
+      "en": "Jan Aushadhi Kendras are shops that sell quality generic medicines at prices about 50% to 80% below branded ones. The range includes medicines for diabetes, heart, cancer and infections.",
+      "te": "జన ఔషధి కేంద్రాలు నాణ్యమైన జనరిక్ మందులను బ్రాండెడ్ మందుల కంటే సుమారు 50% నుంచి 80% తక్కువ ధరకు అమ్మే షాపులు. వీటిలో షుగర్, గుండె, క్యాన్సర్, ఇన్ఫెక్షన్లకు మందులు ఉంటాయి.",
+      "hi": "जन औषधि केंद्र ऐसी दुकानें हैं जहाँ अच्छी क्वालिटी की जेनेरिक दवाइयाँ ब्रांडेड दवाओं से लगभग 50% से 80% कम दाम पर बिकती हैं। इनमें शुगर, दिल, कैंसर और इन्फ़ेक्शन की दवाइयाँ शामिल हैं।"
+    },
+    "gives": {
+      "en": "About 50% to 80% cheaper",
+      "te": "సుమారు 50% నుంచి 80% తక్కువ ధర",
+      "hi": "लगभग 50% से 80% सस्ती"
+    },
+    "who": {
+      "en": "Meant for everyone who buys medicines.",
+      "te": "మందులు కొనే అందరి కోసం.",
+      "hi": "दवा ख़रीदने वाले सभी लोगों के लिए है।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The list had 2,110 medicines and 315 surgical items in July 2025, so check that your medicine is stocked.",
+      "te": "జూలై 2025 నాటికి జాబితాలో 2,110 మందులు, 315 సర్జికల్ వస్తువులు ఉన్నాయి. అందుకే మీ మందు అక్కడ ఉందో లేదో చూసుకోండి.",
+      "hi": "जुलाई 2025 में सूची में 2,110 दवाइयाँ और 315 सर्जिकल सामान थे, इसलिए देख लें कि आपकी दवा वहाँ मिलती है या नहीं।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://janaushadhi.gov.in/"
+    },
+    "source": {
+      "name": "PIB: Pradhan Mantri Bhartiya Janaushadhi Pariyojana (Ministry of Chemicals and Fertilizers)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2148570",
+      "published": "2025-07-25",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-ran",
+    "stop": "pay",
+    "record_type": "scheme",
+    "scheme_name": "Umbrella Scheme of Rashtriya Arogya Nidhi (RAN)",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "cancer",
+      "kidney",
+      "heart"
+    ],
+    "service_tags": [
+      "one-time financial help",
+      "life-threatening disease",
+      "government super speciality hospital",
+      "below poverty line",
+      "heart",
+      "kidney",
+      "liver",
+      "cancer"
+    ],
+    "title": {
+      "en": "Help with costs of serious illness (Rashtriya Arogya Nidhi)",
+      "te": "తీవ్రమైన జబ్బుల ఖర్చులకు సహాయం (రాష్ట్రీయ ఆరోగ్య నిధి)",
+      "hi": "गंभीर बीमारी के खर्च में मदद (राष्ट्रीय आरोग्य निधि)"
+    },
+    "summary": {
+      "en": "One-time money for poor patients with life-threatening diseases of the heart, kidney, liver, cancer and others, for treatment at government super speciality hospitals. It is for diseases not covered under PM-JAY.",
+      "te": "గుండె, కిడ్నీ, లివర్, క్యాన్సర్ వంటి ప్రాణాపాయ జబ్బులు ఉన్న పేద రోగులకు, ప్రభుత్వ సూపర్ స్పెషాలిటీ ఆసుపత్రుల్లో చికిత్స కోసం ఒక్కసారి ఇచ్చే డబ్బు. ఇది PM-JAY కింద కవర్ కాని జబ్బుల కోసం.",
+      "hi": "दिल, किडनी, लिवर, कैंसर और दूसरी जानलेवा बीमारियों वाले गरीब मरीज़ों के लिए, सरकारी सुपर स्पेशलिटी अस्पतालों में इलाज के लिए एक बार दी जाने वाली रकम। यह उन बीमारियों के लिए है जो PM-JAY में कवर नहीं हैं।"
+    },
+    "gives": {
+      "en": "Up to ₹15 lakh, one time",
+      "te": "ఒక్కసారి, ₹15 లక్షల వరకు",
+      "hi": "एक बार, ₹15 लाख तक"
+    },
+    "who": {
+      "en": "Meant for poor patients below the threshold poverty line, such as NFSA AAY and PHH ration card holders, and PM-JAY families for treatment PM-JAY does not include.",
+      "te": "దారిద్ర్య రేఖకు దిగువన ఉన్న పేద రోగుల కోసం, ఉదాహరణకు NFSA AAY, PHH రేషన్ కార్డు ఉన్నవారు; అలాగే PM-JAY లో లేని చికిత్స కోసం PM-JAY కుటుంబాలు.",
+      "hi": "गरीबी रेखा से नीचे के गरीब मरीज़ों के लिए है, जैसे NFSA AAY और PHH राशन कार्ड वाले, और PM-JAY परिवारों के लिए भी, उस इलाज के लिए जो PM-JAY में शामिल नहीं है।"
+    },
+    "steps": {
+      "en": [
+        "Ask the Ayushman Mitra at the government hospital to check your details on the BIS portal",
+        "Hand over the filled-in application form and the papers listed",
+        "Wait for the hospital to approve the application before treatment starts"
+      ],
+      "te": [
+        "ప్రభుత్వ ఆసుపత్రిలోని ఆయుష్మాన్ మిత్రను BIS పోర్టల్‌లో మీ వివరాలు చూడమని అడగండి",
+        "నింపిన దరఖాస్తు ఫారం, జాబితాలోని పత్రాలు ఇవ్వండి",
+        "చికిత్స మొదలయ్యే ముందు ఆసుపత్రి దరఖాస్తును ఆమోదించే వరకు ఆగండి"
+      ],
+      "hi": [
+        "सरकारी अस्पताल के आयुष्मान मित्र से BIS पोर्टल पर अपनी जानकारी जाँचने को कहें",
+        "भरा हुआ आवेदन फ़ॉर्म और सूची वाले कागज़ जमा करें",
+        "इलाज शुरू होने से पहले अस्पताल से आवेदन मंज़ूर होने का इंतज़ार करें"
+      ]
+    },
+    "carry": {
+      "en": [
+        "Ration card",
+        "Aadhaar card",
+        "Filled-in application form",
+        "All investigation reports"
+      ],
+      "te": [
+        "రేషన్ కార్డు",
+        "ఆధార్ కార్డు",
+        "నింపిన దరఖాస్తు ఫారం",
+        "అన్ని టెస్ట్ రిపోర్టులు"
+      ],
+      "hi": [
+        "राशन कार्ड",
+        "आधार कार्ड",
+        "भरा हुआ आवेदन फ़ॉर्म",
+        "सभी जाँच रिपोर्ट"
+      ]
+    },
+    "caveat": {
+      "en": "Only for treatment at government hospitals or institutes with super speciality care. These steps are AIIMS Bhubaneswar's and may differ at other hospitals.",
+      "te": "సూపర్ స్పెషాలిటీ వైద్యం ఉన్న ప్రభుత్వ ఆసుపత్రులు లేదా సంస్థల్లో చికిత్సకు మాత్రమే. ఈ పద్ధతి ఎయిమ్స్ భువనేశ్వర్‌లోది; ఇతర ఆసుపత్రుల్లో వేరుగా ఉండవచ్చు.",
+      "hi": "सिर्फ़ सुपर स्पेशलिटी इलाज वाले सरकारी अस्पतालों या संस्थानों में इलाज के लिए। यह तरीका एम्स भुवनेश्वर का है, दूसरे अस्पतालों में अलग हो सकता है।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "AIIMS Bhubaneswar: Umbrella Scheme Rashtriya Arogya Nidhi (RAN)",
+      "url": "https://aiimsbhubaneswar.nic.in/schemes/umbrella-scheme-rashtriya-arogya-nidhi-ran/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-hmdg",
+      "in-pmjay",
+      "in-rare-diseases",
+      "in-pmnrf",
+      "ap-aiims-mangalagiri",
+      "ap-svims-tirupati"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-pmnrf",
+    "stop": "pay",
+    "record_type": "cash_support",
+    "scheme_name": "Prime Minister's National Relief Fund (PMNRF)",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery"
+    ],
+    "service_tags": [
+      "financial help",
+      "major diseases",
+      "medical treatment",
+      "government hospital",
+      "empanelled private hospital"
+    ],
+    "title": {
+      "en": "Part payment for major treatment (PM's National Relief Fund)",
+      "te": "పెద్ద చికిత్స ఖర్చులో కొంత సహాయం (ప్రధానమంత్రి జాతీయ సహాయ నిధి)",
+      "hi": "बड़े इलाज के खर्च का कुछ हिस्सा (प्रधानमंत्री राष्ट्रीय राहत कोष)"
+    },
+    "summary": {
+      "en": "The PMNRF pays part of the cost of treatment for major diseases for poor patients, at government hospitals or PMNRF empanelled private hospitals.",
+      "te": "పెద్ద జబ్బుల చికిత్స ఖర్చులో కొంత భాగాన్ని PMNRF పేద రోగులకు చెల్లిస్తుంది. ఇది ప్రభుత్వ ఆసుపత్రుల్లో లేదా PMNRF ఎంప్యానెల్డ్ ప్రైవేట్ ఆసుపత్రుల్లో చికిత్సకు.",
+      "hi": "PMNRF गरीब मरीज़ों के लिए बड़ी बीमारियों के इलाज के खर्च का कुछ हिस्सा देता है, सरकारी अस्पतालों या PMNRF एम्पैनल्ड प्राइवेट अस्पतालों में इलाज के लिए।"
+    },
+    "gives": {
+      "en": "Part of the treatment cost",
+      "te": "చికిత్స ఖర్చులో కొంత భాగం",
+      "hi": "इलाज के खर्च का कुछ हिस्सा"
+    },
+    "who": {
+      "en": "Meant for indigent patients who need treatment for major diseases.",
+      "te": "పెద్ద జబ్బులకు చికిత్స అవసరమైన నిరుపేద రోగుల కోసం.",
+      "hi": "बड़ी बीमारियों के इलाज की ज़रूरत वाले बेहद गरीब मरीज़ों के लिए है।"
+    },
+    "steps": {
+      "en": [
+        "Get the application format from the PMNRF website",
+        "Write the application to the Prime Minister and attach the papers listed",
+        "Choose a government hospital or a PMNRF empanelled private hospital"
+      ],
+      "te": [
+        "PMNRF వెబ్‌సైట్ నుంచి దరఖాస్తు ఫార్మాట్ తీసుకోండి",
+        "ప్రధానమంత్రికి దరఖాస్తు రాసి, జాబితాలోని పత్రాలు జత చేయండి",
+        "ప్రభుత్వ ఆసుపత్రిని గానీ, PMNRF ఎంప్యానెల్డ్ ప్రైవేట్ ఆసుపత్రిని గానీ ఎంచుకోండి"
+      ],
+      "hi": [
+        "PMNRF वेबसाइट से आवेदन का फ़ॉर्मेट लें",
+        "प्रधानमंत्री के नाम आवेदन लिखें और सूची वाले कागज़ साथ लगाएँ",
+        "सरकारी अस्पताल या PMNRF एम्पैनल्ड प्राइवेट अस्पताल चुनें"
+      ]
+    },
+    "carry": {
+      "en": [
+        "Two passport-size photos of the patient",
+        "Copy of residence proof",
+        "Original medical certificate with the disease and estimated cost",
+        "Copy of income certificate"
+      ],
+      "te": [
+        "రోగి రెండు పాస్‌పోర్ట్ సైజు ఫోటోలు",
+        "నివాస ధృవీకరణ పత్రం కాపీ",
+        "జబ్బు, అంచనా ఖర్చు రాసి ఉన్న ఒరిజినల్ మెడికల్ సర్టిఫికెట్",
+        "ఆదాయ ధృవీకరణ పత్రం (ఇన్‌కమ్ సర్టిఫికెట్) కాపీ"
+      ],
+      "hi": [
+        "मरीज़ की दो पासपोर्ट साइज़ फ़ोटो",
+        "निवास प्रमाण की कॉपी",
+        "बीमारी और अनुमानित खर्च लिखा हुआ ओरिजिनल मेडिकल सर्टिफ़िकेट",
+        "आय प्रमाण पत्र की कॉपी"
+      ]
+    },
+    "caveat": {
+      "en": "Help is given at the Prime Minister's discretion and depends on funds, so not every request is met.",
+      "te": "సహాయం ప్రధానమంత్రి నిర్ణయం మీద, నిధుల మీద ఆధారపడి ఉంటుంది. అందుకే ప్రతి దరఖాస్తుకీ సహాయం అందదు.",
+      "hi": "मदद प्रधानमंत्री के फ़ैसले और फ़ंड पर निर्भर है, इसलिए हर आवेदन पर मदद नहीं मिलती।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://pmnrf.gov.in/en/"
+    },
+    "source": {
+      "name": "PMNRF: Frequently asked questions",
+      "url": "https://pmnrf.gov.in/en/faqs/pmnrf",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-ran",
+      "in-pmjay",
+      "ap-aiims-mangalagiri",
+      "ap-svims-tirupati",
+      "ap-kgh-visakhapatnam",
+      "ap-ggh-guntur"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-hmdg",
+    "stop": "pay",
+    "record_type": "scheme",
+    "scheme_name": "Health Minister's Discretionary Grant (HMDG)",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery"
+    ],
+    "service_tags": [
+      "financial help",
+      "hospital bills",
+      "government hospital",
+      "below poverty line",
+      "one-time grant"
+    ],
+    "title": {
+      "en": "Help with treatment costs: Health Minister's grant",
+      "te": "చికిత్స ఖర్చులకు సహాయం: ఆరోగ్య మంత్రి గ్రాంట్",
+      "hi": "इलाज के खर्च में मदद: स्वास्थ्य मंत्री का अनुदान"
+    },
+    "summary": {
+      "en": "A part of the Rashtriya Arogya Nidhi umbrella scheme that gives money to poor patients for treatment at government hospitals.",
+      "te": "రాష్ట్రీయ ఆరోగ్య నిధి పెద్ద పథకంలో ఒక భాగం. ప్రభుత్వ ఆసుపత్రుల్లో చికిత్స కోసం పేద రోగులకు డబ్బు ఇస్తుంది.",
+      "hi": "राष्ट्रीय आरोग्य निधि की बड़ी (अंब्रेला) योजना का एक हिस्सा, जो सरकारी अस्पतालों में इलाज के लिए गरीब मरीज़ों को पैसे देता है।"
+    },
+    "gives": {
+      "en": "Up to ₹1.25 lakh",
+      "te": "₹1.25 లక్షల వరకు",
+      "hi": "₹1.25 लाख तक"
+    },
+    "who": {
+      "en": "Meant for poor patients below the threshold poverty line, such as NFSA AAY and PHH ration card holders.",
+      "te": "దారిద్ర్య రేఖకు దిగువన ఉన్న పేద రోగుల కోసం, ఉదాహరణకు NFSA AAY, PHH రేషన్ కార్డు ఉన్నవారు.",
+      "hi": "गरीबी रेखा से नीचे के गरीब मरीज़ों के लिए है, जैसे NFSA AAY और PHH राशन कार्ड वाले।"
+    },
+    "steps": {
+      "en": [
+        "Ask the Ayushman Mitra at the government hospital to check your details on the BIS portal",
+        "Hand over the filled-in application form and the papers listed",
+        "Wait for the hospital to approve the application before treatment starts"
+      ],
+      "te": [
+        "ప్రభుత్వ ఆసుపత్రిలోని ఆయుష్మాన్ మిత్రను BIS పోర్టల్‌లో మీ వివరాలు చూడమని అడగండి",
+        "నింపిన దరఖాస్తు ఫారం, జాబితాలోని పత్రాలు ఇవ్వండి",
+        "చికిత్స మొదలయ్యే ముందు ఆసుపత్రి దరఖాస్తును ఆమోదించే వరకు ఆగండి"
+      ],
+      "hi": [
+        "सरकारी अस्पताल के आयुष्मान मित्र से BIS पोर्टल पर अपनी जानकारी जाँचने को कहें",
+        "भरा हुआ आवेदन फ़ॉर्म और सूची वाले कागज़ जमा करें",
+        "इलाज शुरू होने से पहले अस्पताल से आवेदन मंज़ूर होने का इंतज़ार करें"
+      ]
+    },
+    "carry": {
+      "en": [
+        "Ration card",
+        "Aadhaar card",
+        "Filled-in application form",
+        "All investigation reports"
+      ],
+      "te": [
+        "రేషన్ కార్డు",
+        "ఆధార్ కార్డు",
+        "నింపిన దరఖాస్తు ఫారం",
+        "అన్ని టెస్ట్ రిపోర్టులు"
+      ],
+      "hi": [
+        "राशन कार्ड",
+        "आधार कार्ड",
+        "भरा हुआ आवेदन फ़ॉर्म",
+        "सभी जाँच रिपोर्ट"
+      ]
+    },
+    "caveat": {
+      "en": "The grant is capped at ₹1.25 lakh. These steps are AIIMS Bhubaneswar's and may differ at other hospitals.",
+      "te": "ఈ గ్రాంట్ గరిష్ఠంగా ₹1.25 లక్షలు. ఈ పద్ధతి ఎయిమ్స్ భువనేశ్వర్‌లోది; ఇతర ఆసుపత్రుల్లో వేరుగా ఉండవచ్చు.",
+      "hi": "यह अनुदान ज़्यादा से ज़्यादा ₹1.25 लाख है। यह तरीका एम्स भुवनेश्वर का है, दूसरे अस्पतालों में अलग हो सकता है।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "AIIMS Bhubaneswar: Umbrella Scheme Rashtriya Arogya Nidhi (RAN)",
+      "url": "https://aiimsbhubaneswar.nic.in/schemes/umbrella-scheme-rashtriya-arogya-nidhi-ran/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-ran",
+      "in-pmjay",
+      "in-pmnrf",
+      "ap-aiims-mangalagiri",
+      "ap-svims-tirupati"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-esic",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Employees' State Insurance (ESI) Scheme: Medical Benefit",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "insured workers",
+      "ESI hospitals",
+      "ESI dispensaries",
+      "family medical care",
+      "no upper limit",
+      "employees"
+    ],
+    "title": {
+      "en": "Medical care for insured workers and family (ESIC)",
+      "te": "ESI బీమా ఉన్న కార్మికులకు, కుటుంబానికి వైద్యం (ESIC)",
+      "hi": "ESI बीमा वाले कामगारों और उनके परिवार के लिए इलाज (ESIC)"
+    },
+    "summary": {
+      "en": "ESI gives medical care to insured workers and their families at ESI hospitals and dispensaries, from the first day of insured work. The full course of care is covered as medically required.",
+      "te": "ESI బీమా ఉన్న కార్మికులకు, వారి కుటుంబాలకు ESI ఆసుపత్రుల్లో, డిస్పెన్సరీల్లో వైద్యం అందుతుంది, బీమా ఉన్న ఉద్యోగంలో చేరిన మొదటి రోజు నుంచే. వైద్యపరంగా అవసరమైనంత వరకు పూర్తి చికిత్స కవర్ అవుతుంది.",
+      "hi": "ESI, बीमा वाले कामगारों और उनके परिवारों को ESI अस्पतालों और डिस्पेंसरियों में इलाज देता है, बीमा वाली नौकरी के पहले दिन से। डॉक्टरी ज़रूरत के हिसाब से पूरा इलाज कवर होता है।"
+    },
+    "gives": {
+      "en": "No upper limit on treatment cost",
+      "te": "చికిత్స ఖర్చుకు గరిష్ఠ పరిమితి లేదు",
+      "hi": "इलाज के खर्च की कोई ऊपरी सीमा नहीं"
+    },
+    "who": {
+      "en": "Meant for workers insured under ESI and their family members, and for retired or permanently disabled insured workers and their spouses.",
+      "te": "ESI కింద బీమా ఉన్న కార్మికులు, వారి కుటుంబ సభ్యుల కోసం; అలాగే రిటైర్ అయిన లేదా శాశ్వత వైకల్యం ఉన్న బీమా కార్మికులు, వారి భార్య లేదా భర్త కోసం.",
+      "hi": "ESI के तहत बीमित कामगारों और उनके परिवार के सदस्यों के लिए है, और रिटायर या स्थायी रूप से विकलांग बीमित कामगारों और उनके पति या पत्नी के लिए भी।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Care is at the ESI dispensary, hospital or recognised centre the worker is attached to. Retired and disabled insured workers pay ₹600 a year.",
+      "te": "కార్మికుడిని ఏ ESI డిస్పెన్సరీ, ఆసుపత్రి లేదా గుర్తింపు ఉన్న కేంద్రానికి జత చేశారో అక్కడే వైద్యం. రిటైర్ అయిన బీమా కార్మికులు, వైకల్యం ఉన్న బీమా కార్మికులు ఏడాదికి ₹600 కట్టాలి.",
+      "hi": "इलाज उसी ESI डिस्पेंसरी, अस्पताल या मान्यता प्राप्त केंद्र में होता है जिससे कामगार जुड़ा है। रिटायर हो चुके बीमा वाले कामगार, और विकलांग बीमा वाले कामगार, साल में ₹600 देते हैं।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://esic.gov.in/"
+    },
+    "source": {
+      "name": "ESIC: Information on benefits",
+      "url": "https://esic.gov.in/information-benefits",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-organ-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "National Organ and Tissue Transplant Organisation (NOTTO)",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "transplant"
+    ],
+    "service_tags": [
+      "organ donation",
+      "transplant",
+      "toll-free helpline",
+      "organ pledge",
+      "NOTTO",
+      "tissue donation"
+    ],
+    "title": {
+      "en": "Organ donation and transplant helpline (NOTTO)",
+      "te": "అవయవ దానం, మార్పిడి హెల్ప్‌లైన్ (NOTTO)",
+      "hi": "अंगदान और ट्रांसप्लांट हेल्पलाइन (NOTTO)"
+    },
+    "summary": {
+      "en": "NOTTO runs a toll-free line with information on organ donation, open round the clock. Pledges to donate organs are made on a separate portal.",
+      "te": "అవయవ దానం గురించి సమాచారం ఇచ్చే టోల్ ఫ్రీ లైన్‌ను NOTTO నడుపుతోంది, ఇది 24 గంటలూ పనిచేస్తుంది. అవయవ దానం ప్రతిజ్ఞ (ప్లెడ్జ్) వేరే పోర్టల్‌లో చేస్తారు.",
+      "hi": "NOTTO अंगदान की जानकारी के लिए टोल-फ्री लाइन चलाता है, जो चौबीसों घंटे खुली रहती है। अंगदान का संकल्प (प्लेज) अलग पोर्टल पर किया जाता है।"
+    },
+    "gives": {
+      "en": "Toll-free 1800-11-4770",
+      "te": "టోల్ ఫ్రీ 1800-11-4770",
+      "hi": "टोल-फ्री 1800-11-4770"
+    },
+    "who": {
+      "en": "Meant for anyone looking for information on organ donation and transplant.",
+      "te": "అవయవ దానం, మార్పిడి గురించి సమాచారం కావాలనుకునే ఎవరి కోసమైనా.",
+      "hi": "अंगदान और ट्रांसप्लांट की जानकारी चाहने वाले किसी के भी लिए है।"
+    },
+    "steps": {
+      "en": [
+        "Call 1800-11-4770 for information",
+        "Register an organ pledge on notto.abdm.gov.in"
+      ],
+      "te": [
+        "సమాచారం కోసం 1800-11-4770 కి ఫోన్ చేయండి",
+        "notto.abdm.gov.in లో అవయవ దానం ప్రతిజ్ఞ నమోదు చేయండి"
+      ],
+      "hi": [
+        "जानकारी के लिए 1800-11-4770 पर फ़ोन करें",
+        "notto.abdm.gov.in पर अंगदान का संकल्प दर्ज करें"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The helpline gives information. Pledges are registered on notto.abdm.gov.in.",
+      "te": "హెల్ప్‌లైన్ సమాచారం ఇస్తుంది. ప్రతిజ్ఞలు notto.abdm.gov.in లో నమోదు చేస్తారు.",
+      "hi": "हेल्पलाइन जानकारी देती है। संकल्प notto.abdm.gov.in पर दर्ज होते हैं।"
+    },
+    "contact": {
+      "phone": "1800-11-4770",
+      "url": "https://notto.mohfw.gov.in/"
+    },
+    "source": {
+      "name": "DGHS: National Organ and Tissue Transplant Organisation",
+      "url": "https://dghs.mohfw.gov.in/notto.php",
+      "published": "2024-11-05",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-pmnrf"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "in-rare-diseases",
+    "stop": "pay",
+    "record_type": "scheme",
+    "scheme_name": "National Policy for Rare Diseases, 2021 (NPRD)",
+    "state": "IN",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "child"
+    ],
+    "service_tags": [
+      "rare diseases",
+      "financial help",
+      "Centres of Excellence",
+      "tertiary hospitals",
+      "children"
+    ],
+    "title": {
+      "en": "Money for rare disease treatment (National Policy, 2021)",
+      "te": "అరుదైన జబ్బుల చికిత్సకు డబ్బు సహాయం (జాతీయ విధానం, 2021)",
+      "hi": "दुर्लभ बीमारी के इलाज के लिए पैसों की मदद (राष्ट्रीय नीति, 2021)"
+    },
+    "summary": {
+      "en": "Under the National Policy for Rare Diseases, the government gives money for treatment of identified rare diseases at Centres of Excellence. These are premier tertiary hospitals across the country.",
+      "te": "అరుదైన జబ్బుల జాతీయ విధానం కింద, గుర్తించిన అరుదైన జబ్బుల చికిత్సకు సెంటర్స్ ఆఫ్ ఎక్సలెన్స్‌లో ప్రభుత్వం డబ్బు ఇస్తుంది. ఇవి దేశమంతటా ఉన్న పెద్ద (టెర్షియరీ) ఆసుపత్రులు.",
+      "hi": "दुर्लभ रोगों की राष्ट्रीय नीति के तहत सरकार पहचानी गई दुर्लभ बीमारियों के इलाज के लिए सेंटर ऑफ़ एक्सीलेंस में पैसा देती है। ये देश भर के बड़े (टर्शियरी) अस्पताल हैं।"
+    },
+    "gives": {
+      "en": "Up to ₹50 lakh per patient",
+      "te": "ఒక్కో రోగికి ₹50 లక్షల వరకు",
+      "hi": "हर मरीज़ के लिए ₹50 लाख तक"
+    },
+    "who": {
+      "en": "Meant for patients with rare diseases identified under the policy.",
+      "te": "ఈ విధానంలో గుర్తించిన అరుదైన జబ్బులు ఉన్న రోగుల కోసం.",
+      "hi": "नीति में पहचानी गई दुर्लभ बीमारियों वाले मरीज़ों के लिए है।"
+    },
+    "steps": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "carry": {
+      "en": [],
+      "te": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Treatment is through the Centres of Excellence only. There were 15 of these in May 2026.",
+      "te": "చికిత్స సెంటర్స్ ఆఫ్ ఎక్సలెన్స్ ద్వారా మాత్రమే. మే 2026 నాటికి ఇలాంటి కేంద్రాలు 15 ఉన్నాయి.",
+      "hi": "इलाज सिर्फ़ सेंटर ऑफ़ एक्सीलेंस के ज़रिए होता है। मई 2026 में ऐसे 15 केंद्र थे।"
+    },
+    "contact": {
+      "phone": null,
+      "url": null
+    },
+    "source": {
+      "name": "PIB: National Conference on Rare Diseases, 5 May 2026 (Ministry of Health and Family Welfare)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2257977",
+      "published": "2026-05-05",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-ran"
+    ],
+    "translation_status": {
+      "te": "agent_reviewed",
+      "hi": "agent_reviewed"
+    }
+  }
+]

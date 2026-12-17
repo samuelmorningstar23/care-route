@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+te-1,"నాన్నని వారానికి మూడు రోజులు డయాలసిస్‌కి తీసుకెళ్ళాలి, డబ్బులు అయిపోతున్నాయి, ఏదైనా సాయం ఉందా?",te,telugu,in-pmndp,in_scope,IN,"written 20:18 IST, before running"
+te-2,"వచ్చే నెల కాన్పు ఉంది, ఆసుపత్రి బిల్లు, మందులు, రాత్రి పూట బండి గురించి భయంగా ఉంది",te,telugu,in-jssk;in-jsy;in-pmsma;in-pmmvy,in_scope,IN,"written 20:18 IST, before running"
+te-3,"అమ్మకి 72 ఏళ్ళు, ఆపరేషన్ చేయాలంటున్నారు, పెద్దవాళ్ళకి హెల్త్ కార్డు ఏమైనా ఉందా?",te,telugu,in-pmjay-70plus;in-pmjay,in_scope,IN,"written 20:18 IST, before running"
+te-4,"తమ్ముడికి టీబీ అని తేలింది, మందులు ఎక్కడ ఇస్తారు, తిండికి డబ్బు ఏమైనా ఇస్తారా?",te,telugu,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in_scope,IN,"written 20:18 IST, before running"
+te-5,"తాతయ్య కళ్ళు తెల్లగా మసకబారాయి, ఏమీ కనిపించడం లేదు, డబ్బు లేకుండా ఆపరేషన్ ఎక్కడ చేస్తారు?",te,telugu,in-cataract,in_scope,IN,"written 20:18 IST, before running"
+te-6,"వరదలో పంట పోయింది, పంట బీమా డబ్బు ఎలా వస్తుంది?",te,telugu,,out_of_scope,IN,"written 20:18 IST, before running"

@@ -1,0 +1,733 @@
+[
+  {
+    "id": "up-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Ayushman Bharat PM-JAY and Mukhya Mantri Jan Arogya Abhiyan",
+    "state": "UP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "empanelled hospital",
+      "Ayushman card",
+      "SACHIS",
+      "PM-JAY",
+      "MMJAA",
+      "free hospital care"
+    ],
+    "title": {
+      "en": "Free hospital care up to ₹5 lakh: Ayushman Bharat UP",
+      "hi": "₹5 लाख तक मुफ़्त अस्पताल इलाज: आयुष्मान भारत यूपी"
+    },
+    "summary": {
+      "en": "Ayushman Bharat PM-JAY pays empanelled hospitals in Uttar Pradesh for hospital treatment, including major surgery. The state's own Mukhya Mantri Jan Arogya Abhiyan offers the same cover for left-out families that meet similar SECC 2011 rules.",
+      "hi": "आयुष्मान भारत पीएम-जेएवाई उत्तर प्रदेश के सूचीबद्ध अस्पतालों में भर्ती इलाज का खर्च देती है, बड़े ऑपरेशन का भी। पीएम-जेएवाई से छूटे जो परिवार 2011 एसईसीसी के मिलते-जुलते नियमों में आते हैं, उनके लिए राज्य का अपना मुख्यमंत्री जन आरोग्य अभियान यही कवर देता है।"
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a year per family",
+      "hi": "प्रति परिवार हर साल ₹5 लाख तक"
+    },
+    "who": {
+      "en": "Meant for families on the 2011 SECC census list and families once covered by RSBY. Left-out families that meet similar rules are meant for the state's Mukhya Mantri Jan Arogya Abhiyan.",
+      "hi": "2011 की एसईसीसी जनगणना सूची वाले परिवारों और पहले आरएसबीवाई में रहे परिवारों के लिए। ऐसे ही नियमों वाले छूटे हुए परिवारों के लिए राज्य का मुख्यमंत्री जन आरोग्य अभियान है।"
+    },
+    "steps": {
+      "en": [
+        "Look up an empanelled hospital through the SACHIS website.",
+        "Call the toll-free number 1800 1800 4444 with questions."
+      ],
+      "hi": [
+        "SACHIS की वेबसाइट से सूचीबद्ध अस्पताल देखें।",
+        "सवाल हों तो टोल-फ़्री नंबर 1800 1800 4444 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Treatment is cashless only at empanelled hospitals. Check that the hospital is on the list before you go.",
+      "hi": "कैशलेस इलाज सिर्फ़ सूचीबद्ध अस्पतालों में मिलता है। जाने से पहले देख लें कि अस्पताल सूची में है।"
+    },
+    "contact": {
+      "phone": "1800 1800 4444",
+      "url": "https://www.sachis.in/"
+    },
+    "source": {
+      "name": "SACHIS, State Health Agency, Government of Uttar Pradesh: About PM-JAY",
+      "url": "https://www.sachis.in/about-pmjay.aspx",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "up-helpline",
+      "up-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "up-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Ayushman Bharat PM-JAY and Mukhya Mantri Jan Arogya Abhiyan",
+    "state": "UP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "toll free",
+      "helpline",
+      "call centre",
+      "SACHIS",
+      "Ayushman card",
+      "1800 1800 4444"
+    ],
+    "title": {
+      "en": "Ayushman Bharat UP toll-free line: 1800 1800 4444",
+      "hi": "आयुष्मान भारत यूपी टोल-फ़्री नंबर: 1800 1800 4444"
+    },
+    "summary": {
+      "en": "Toll-free call centre of SACHIS, the Uttar Pradesh agency that runs Ayushman Bharat PM-JAY and Mukhya Mantri Jan Arogya Abhiyan.",
+      "hi": "यह SACHIS का टोल-फ़्री कॉल सेंटर है। SACHIS उत्तर प्रदेश में आयुष्मान भारत पीएम-जेएवाई और मुख्यमंत्री जन आरोग्य अभियान चलाती है।"
+    },
+    "gives": {
+      "en": "Call 1800 1800 4444",
+      "hi": "1800 1800 4444 पर फ़ोन करें"
+    },
+    "who": {
+      "en": "Meant for patients and families with questions about Ayushman Bharat in Uttar Pradesh.",
+      "hi": "उत्तर प्रदेश में आयुष्मान भारत के बारे में सवाल पूछने वाले मरीज़ों और परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Call the toll-free number 1800 1800 4444."
+      ],
+      "hi": [
+        "टोल-फ़्री नंबर 1800 1800 4444 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The contact page lists working hours as Monday to Friday, 9:30 AM to 6 PM. It does not say if the call centre keeps the same hours.",
+      "hi": "संपर्क पेज पर काम का समय सोमवार से शुक्रवार, सुबह 9:30 से शाम 6 बजे तक लिखा है। यह नहीं लिखा कि कॉल सेंटर भी इसी समय चलता है या नहीं।"
+    },
+    "contact": {
+      "phone": "1800 1800 4444",
+      "url": "https://www.sachis.in/contact-us.aspx"
+    },
+    "source": {
+      "name": "SACHIS, State Health Agency, Government of Uttar Pradesh: Contact us",
+      "url": "https://www.sachis.in/contact-us.aspx",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "up-cover",
+      "up-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "up-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Ayushman Bharat PM-JAY and Mukhya Mantri Jan Arogya Abhiyan",
+    "state": "UP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospital",
+      "hospital search",
+      "PM-JAY",
+      "district",
+      "speciality"
+    ],
+    "title": {
+      "en": "Find an Ayushman hospital in Uttar Pradesh",
+      "hi": "उत्तर प्रदेश में आयुष्मान अस्पताल खोजें"
+    },
+    "summary": {
+      "en": "The SACHIS website links to the national PM-JAY hospital search. Pick the state, district and speciality to see empanelled hospitals.",
+      "hi": "SACHIS की वेबसाइट राष्ट्रीय पीएम-जेएवाई अस्पताल खोज से जुड़ी है। राज्य, ज़िला और इलाज का विभाग चुनकर सूचीबद्ध अस्पताल देखें।"
+    },
+    "gives": {
+      "en": "Empanelled hospital search",
+      "hi": "सूचीबद्ध अस्पतालों की खोज"
+    },
+    "who": {
+      "en": "Meant for families looking for a hospital in the Ayushman Bharat network.",
+      "hi": "आयुष्मान भारत नेटवर्क में अस्पताल ढूँढ रहे परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Open the hospital search and choose Uttar Pradesh.",
+        "Pick your district and the speciality you need."
+      ],
+      "hi": [
+        "अस्पताल खोज खोलें और उत्तर प्रदेश चुनें।",
+        "अपना ज़िला और ज़रूरी इलाज का विभाग चुनें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The same search also has a list of suspended hospitals. Check it before you go.",
+      "hi": "इसी खोज में निलंबित अस्पतालों की सूची भी है। जाने से पहले देख लें।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://hospitals.pmjay.gov.in/Search/empnlWorkFlow.htm?actionFlag=ViewRegisteredHosptlsNew"
+    },
+    "source": {
+      "name": "National Health Authority: PM-JAY empanelled hospital search (linked from SACHIS)",
+      "url": "https://hospitals.pmjay.gov.in/Search/empnlWorkFlow.htm?actionFlag=ViewRegisteredHosptlsNew",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "up-cover",
+      "up-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "br-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Ayushman Bharat PM-JAY (Bihar)",
+    "state": "BR",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "child",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "empanelled hospital",
+      "Ayushman card",
+      "BSSS",
+      "PM-JAY",
+      "day care",
+      "newborn care"
+    ],
+    "title": {
+      "en": "Free hospital care up to ₹5 lakh: Ayushman Bharat Bihar",
+      "hi": "₹5 लाख तक मुफ़्त अस्पताल इलाज: आयुष्मान भारत बिहार"
+    },
+    "summary": {
+      "en": "Ayushman Bharat PM-JAY, run in Bihar by the Bihar Swasthya Suraksha Samiti, pays for hospital stays and day care treatment at public and empanelled private hospitals. The state page lists newborn care as included.",
+      "hi": "बिहार में आयुष्मान भारत पीएम-जेएवाई बिहार स्वास्थ्य सुरक्षा समिति चलाती है। यह सरकारी और सूचीबद्ध निजी अस्पतालों में भर्ती और डे-केयर इलाज का खर्च देती है। राज्य के पेज पर नवजात शिशु की देखभाल शामिल बताई गई है।"
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a year per family",
+      "hi": "प्रति परिवार हर साल ₹5 लाख तक"
+    },
+    "who": {
+      "en": "Meant for poor and vulnerable families named on the 2011 SECC census list.",
+      "hi": "2011 की एसईसीसी जनगणना सूची में दर्ज गरीब और कमज़ोर परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Go to a public or empanelled private hospital.",
+        "Call the state toll-free number 104 with questions."
+      ],
+      "hi": [
+        "किसी सरकारी या सूचीबद्ध निजी अस्पताल में जाएँ।",
+        "सवाल हों तो राज्य के टोल-फ़्री नंबर 104 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The state page, last updated in August 2020, lists out-patient care and organ transplants as not covered. Ask the hospital desk about current rules.",
+      "hi": "राज्य का पेज अगस्त 2020 में अपडेट हुआ था। उसके मुताबिक ओपीडी इलाज और अंग प्रत्यारोपण शामिल नहीं हैं। अभी के नियम अस्पताल डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": "https://biswass.bihar.gov.in/"
+    },
+    "source": {
+      "name": "Bihar Swasthya Suraksha Samiti, Government of Bihar: About Ayushman Bharat",
+      "url": "https://biswass.bihar.gov.in/pages/about.aspx",
+      "published": "2020-08-10",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "br-helpline",
+      "br-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "br-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Ayushman Bharat PM-JAY (Bihar)",
+    "state": "BR",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "toll free",
+      "helpline",
+      "104",
+      "14555",
+      "BSSS"
+    ],
+    "title": {
+      "en": "Ayushman Bharat Bihar toll-free numbers: 104 and 14555",
+      "hi": "आयुष्मान भारत बिहार टोल-फ़्री नंबर: 104 और 14555"
+    },
+    "summary": {
+      "en": "The Bihar Swasthya Suraksha Samiti lists 104 as the state toll-free number and 14555 as the national toll-free number for Ayushman Bharat.",
+      "hi": "बिहार स्वास्थ्य सुरक्षा समिति आयुष्मान भारत के लिए 104 को राज्य का टोल-फ़्री नंबर और 14555 को राष्ट्रीय टोल-फ़्री नंबर बताती है।"
+    },
+    "gives": {
+      "en": "Call 104 or 14555",
+      "hi": "104 या 14555 पर फ़ोन करें"
+    },
+    "who": {
+      "en": "Meant for patients and families with questions about Ayushman Bharat in Bihar.",
+      "hi": "बिहार में आयुष्मान भारत के बारे में सवाल पूछने वाले मरीज़ों और परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Call the state toll-free number 104.",
+        "Or call the national toll-free number 14555."
+      ],
+      "hi": [
+        "राज्य के टोल-फ़्री नंबर 104 पर फ़ोन करें।",
+        "या राष्ट्रीय टोल-फ़्री नंबर 14555 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The contact page was last updated in August 2020 and does not give call hours.",
+      "hi": "संपर्क पेज अगस्त 2020 में अपडेट हुआ था और उस पर फ़ोन करने का समय नहीं दिया गया है।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": "https://biswass.bihar.gov.in/pages/Contact.aspx"
+    },
+    "source": {
+      "name": "Bihar Swasthya Suraksha Samiti, Government of Bihar: Contact us",
+      "url": "https://biswass.bihar.gov.in/pages/Contact.aspx",
+      "published": "2020-08-10",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "br-cover",
+      "br-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "br-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Ayushman Bharat PM-JAY (Bihar)",
+    "state": "BR",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospital",
+      "hospital search",
+      "PM-JAY",
+      "district",
+      "speciality"
+    ],
+    "title": {
+      "en": "Find an Ayushman hospital in Bihar",
+      "hi": "बिहार में आयुष्मान अस्पताल खोजें"
+    },
+    "summary": {
+      "en": "The national PM-JAY hospital search lists empanelled hospitals. Pick Bihar, your district and the speciality you need.",
+      "hi": "राष्ट्रीय पीएम-जेएवाई अस्पताल खोज में सूचीबद्ध अस्पताल मिलते हैं। बिहार, अपना ज़िला और ज़रूरी इलाज का विभाग चुनें।"
+    },
+    "gives": {
+      "en": "Empanelled hospital search",
+      "hi": "सूचीबद्ध अस्पतालों की खोज"
+    },
+    "who": {
+      "en": "Meant for families looking for a hospital in the Ayushman Bharat network.",
+      "hi": "आयुष्मान भारत नेटवर्क में अस्पताल ढूँढ रहे परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Open the hospital search and choose Bihar.",
+        "Pick your district and the speciality you need."
+      ],
+      "hi": [
+        "अस्पताल खोज खोलें और बिहार चुनें।",
+        "अपना ज़िला और ज़रूरी इलाज का विभाग चुनें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Ask the hospital desk if the treatment you need is in its Ayushman list before you are admitted.",
+      "hi": "भर्ती होने से पहले अस्पताल डेस्क पर पूछ लें कि आपका इलाज उसकी आयुष्मान सूची में है या नहीं।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://hospitals.pmjay.gov.in/Search/empnlWorkFlow.htm?actionFlag=ViewRegisteredHosptlsNew"
+    },
+    "source": {
+      "name": "National Health Authority: PM-JAY empanelled hospital search",
+      "url": "https://hospitals.pmjay.gov.in/Search/empnlWorkFlow.htm?actionFlag=ViewRegisteredHosptlsNew",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "br-cover",
+      "br-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "jh-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Ayushman Bharat PM-JAY (Jharkhand)",
+    "state": "JH",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospital",
+      "hospital search",
+      "PM-JAY",
+      "district",
+      "speciality"
+    ],
+    "title": {
+      "en": "Find an Ayushman hospital in Jharkhand",
+      "hi": "झारखंड में आयुष्मान अस्पताल खोजें"
+    },
+    "summary": {
+      "en": "The national PM-JAY hospital search lists empanelled hospitals. Pick Jharkhand, your district and the speciality you need.",
+      "hi": "राष्ट्रीय पीएम-जेएवाई अस्पताल खोज में सूचीबद्ध अस्पताल मिलते हैं। झारखंड, अपना ज़िला और ज़रूरी इलाज का विभाग चुनें।"
+    },
+    "gives": {
+      "en": "Empanelled hospital search",
+      "hi": "सूचीबद्ध अस्पतालों की खोज"
+    },
+    "who": {
+      "en": "Meant for families looking for a hospital in the Ayushman Bharat network.",
+      "hi": "आयुष्मान भारत नेटवर्क में अस्पताल ढूँढ रहे परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Open the hospital search and choose Jharkhand.",
+        "Pick your district and the speciality you need."
+      ],
+      "hi": [
+        "अस्पताल खोज खोलें और झारखंड चुनें।",
+        "अपना ज़िला और ज़रूरी इलाज का विभाग चुनें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Ask the hospital desk if the treatment you need is in its Ayushman list before you are admitted.",
+      "hi": "भर्ती होने से पहले अस्पताल डेस्क पर पूछ लें कि आपका इलाज उसकी आयुष्मान सूची में है या नहीं।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://hospitals.pmjay.gov.in/Search/empnlWorkFlow.htm?actionFlag=ViewRegisteredHosptlsNew"
+    },
+    "source": {
+      "name": "National Health Authority: PM-JAY empanelled hospital search",
+      "url": "https://hospitals.pmjay.gov.in/Search/empnlWorkFlow.htm?actionFlag=ViewRegisteredHosptlsNew",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "uk-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Ayushman Bharat PM-JAY and Atal Ayushman Uttarakhand Yojana",
+    "state": "UK",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "empanelled hospital",
+      "Ayushman card",
+      "State Health Authority",
+      "PM-JAY",
+      "AAUY",
+      "free hospital care"
+    ],
+    "title": {
+      "en": "Free hospital care up to ₹5 lakh: Atal Ayushman Uttarakhand",
+      "hi": "₹5 लाख तक मुफ़्त अस्पताल इलाज: अटल आयुष्मान उत्तराखंड"
+    },
+    "summary": {
+      "en": "Uttarakhand runs Ayushman Bharat PM-JAY and its own Atal Ayushman Uttarakhand Yojana together. Both give cashless hospital treatment, with no limit on family size, age or gender.",
+      "hi": "उत्तराखंड में आयुष्मान भारत पीएम-जेएवाई और राज्य की अपनी अटल आयुष्मान उत्तराखंड योजना साथ चलती हैं। दोनों में अस्पताल में भर्ती होने पर कैशलेस इलाज मिलता है। परिवार के आकार, उम्र या लिंग पर कोई रोक नहीं है।"
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a year per family",
+      "hi": "प्रति परिवार हर साल ₹5 लाख तक"
+    },
+    "who": {
+      "en": "Meant for families in Uttarakhand. PM-JAY is for families on the 2011 SECC list, and Atal Ayushman Uttarakhand Yojana extends the same cover to the rest of the state's people.",
+      "hi": "उत्तराखंड के परिवारों के लिए। पीएम-जेएवाई 2011 की एसईसीसी सूची वाले परिवारों के लिए है, और अटल आयुष्मान उत्तराखंड योजना यही कवर राज्य के बाकी लोगों तक पहुँचाती है।"
+    },
+    "steps": {
+      "en": [
+        "Go to a public or empanelled private hospital anywhere in India.",
+        "Show your Ayushman card and a government ID at the hospital.",
+        "Call 155368 with questions."
+      ],
+      "hi": [
+        "देश में कहीं भी किसी सरकारी या सूचीबद्ध निजी अस्पताल में जाएँ।",
+        "अस्पताल में अपना आयुष्मान कार्ड और कोई सरकारी पहचान पत्र दिखाएँ।",
+        "सवाल हों तो 155368 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [
+        "Ayushman card",
+        "Government ID such as Aadhaar card, PAN card or voter ID"
+      ],
+      "hi": [
+        "आयुष्मान कार्ड",
+        "कोई सरकारी पहचान पत्र, जैसे आधार कार्ड, पैन कार्ड या वोटर आईडी"
+      ]
+    },
+    "caveat": {
+      "en": "The State Health Authority's scheme page says organ transplants are not covered under PM-JAY or Atal Ayushman. Ask the hospital desk to confirm.",
+      "hi": "स्टेट हेल्थ अथॉरिटी के योजना पेज के मुताबिक पीएम-जेएवाई और अटल आयुष्मान में अंग प्रत्यारोपण शामिल नहीं है। अस्पताल डेस्क पर पक्का कर लें।"
+    },
+    "contact": {
+      "phone": "155368",
+      "url": "https://sha.uk.gov.in/"
+    },
+    "source": {
+      "name": "State Health Authority, Government of Uttarakhand",
+      "url": "https://sha.uk.gov.in/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "uk-helpline",
+      "uk-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "uk-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Ayushman Bharat PM-JAY and Atal Ayushman Uttarakhand Yojana",
+    "state": "UK",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "helpline",
+      "155368",
+      "State Health Authority",
+      "Atal Ayushman"
+    ],
+    "title": {
+      "en": "Uttarakhand State Health Authority phone line: 155368",
+      "hi": "उत्तराखंड स्टेट हेल्थ अथॉरिटी फ़ोन नंबर: 155368"
+    },
+    "summary": {
+      "en": "The State Health Authority, which runs Ayushman Bharat and Atal Ayushman Uttarakhand Yojana, shows 155368 as its phone number at the top of its website.",
+      "hi": "स्टेट हेल्थ अथॉरिटी उत्तराखंड में आयुष्मान भारत और अटल आयुष्मान उत्तराखंड योजना चलाती है। उसकी वेबसाइट में सबसे ऊपर फ़ोन नंबर 155368 दिया गया है।"
+    },
+    "gives": {
+      "en": "Call 155368",
+      "hi": "155368 पर फ़ोन करें"
+    },
+    "who": {
+      "en": "Meant for patients and families with questions about Ayushman Bharat or Atal Ayushman in Uttarakhand.",
+      "hi": "उत्तराखंड में आयुष्मान भारत या अटल आयुष्मान के बारे में सवाल पूछने वाले मरीज़ों और परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Call 155368."
+      ],
+      "hi": [
+        "155368 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "The website does not say the call hours or whether the call is free.",
+      "hi": "वेबसाइट पर यह नहीं लिखा कि फ़ोन किस समय करें या कॉल मुफ़्त है या नहीं।"
+    },
+    "contact": {
+      "phone": "155368",
+      "url": "https://sha.uk.gov.in/"
+    },
+    "source": {
+      "name": "State Health Authority, Government of Uttarakhand",
+      "url": "https://sha.uk.gov.in/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "uk-cover",
+      "uk-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "uk-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Ayushman Bharat PM-JAY and Atal Ayushman Uttarakhand Yojana",
+    "state": "UK",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospital",
+      "hospital list",
+      "district",
+      "speciality",
+      "State Health Authority"
+    ],
+    "title": {
+      "en": "List of Ayushman hospitals in Uttarakhand, by district",
+      "hi": "उत्तराखंड के आयुष्मान अस्पतालों की ज़िलेवार सूची"
+    },
+    "summary": {
+      "en": "The State Health Authority's list of empanelled hospitals in Uttarakhand. Pick a district to see each hospital's type, contact, address and specialties.",
+      "hi": "यह स्टेट हेल्थ अथॉरिटी की उत्तराखंड के सूचीबद्ध अस्पतालों की सूची है। ज़िला चुनें, फिर हर अस्पताल का प्रकार, संपर्क, पता और इलाज के विभाग देखें।"
+    },
+    "gives": {
+      "en": "Empanelled hospital list",
+      "hi": "सूचीबद्ध अस्पतालों की सूची"
+    },
+    "who": {
+      "en": "Meant for families looking for a hospital in the Ayushman Bharat or Atal Ayushman network.",
+      "hi": "आयुष्मान भारत या अटल आयुष्मान नेटवर्क में अस्पताल ढूँढ रहे परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Open the list and pick your district.",
+        "Check the hospital's specialties before you go."
+      ],
+      "hi": [
+        "सूची खोलें और अपना ज़िला चुनें।",
+        "जाने से पहले अस्पताल के इलाज के विभाग देख लें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "This list is for hospitals inside Uttarakhand. For hospitals in other states, the same website links to the national PM-JAY hospital search.",
+      "hi": "यह सूची उत्तराखंड के अंदर के अस्पतालों की है। दूसरे राज्यों के अस्पतालों के लिए इसी वेबसाइट पर राष्ट्रीय पीएम-जेएवाई अस्पताल खोज का लिंक है।"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://sha.uk.gov.in/CMS/GetHospitalList"
+    },
+    "source": {
+      "name": "State Health Authority, Government of Uttarakhand: Empanelled hospitals",
+      "url": "https://sha.uk.gov.in/CMS/GetHospitalList",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "uk-cover",
+      "uk-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  }
+]

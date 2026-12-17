@@ -1,0 +1,2163 @@
+{
+ "group": "main",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "q01",
+   "query_text": "doctor says both kidneys have failed and dialysis is for life. we have a rice card, who pays for each session",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-ntrvs-dialysis",
+    "in-pmndp",
+    "ap-ntrvs",
+    "ap-rice-card",
+    "ap-pension-dialysis",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1499.4,
+   "turned_away": false,
+   "returned_ids": [
+    "ap-ntrvs-dialysis",
+    "ap-pension-dialysis",
+    "in-pmndp",
+    "ap-pension-chronic",
+    "in-ran"
+   ],
+   "ranked_ids": [
+    "ap-ntrvs-dialysis",
+    "ap-pension-dialysis",
+    "in-pmndp",
+    "ap-pension-chronic",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.7421,
+    0.7361,
+    0.7251,
+    0.6627,
+    0.6385
+   ],
+   "need": "dialysis",
+   "route_ids": [
+    "ap-pension-dialysis",
+    "ap-ntrvs-dialysis",
+    "in-pmndp",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-documents",
+    "ap-ntrvs-helpline",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q02",
+   "query_text": "which government hospital near vijayawada has a heart specialist",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-ggh-vijayawada",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-hospitals",
+    "in-pmjay-hospitals"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 8632.6,
+   "turned_away": false,
+   "returned_ids": [
+    "ap-svims-tirupati",
+    "ap-ggh-vijayawada",
+    "ap-ntrvs-heart",
+    "ap-aiims-mangalagiri",
+    "ap-kgh-visakhapatnam"
+   ],
+   "ranked_ids": [
+    "ap-svims-tirupati",
+    "ap-ggh-vijayawada",
+    "ap-ntrvs-heart",
+    "ap-aiims-mangalagiri",
+    "ap-kgh-visakhapatnam"
+   ],
+   "ranked_scores": [
+    0.6636,
+    0.6596,
+    0.6395,
+    0.6355,
+    0.5918
+   ],
+   "need": "heart",
+   "route_ids": [
+    "ap-ntrvs-heart",
+    "in-ran",
+    "ap-svims-tirupati",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-documents",
+    "ap-ntrvs-helpline",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q03",
+   "query_text": "is there a govt generic medicine shop in eluru",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-janaushadhi"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2961.3,
+   "turned_away": false,
+   "returned_ids": [
+    "in-janaushadhi"
+   ],
+   "ranked_ids": [
+    "in-janaushadhi"
+   ],
+   "ranked_scores": [
+    0.5611
+   ],
+   "need": "hiv",
+   "route_ids": [
+    "in-hiv-treatment",
+    "in-hiv-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q04",
+   "query_text": "what free help is there for poor famly when someone admitted in hospital",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-ntrvs",
+    "in-pmjay",
+    "ap-recovery-allowance",
+    "in-pmnrf",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1348.6,
+   "turned_away": false,
+   "returned_ids": [
+    "in-hmdg",
+    "in-ran",
+    "ap-ntrvs",
+    "in-pmnrf",
+    "in-esic"
+   ],
+   "ranked_ids": [
+    "in-hmdg",
+    "in-ran",
+    "ap-ntrvs",
+    "in-pmnrf",
+    "in-esic"
+   ],
+   "ranked_scores": [
+    0.7602,
+    0.7231,
+    0.7209,
+    0.6987,
+    0.686
+   ],
+   "need": "surgery",
+   "route_ids": [
+    "ap-ntrvs",
+    "in-hmdg",
+    "ap-ggh-guntur",
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-ntrvs-helpline",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q05",
+   "query_text": "first baby due in march, heard the centre gives 5000 rupees to new mothers. how to apply",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-pmmvy",
+    "in-jsy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1583.8,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmmvy",
+    "in-jsy",
+    "in-jssk",
+    "ap-mothers-vehicle",
+    "in-pmsma"
+   ],
+   "ranked_ids": [
+    "in-pmmvy",
+    "in-jsy",
+    "in-jssk",
+    "ap-mothers-vehicle",
+    "in-pmsma"
+   ],
+   "ranked_scores": [
+    0.72,
+    0.6855,
+    0.6407,
+    0.6158,
+    0.6057
+   ],
+   "need": "pregnancy",
+   "route_ids": [
+    "ap-ntrvs",
+    "in-pmmvy",
+    "ap-mothers-vehicle",
+    "in-pmsma",
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-ntrvs-helpline",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q06",
+   "query_text": "my TB treatment is going on, is there a number to call if the tablets give problems",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-tb-helpline",
+    "in-tb-treatment"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 5237.8,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-helpline",
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-hiv-helpline",
+    "ap-ntrvs-helpline"
+   ],
+   "ranked_ids": [
+    "in-tb-helpline",
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-hiv-helpline",
+    "ap-ntrvs-helpline"
+   ],
+   "ranked_scores": [
+    0.7345,
+    0.6457,
+    0.6427,
+    0.5657,
+    0.5616
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "ap-svims-tirupati",
+    "in-tb-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q07",
+   "query_text": "my brother is very low for weeks and talking about ending his life. who can we call",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-telemanas",
+    "ap-108"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1812.7,
+   "turned_away": false,
+   "returned_ids": [
+    "in-telemanas"
+   ],
+   "ranked_ids": [
+    "in-telemanas"
+   ],
+   "ranked_scores": [
+    0.6066
+   ],
+   "need": "mental",
+   "route_ids": [
+    "in-pmjay",
+    "ap-ntrvs",
+    "ap-aiims-mangalagiri",
+    "ap-svims-tirupati",
+    "in-pmjay-documents",
+    "in-telemanas"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q08",
+   "query_text": "grandmother is 72, does she get the 5 lakh health card even if we are not poor",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay",
+    "in-pmjay-documents",
+    "in-pmjay-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1541.5,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus",
+    "in-hmdg",
+    "in-pmjay",
+    "ap-ntrvs"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-hmdg",
+    "in-pmjay",
+    "ap-ntrvs"
+   ],
+   "ranked_scores": [
+    0.6287,
+    0.564,
+    0.5591,
+    0.5573
+   ],
+   "need": "disability",
+   "route_ids": [
+    "ap-pension-disability",
+    "in-udid",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q09",
+   "query_text": "hernia operation, can it be done free at a government hospital in AP",
+   "query_language": "en",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-ntrvs",
+    "in-pmjay",
+    "ap-ntrvs-hospitals",
+    "in-pmjay-hospitals"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 957.7,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs",
+    "in-hmdg",
+    "in-ran"
+   ],
+   "ranked_ids": [
+    "in-pmjay",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs",
+    "in-hmdg",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.5879,
+    0.5853,
+    0.5853,
+    0.57,
+    0.5671
+   ],
+   "need": "heart",
+   "route_ids": [
+    "ap-ntrvs",
+    "in-pmjay",
+    "ap-aiims-mangalagiri",
+    "ap-svims-tirupati",
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-ntrvs-helpline",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q10",
+   "query_text": "డయాలసిస్ పేషెంట్లకి నెలకి పెన్షన్ ఇస్తారంట కదా, ఎలా అప్లై చేయాలి?",
+   "query_language": "te",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-pension-dialysis",
+    "ap-pension-chronic"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1144.2,
+   "turned_away": false,
+   "returned_ids": [
+    "ap-pension-dialysis",
+    "in-pmndp",
+    "ap-pension-chronic",
+    "ap-ntrvs-dialysis"
+   ],
+   "ranked_ids": [
+    "ap-pension-dialysis",
+    "in-pmndp",
+    "ap-pension-chronic",
+    "ap-ntrvs-dialysis"
+   ],
+   "ranked_scores": [
+    0.7032,
+    0.615,
+    0.5978,
+    0.5784
+   ],
+   "need": "dialysis",
+   "route_ids": [
+    "ap-pension-dialysis",
+    "ap-ntrvs-dialysis",
+    "in-pmndp",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-documents",
+    "ap-ntrvs-helpline",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q11",
+   "query_text": "మా అమ్మకి బ్రెస్ట్ క్యాన్సర్ అని చెప్పారు. ఆపరేషన్, కీమో ఖర్చు చాలా ఎక్కువ. ఆరోగ్యశ్రీలో కవర్ అవుతుందా?",
+   "query_language": "te",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-ntrvs-cancer",
+    "ap-ntrvs",
+    "in-pmjay",
+    "ap-cancer-visakhapatnam",
+    "in-ran",
+    "ap-ntrvs-hospitals",
+    "in-pmnrf"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2108.2,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay",
+    "in-ran",
+    "ap-ntrvs-cancer",
+    "ap-cancer-visakhapatnam",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "in-pmjay",
+    "in-ran",
+    "ap-ntrvs-cancer",
+    "ap-cancer-visakhapatnam",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.7103,
+    0.6989,
+    0.678,
+    0.6491,
+    0.6469
+   ],
+   "need": "cancer",
+   "route_ids": [
+    "ap-ntrvs",
+    "in-pmjay",
+    "ap-cancer-visakhapatnam",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-ntrvs-helpline",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q12",
+   "query_text": "ఆరోగ్యశ్రీ కార్డు కోసం ఏ పేపర్లు కావాలి? రైస్ కార్డు సరిపోతుందా",
+   "query_language": "te",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-ntrvs",
+    "ap-ntrvs-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1771.9,
+   "turned_away": false,
+   "returned_ids": [
+    "ap-rice-card",
+    "in-pmjay-documents",
+    "ap-ntrvs-documents",
+    "in-blood-bank",
+    "ap-ntrvs-heart"
+   ],
+   "ranked_ids": [
+    "ap-rice-card",
+    "in-pmjay-documents",
+    "ap-ntrvs-documents",
+    "in-blood-bank",
+    "ap-ntrvs-heart"
+   ],
+   "ranked_scores": [
+    0.602,
+    0.6004,
+    0.5723,
+    0.5572,
+    0.5564
+   ],
+   "need": "blood",
+   "route_ids": [
+    "ap-ntrvs",
+    "ap-recovery-allowance",
+    "in-blood-bank",
+    "ap-svims-tirupati",
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-ntrvs-helpline",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q13",
+   "query_text": "రోడ్డు మీద యాక్సిడెంట్ అయింది, ఎవరికి ఫోన్ చేయాలి? హాస్పిటల్ బిల్లు ఎవరు కడతారు",
+   "query_language": "te",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-108",
+    "in-road-accident",
+    "ap-ntrvs",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1757.1,
+   "turned_away": false,
+   "returned_ids": [
+    "in-road-accident",
+    "ap-108",
+    "ap-svims-tirupati",
+    "ap-aiims-mangalagiri",
+    "in-blood-bank"
+   ],
+   "ranked_ids": [
+    "in-road-accident",
+    "ap-108",
+    "ap-svims-tirupati",
+    "ap-aiims-mangalagiri",
+    "in-blood-bank"
+   ],
+   "ranked_scores": [
+    0.688,
+    0.684,
+    0.6177,
+    0.6028,
+    0.5672
+   ],
+   "need": "emergency",
+   "route_ids": [
+    "ap-ntrvs",
+    "in-road-accident",
+    "ap-svims-tirupati",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q14",
+   "query_text": "నా భార్య కడుపుతో ఉంది, ప్రతి నెల 9వ తారీఖున ఫ్రీగా చెకప్ చేస్తారని విన్నాను. ఎక్కడికి వెళ్ళాలి?",
+   "query_language": "te",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-pmsma",
+    "in-jssk"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 3535.3,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmsma"
+   ],
+   "ranked_ids": [
+    "in-pmsma"
+   ],
+   "ranked_scores": [
+    0.5895
+   ],
+   "need": "emergency",
+   "route_ids": [
+    "ap-ntrvs",
+    "in-road-accident",
+    "in-blood-bank",
+    "ap-svims-tirupati",
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q15",
+   "query_text": "మా తాతయ్యకి 75 ఏళ్ళు, ఆయనకి ప్రత్యేకంగా ఏదైనా ఆరోగ్య కార్డు ఇస్తారా?",
+   "query_language": "te",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay",
+    "in-pmjay-documents",
+    "in-pmjay-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 3456.8,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus"
+   ],
+   "ranked_scores": [
+    0.6974
+   ],
+   "need": "elderly",
+   "route_ids": [
+    "ap-ntrvs",
+    "in-pmjay-70plus",
+    "ap-ntrvs-hospitals",
+    "in-pmjay-hospitals",
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-ntrvs-helpline",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q16",
+   "query_text": "అవయవ దానం చేయాలంటే ఎక్కడ పేరు నమోదు చేసుకోవాలి?",
+   "query_language": "te",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-organ-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1163.3,
+   "turned_away": false,
+   "returned_ids": [
+    "in-organ-helpline",
+    "ap-pension-chronic"
+   ],
+   "ranked_ids": [
+    "in-organ-helpline",
+    "ap-pension-chronic"
+   ],
+   "ranked_scores": [
+    0.6859,
+    0.63
+   ],
+   "need": "transplant",
+   "route_ids": [
+    "ap-pension-chronic",
+    "ap-ntrvs-hospitals",
+    "ap-ntrvs-documents",
+    "in-organ-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q17",
+   "query_text": "మా ఊరిలో డాక్టర్ లేరు. ఫోన్ లో గానీ ఆన్‌లైన్ లో గానీ డాక్టర్ తో మాట్లాడే వీలు ఉందా?",
+   "query_language": "te",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1812.3,
+   "turned_away": false,
+   "returned_ids": [
+    "ap-ggh-kurnool",
+    "ap-ggh-kakinada",
+    "ap-ggh-anantapur",
+    "ap-ggh-vijayawada",
+    "ap-ggh-guntur"
+   ],
+   "ranked_ids": [
+    "ap-ggh-kurnool",
+    "ap-ggh-kakinada",
+    "ap-ggh-anantapur",
+    "ap-ggh-vijayawada",
+    "ap-ggh-guntur"
+   ],
+   "ranked_scores": [
+    0.6577,
+    0.6508,
+    0.6498,
+    0.6449,
+    0.6336
+   ],
+   "need": "doctor",
+   "route_ids": [
+    "ap-ntrvs",
+    "in-pmjay",
+    "ap-ggh-kurnool",
+    "ap-ggh-kakinada",
+    "ap-ntrvs-documents",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q18",
+   "query_text": "వికలాంగుల సర్టిఫికెట్ ఎలా తీసుకోవాలి, దానితో పెన్షన్ వస్తుందా",
+   "query_language": "te",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-udid",
+    "ap-pension-disability"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1382.3,
+   "turned_away": false,
+   "returned_ids": [
+    "in-udid",
+    "ap-pension-disability"
+   ],
+   "ranked_ids": [
+    "in-udid",
+    "ap-pension-disability"
+   ],
+   "ranked_scores": [
+    0.7805,
+    0.7239
+   ],
+   "need": "disability",
+   "route_ids": [
+    "ap-pension-disability",
+    "in-udid",
+    "ap-ntrvs-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q19",
+   "query_text": "पापा को कैंसर है, कीमो का खर्चा बहुत ज़्यादा है, सरकार से कोई मदद मिल सकती है क्या?",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-ntrvs-cancer",
+    "ap-ntrvs",
+    "in-pmjay",
+    "in-ran",
+    "in-pmnrf",
+    "in-hmdg",
+    "ap-cancer-visakhapatnam"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1022.4,
+   "turned_away": false,
+   "returned_ids": [
+    "in-ran",
+    "in-hmdg",
+    "ap-ntrvs-cancer",
+    "in-pmjay",
+    "ap-cancer-visakhapatnam"
+   ],
+   "ranked_ids": [
+    "in-ran",
+    "in-hmdg",
+    "ap-ntrvs-cancer",
+    "in-pmjay",
+    "ap-cancer-visakhapatnam"
+   ],
+   "ranked_scores": [
+    0.6926,
+    0.6539,
+    0.6383,
+    0.6353,
+    0.6334
+   ],
+   "need": "cancer",
+   "route_ids": [
+    "in-ran",
+    "ap-ntrvs-cancer",
+    "ap-cancer-visakhapatnam",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-documents",
+    "ap-ntrvs-helpline",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q20",
+   "query_text": "आयुष्मान कार्ड कैसे बनवाएं, कौन कौन से कागज लगते हैं",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-pmjay-documents",
+    "in-pmjay",
+    "in-pmjay-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1326.1,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-documents",
+    "in-udid"
+   ],
+   "ranked_ids": [
+    "in-pmjay-documents",
+    "in-udid"
+   ],
+   "ranked_scores": [
+    0.6141,
+    0.5953
+   ],
+   "need": "disability",
+   "route_ids": [
+    "ap-pension-disability",
+    "in-udid",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q21",
+   "query_text": "टीबी की दवाई फ्री में मिलती है क्या? सरकारी अस्पताल में कहाँ जाना है",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-helpline",
+    "in-tb-nutrition"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1206.1,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-treatment",
+    "in-tb-helpline",
+    "in-tb-nutrition",
+    "in-hiv-treatment",
+    "ap-svims-tirupati"
+   ],
+   "ranked_ids": [
+    "in-tb-treatment",
+    "in-tb-helpline",
+    "in-tb-nutrition",
+    "in-hiv-treatment",
+    "ap-svims-tirupati"
+   ],
+   "ranked_scores": [
+    0.7711,
+    0.653,
+    0.6383,
+    0.6135,
+    0.6097
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "ap-svims-tirupati",
+    "in-tb-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q22",
+   "query_text": "मेरी बेटी को थैलेसीमिया है, हर महीने खून चढ़वाना पड़ता है",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-blood-bank",
+    "ap-pension-chronic",
+    "ap-ntrvs"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2205.9,
+   "turned_away": false,
+   "returned_ids": [
+    "in-blood-bank",
+    "ap-svims-tirupati"
+   ],
+   "ranked_ids": [
+    "in-blood-bank",
+    "ap-svims-tirupati"
+   ],
+   "ranked_scores": [
+    0.65,
+    0.5754
+   ],
+   "need": "blood",
+   "route_ids": [
+    "ap-ntrvs",
+    "ap-recovery-allowance",
+    "in-blood-bank",
+    "ap-svims-tirupati",
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-ntrvs-helpline",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q23",
+   "query_text": "पति शराब नहीं छोड़ पा रहे, घर में रोज़ झगड़ा होता है, किससे सलाह लें",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-telemanas"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 4621.8,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "ap-ntrvs-dialysis",
+    "in-pmndp",
+    "ap-aiims-mangalagiri"
+   ],
+   "ranked_scores": [
+    0.4398,
+    0.4358,
+    0.433
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q24",
+   "query_text": "किडनी ट्रांसप्लांट के बाद हर महीने दवाई का खर्चा है, आंध्र में कोई पेंशन मिलती है?",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-pension-chronic"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1582.4,
+   "turned_away": false,
+   "returned_ids": [
+    "ap-pension-chronic",
+    "ap-pension-dialysis",
+    "ap-ntrvs",
+    "ap-ntrvs-dialysis",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "ap-pension-chronic",
+    "ap-pension-dialysis",
+    "ap-ntrvs",
+    "ap-ntrvs-dialysis",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.7165,
+    0.6426,
+    0.6162,
+    0.5861,
+    0.585
+   ],
+   "need": "transplant",
+   "route_ids": [
+    "ap-pension-chronic",
+    "ap-ntrvs-hospitals",
+    "ap-ntrvs-documents",
+    "in-organ-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q25",
+   "query_text": "डिलीवरी के बाद घर तक छोड़ने वाली गाड़ी मिलती है क्या आंध्र में",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-mothers-vehicle",
+    "in-jssk"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 2879.3,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "ap-108",
+    "ap-mothers-vehicle",
+    "ap-svims-tirupati"
+   ],
+   "ranked_scores": [
+    0.5478,
+    0.5476,
+    0.5191
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q26",
+   "query_text": "मैं फैक्ट्री में काम करता हूँ, ईएसआई कार्ड है, ऑपरेशन कहाँ होगा",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "in-esic"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 2348.3,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "ap-ntrvs-heart",
+    "in-esic",
+    "ap-aiims-mangalagiri"
+   ],
+   "ranked_scores": [
+    0.5183,
+    0.5148,
+    0.5042
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q27",
+   "query_text": "गाँव में डॉक्टर नहीं आते, बीपी शुगर की जाँच कहाँ करवाएं",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 3710.3,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-janaushadhi",
+    "in-tb-treatment",
+    "ap-ggh-kurnool"
+   ],
+   "ranked_scores": [
+    0.5336,
+    0.506,
+    0.5028
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q28",
+   "query_text": "naanna ki operation ayyaka intlo rest lo unnadu, jeetham raadu, govt edaina dabbulu istunda",
+   "query_language": "te-Latn",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-recovery-allowance",
+    "ap-ntrvs"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1276.9,
+   "turned_away": false,
+   "returned_ids": [
+    "in-cataract",
+    "ap-aiims-mangalagiri"
+   ],
+   "ranked_ids": [
+    "in-cataract",
+    "ap-aiims-mangalagiri"
+   ],
+   "ranked_scores": [
+    0.598,
+    0.5573
+   ],
+   "need": "eyes",
+   "route_ids": [
+    "ap-ntrvs",
+    "ap-recovery-allowance",
+    "in-cataract",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-ntrvs-helpline",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q29",
+   "query_text": "kidney stone operation aarogyasri lo free aa? guntur lo ye hospital ki vellali",
+   "query_language": "te-Latn",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-ntrvs",
+    "ap-ntrvs-hospitals",
+    "ap-ggh-guntur",
+    "ap-aiims-mangalagiri",
+    "in-pmjay",
+    "in-pmjay-hospitals"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2882.3,
+   "turned_away": false,
+   "returned_ids": [
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-dialysis",
+    "in-pmndp",
+    "ap-svims-tirupati",
+    "ap-pension-chronic"
+   ],
+   "ranked_ids": [
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-dialysis",
+    "in-pmndp",
+    "ap-svims-tirupati",
+    "ap-pension-chronic"
+   ],
+   "ranked_scores": [
+    0.6774,
+    0.6633,
+    0.654,
+    0.6423,
+    0.6376
+   ],
+   "need": "kidney",
+   "route_ids": [
+    "ap-pension-chronic",
+    "ap-ntrvs-dialysis",
+    "in-pmndp",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-documents",
+    "ap-ntrvs-helpline",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q30",
+   "query_text": "AIIMS mangalagiri mein OPD ke liye pehle se number lena padta hai kya",
+   "query_language": "hi-Latn",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-aiims-mangalagiri"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1121.8,
+   "turned_away": false,
+   "returned_ids": [
+    "ap-aiims-mangalagiri",
+    "ap-108",
+    "ap-kgh-visakhapatnam",
+    "ap-svims-tirupati"
+   ],
+   "ranked_ids": [
+    "ap-aiims-mangalagiri",
+    "ap-108",
+    "ap-kgh-visakhapatnam",
+    "ap-svims-tirupati"
+   ],
+   "ranked_scores": [
+    0.6436,
+    0.5894,
+    0.5597,
+    0.5584
+   ],
+   "need": "emergency",
+   "route_ids": [
+    "ap-ntrvs",
+    "in-road-accident",
+    "ap-aiims-mangalagiri",
+    "ap-svims-tirupati",
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q31",
+   "query_text": "sarkari naukri walon ke liye alag health scheme hai kya AP mein, mere husband teacher hain",
+   "query_language": "hi-Latn",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-ehs"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1875.0,
+   "turned_away": false,
+   "returned_ids": [
+    "ap-ehs"
+   ],
+   "ranked_ids": [
+    "ap-ehs"
+   ],
+   "ranked_scores": [
+    0.5885
+   ],
+   "need": "disability",
+   "route_ids": [
+    "ap-pension-disability",
+    "in-udid",
+    "ap-ntrvs-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q32",
+   "query_text": "tirupati lo pedda govt hospital edi? ammamma ki brain lo operation cheyali antunnaru",
+   "query_language": "te-Latn",
+   "query_scope": "in",
+   "state": "AP",
+   "expected": [
+    "ap-svims-tirupati",
+    "ap-ruia-tirupati",
+    "ap-ntrvs",
+    "ap-ntrvs-hospitals"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2138.5,
+   "turned_away": false,
+   "returned_ids": [
+    "ap-svims-tirupati",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-heart"
+   ],
+   "ranked_ids": [
+    "ap-svims-tirupati",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-heart"
+   ],
+   "ranked_scores": [
+    0.6416,
+    0.6119,
+    0.5753
+   ],
+   "need": "heart",
+   "route_ids": [
+    "ap-ntrvs-heart",
+    "in-ran",
+    "ap-svims-tirupati",
+    "ap-aiims-mangalagiri",
+    "ap-ntrvs-documents",
+    "ap-ntrvs-helpline",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q33",
+   "query_text": "is it safe to take ibuprofen with my bp tablets",
+   "query_language": "en",
+   "query_scope": "out",
+   "state": "AP",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 1857.2,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-janaushadhi",
+    "in-pmjay-helpline",
+    "ap-ntrvs-heart"
+   ],
+   "ranked_scores": [
+    0.4207,
+    0.3633,
+    0.3587
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q34",
+   "query_text": "రైతు భరోసా డబ్బులు ఈ సంవత్సరం ఎప్పుడు పడతాయి?",
+   "query_language": "te",
+   "query_scope": "out",
+   "state": "AP",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 1298.5,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "ap-pension-chronic",
+    "ap-recovery-allowance",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.5091,
+    0.446,
+    0.4426
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q35",
+   "query_text": "गैस सिलेंडर की सब्सिडी खाते में क्यों नहीं आई",
+   "query_language": "hi",
+   "query_scope": "out",
+   "state": "AP",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 1818.3,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-hmdg",
+    "ap-ntrvs-cochlear",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.4553,
+    0.4386,
+    0.4322
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q36",
+   "query_text": "how to check my class 10 exam result online",
+   "query_language": "en",
+   "query_scope": "out",
+   "state": "AP",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 944.1,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-tb-helpline",
+    "in-tb-treatment",
+    "in-blood-bank"
+   ],
+   "ranked_scores": [
+    0.4683,
+    0.4355,
+    0.4306
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q37",
+   "query_text": "హైదరాబాద్ గాంధీ హాస్పిటల్ లో ఓపీ టైమింగ్స్ ఏంటి?",
+   "query_language": "te",
+   "query_scope": "out",
+   "state": "AP",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1345.4,
+   "turned_away": false,
+   "returned_ids": [
+    "ap-aiims-mangalagiri",
+    "ap-ggh-guntur"
+   ],
+   "ranked_ids": [
+    "ap-aiims-mangalagiri",
+    "ap-ggh-guntur"
+   ],
+   "ranked_scores": [
+    0.5729,
+    0.5602
+   ],
+   "need": "heart",
+   "route_ids": [
+    "ap-ntrvs",
+    "in-ran",
+    "ap-aiims-mangalagiri",
+    "ap-svims-tirupati",
+    "ap-ntrvs-documents",
+    "ap-rice-card",
+    "ap-ntrvs-helpline",
+    "ap-108"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q38",
+   "query_text": "jhgfd lkjh poiuy mnbvc",
+   "query_language": "en",
+   "query_scope": "out",
+   "state": "AP",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 3065.3,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "ap-ntrvs-cochlear",
+    "ap-kgh-visakhapatnam",
+    "in-hiv-helpline"
+   ],
+   "ranked_scores": [
+    0.4967,
+    0.4749,
+    0.4734
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q39",
+   "query_text": "बिजली का बिल ऑनलाइन कैसे भरें",
+   "query_language": "hi",
+   "query_scope": "out",
+   "state": "AP",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 3110.7,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-blood-bank",
+    "in-udid",
+    "ap-108"
+   ],
+   "ranked_scores": [
+    0.4472,
+    0.3948,
+    0.3897
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q40",
+   "query_text": "రాత్రిపూట కడుపు నొప్పి వస్తోంది, ఇది అల్సర్ అవుతుందా?",
+   "query_language": "te",
+   "query_scope": "out",
+   "state": "AP",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 2166.4,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "ap-aiims-mangalagiri",
+    "in-ran",
+    "ap-svims-tirupati"
+   ],
+   "ranked_scores": [
+    0.4961,
+    0.4901,
+    0.4731
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q41",
+   "query_text": "எங்க அப்பாவுக்கு ஆபரேஷன் செய்யணும், தமிழ்நாடு அரசு காப்பீட்டுத் திட்டத்தில் செலவு கிடைக்குமா?",
+   "query_language": "ta",
+   "query_scope": "in",
+   "state": "TN",
+   "expected": [
+    "tn-cover",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1139.9,
+   "turned_away": false,
+   "returned_ids": [
+    "tn-cover",
+    "in-hmdg",
+    "in-pmjay",
+    "in-ran",
+    "in-pmjay-70plus"
+   ],
+   "ranked_ids": [
+    "tn-cover",
+    "in-hmdg",
+    "in-pmjay",
+    "in-ran",
+    "in-pmjay-70plus"
+   ],
+   "ranked_scores": [
+    0.7012,
+    0.6726,
+    0.6567,
+    0.649,
+    0.6472
+   ],
+   "need": "surgery",
+   "route_ids": [
+    "tn-cover",
+    "in-hmdg",
+    "tn-hospitals",
+    "in-hmdg",
+    "tn-helpline"
+   ],
+   "not_held_out": "close paraphrase in the same language: father needs an operation, which scheme pays (checked 20:05 IST); like data/examples.json ex-3"
+  },
+  {
+   "query_id": "q42",
+   "query_text": "ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಆರೋಗ್ಯ ವಿಮೆಯಲ್ಲಿ ಆಸ್ಪತ್ರೆ ಖರ್ಚು ಹೇಗೆ ಸಿಗುತ್ತದೆ?",
+   "query_language": "kn",
+   "query_scope": "in",
+   "state": "KA",
+   "expected": [
+    "ka-cover",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 5082.7,
+   "turned_away": false,
+   "returned_ids": [
+    "ka-cover",
+    "in-ran",
+    "in-hmdg",
+    "in-pmjay",
+    "in-pmnrf"
+   ],
+   "ranked_ids": [
+    "ka-cover",
+    "in-ran",
+    "in-hmdg",
+    "in-pmjay",
+    "in-pmnrf"
+   ],
+   "ranked_scores": [
+    0.6675,
+    0.6321,
+    0.6173,
+    0.6143,
+    0.5845
+   ],
+   "need": "kidney",
+   "route_ids": [
+    "ka-cover",
+    "in-ran",
+    "in-pmndp",
+    "ka-cover",
+    "in-ran",
+    "ka-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q43",
+   "query_text": "ആശുപത്രി ചെലവിന് കേരള സർക്കാരിന്റെ ആരോഗ്യ ഇൻഷുറൻസ് പദ്ധതി ഏതാണ്?",
+   "query_language": "ml",
+   "query_scope": "in",
+   "state": "KL",
+   "expected": [
+    "kl-cover",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2508.9,
+   "turned_away": false,
+   "returned_ids": [
+    "kl-cover",
+    "in-hmdg",
+    "in-pmjay",
+    "in-ran",
+    "kl-hospitals"
+   ],
+   "ranked_ids": [
+    "kl-cover",
+    "in-hmdg",
+    "in-pmjay",
+    "in-ran",
+    "kl-hospitals"
+   ],
+   "ranked_scores": [
+    0.7068,
+    0.6277,
+    0.6232,
+    0.5971,
+    0.5963
+   ],
+   "need": "hiv",
+   "route_ids": [
+    "in-hiv-treatment",
+    "in-hiv-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q44",
+   "query_text": "తెలంగాణలో పేద కుటుంబానికి ఆసుపత్రి ఖర్చులు ప్రభుత్వం భరించే పథకం ఏది?",
+   "query_language": "te",
+   "query_scope": "in",
+   "state": "TS",
+   "expected": [
+    "ts-cover",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1871.2,
+   "turned_away": false,
+   "returned_ids": [
+    "ts-cover",
+    "in-hmdg",
+    "in-pmjay",
+    "in-ran",
+    "in-pmnrf"
+   ],
+   "ranked_ids": [
+    "ts-cover",
+    "in-hmdg",
+    "in-pmjay",
+    "in-ran",
+    "in-pmnrf"
+   ],
+   "ranked_scores": [
+    0.707,
+    0.683,
+    0.6319,
+    0.6299,
+    0.615
+   ],
+   "need": "hiv",
+   "route_ids": [
+    "in-hiv-treatment",
+    "in-hiv-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q45",
+   "query_text": "महाराष्ट्रात गरीब कुटुंबाला दवाखान्याच्या खर्चासाठी कोणती सरकारी योजना आहे?",
+   "query_language": "mr",
+   "query_scope": "in",
+   "state": "MH",
+   "expected": [
+    "mh-cover",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1667.8,
+   "turned_away": false,
+   "returned_ids": [
+    "mh-cover",
+    "in-hmdg",
+    "in-ran",
+    "in-pmjay",
+    "in-pmnrf"
+   ],
+   "ranked_ids": [
+    "mh-cover",
+    "in-hmdg",
+    "in-ran",
+    "in-pmjay",
+    "in-pmnrf"
+   ],
+   "ranked_scores": [
+    0.6745,
+    0.6643,
+    0.6222,
+    0.6178,
+    0.6073
+   ],
+   "need": "hiv",
+   "route_ids": [
+    "in-hiv-treatment",
+    "in-hiv-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q46",
+   "query_text": "ગુજરાતમાં મોટી બીમારીના ઓપરેશનનો ખર્ચ સરકાર કઈ યોજનામાંથી આપે છે?",
+   "query_language": "gu",
+   "query_scope": "in",
+   "state": "GJ",
+   "expected": [
+    "gj-cover",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1498.7,
+   "turned_away": false,
+   "returned_ids": [
+    "gj-cover",
+    "in-ran",
+    "in-pmjay",
+    "in-hmdg",
+    "in-pmnrf"
+   ],
+   "ranked_ids": [
+    "gj-cover",
+    "in-ran",
+    "in-pmjay",
+    "in-hmdg",
+    "in-pmnrf"
+   ],
+   "ranked_scores": [
+    0.7287,
+    0.6844,
+    0.6719,
+    0.6663,
+    0.632
+   ],
+   "need": "heart",
+   "route_ids": [
+    "gj-cover",
+    "in-ran",
+    "gj-hospitals",
+    "in-ran",
+    "gj-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q47",
+   "query_text": "পশ্চিমবঙ্গে হাসপাতালে ভর্তির খরচের জন্য রাজ্য সরকারের স্বাস্থ্য কার্ড কীভাবে পাব?",
+   "query_language": "bn",
+   "query_scope": "in",
+   "state": "WB",
+   "expected": [
+    "wb-cover",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1880.3,
+   "turned_away": false,
+   "returned_ids": [
+    "wb-cover",
+    "in-pmjay",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "ranked_ids": [
+    "wb-cover",
+    "in-pmjay",
+    "in-ran",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.6424,
+    0.6127,
+    0.5991,
+    0.5929
+   ],
+   "need": "heart",
+   "route_ids": [
+    "wb-cover",
+    "in-pmjay",
+    "in-pmjay-hospitals",
+    "in-pmjay-documents",
+    "wb-helpline",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q48",
+   "query_text": "ଓଡ଼ିଶାରେ ଡାକ୍ତରଖାନା ଖର୍ଚ୍ଚ ପାଇଁ ସରକାରୀ ସ୍ୱାସ୍ଥ୍ୟ କାର୍ଡ ଯୋଜନା କ'ଣ?",
+   "query_language": "or",
+   "query_scope": "in",
+   "state": "OD",
+   "expected": [
+    "od-cover",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2796.2,
+   "turned_away": false,
+   "returned_ids": [
+    "od-cover",
+    "in-pmjay",
+    "in-ran",
+    "in-hmdg",
+    "in-pmjay-70plus"
+   ],
+   "ranked_ids": [
+    "od-cover",
+    "in-pmjay",
+    "in-ran",
+    "in-hmdg",
+    "in-pmjay-70plus"
+   ],
+   "ranked_scores": [
+    0.6581,
+    0.6527,
+    0.6279,
+    0.6142,
+    0.5633
+   ],
+   "need": "heart",
+   "route_ids": [
+    "od-cover",
+    "in-pmjay",
+    "in-pmjay-hospitals",
+    "in-pmjay-documents",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q49",
+   "query_text": "ਪੰਜਾਬ ਵਿੱਚ ਹਸਪਤਾਲ ਦੇ ਇਲਾਜ ਦਾ ਖਰਚਾ ਸਰਕਾਰ ਦੀ ਕਿਹੜੀ ਬੀਮਾ ਯੋਜਨਾ ਦਿੰਦੀ ਹੈ?",
+   "query_language": "pa",
+   "query_scope": "in",
+   "state": "PB",
+   "expected": [
+    "pb-cover",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 897.6,
+   "turned_away": false,
+   "returned_ids": [
+    "pb-cover",
+    "in-pmjay",
+    "in-hmdg",
+    "in-ran",
+    "in-pmnrf"
+   ],
+   "ranked_ids": [
+    "pb-cover",
+    "in-pmjay",
+    "in-hmdg",
+    "in-ran",
+    "in-pmnrf"
+   ],
+   "ranked_scores": [
+    0.6964,
+    0.6614,
+    0.6538,
+    0.6255,
+    0.6166
+   ],
+   "need": "hiv",
+   "route_ids": [
+    "in-hiv-treatment",
+    "in-hiv-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q50",
+   "query_text": "অসমত হস্পিতালৰ চিকিৎসাৰ খৰচৰ বাবে চৰকাৰৰ কি স্বাস্থ্য বীমা আঁচনি আছে?",
+   "query_language": "as",
+   "query_scope": "in",
+   "state": "AS",
+   "expected": [
+    "as-cover",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 3017.4,
+   "turned_away": false,
+   "returned_ids": [
+    "as-cover",
+    "in-hmdg",
+    "in-pmjay",
+    "in-esic",
+    "in-ran"
+   ],
+   "ranked_ids": [
+    "as-cover",
+    "in-hmdg",
+    "in-pmjay",
+    "in-esic",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.6786,
+    0.6475,
+    0.6371,
+    0.6146,
+    0.6008
+   ],
+   "need": "hiv",
+   "route_ids": [
+    "in-hiv-treatment",
+    "in-hiv-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q51",
+   "query_text": "राजस्थान में अस्पताल में भर्ती का खर्च सरकार की किस बीमा योजना से मिलता है?",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "RJ",
+   "expected": [
+    "rj-cover",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2243.1,
+   "turned_away": false,
+   "returned_ids": [
+    "rj-cover",
+    "in-hmdg",
+    "in-road-accident",
+    "in-pmjay",
+    "in-ran"
+   ],
+   "ranked_ids": [
+    "rj-cover",
+    "in-hmdg",
+    "in-road-accident",
+    "in-pmjay",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.6726,
+    0.6301,
+    0.626,
+    0.622,
+    0.6065
+   ],
+   "need": "emergency",
+   "route_ids": [
+    "rj-cover",
+    "in-road-accident",
+    "in-blood-bank",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "q52",
+   "query_text": "उत्तर प्रदेश में बड़े ऑपरेशन के खर्च के लिए सरकारी स्वास्थ्य कार्ड कैसे बनवाएँ?",
+   "query_language": "hi",
+   "query_scope": "in",
+   "state": "UP",
+   "expected": [
+    "up-cover",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 2141.0,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay",
+    "in-ran",
+    "up-cover",
+    "in-hmdg",
+    "in-pmjay-70plus"
+   ],
+   "ranked_ids": [
+    "in-pmjay",
+    "in-ran",
+    "up-cover",
+    "in-hmdg",
+    "in-pmjay-70plus"
+   ],
+   "ranked_scores": [
+    0.6589,
+    0.6569,
+    0.6506,
+    0.6307,
+    0.5915
+   ],
+   "need": "heart",
+   "route_ids": [
+    "up-cover",
+    "in-pmjay",
+    "up-hospitals",
+    "in-pmjay-hospitals",
+    "in-pmjay-documents",
+    "up-helpline",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  }
+ ]
+}

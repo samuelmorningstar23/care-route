@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+mni-1,"ꯑꯩꯒꯤ ꯏꯄꯥ ꯍꯞꯇꯥ ꯑꯃꯗ ꯑꯃꯨꯛ ꯀꯌꯥ ꯗꯥꯏꯜꯂꯥꯏꯁꯤꯁ ꯇꯧꯒꯗꯕꯅꯤ, ꯑꯩꯈꯣꯏꯅ ꯁꯦꯜ ꯊꯤꯕ ꯉꯝꯗꯦ꯫ ꯀꯅꯥꯅ ꯃꯇꯦꯡ ꯄꯡꯕ ꯌꯥꯕꯒꯦ?",mni,meetei_mayek,in-pmndp,in,IN,"father needs dialysis several times a week, family cannot pay"
+mni-2,"ꯑꯩꯒꯤ ꯅꯨꯄꯤ ꯂꯛꯀꯗꯕ ꯊꯥꯗ ꯑꯉꯥꯡ ꯄꯣꯛꯀꯅꯤ꯫ ꯍꯣꯁꯄꯤꯇꯥꯜ, ꯍꯤꯗꯥꯛ ꯑꯃꯁꯨꯡ ꯒꯥꯔꯤꯒꯤ ꯁꯦꯜ ꯀꯌꯥ ꯆꯡꯒꯗꯒꯦ ꯍꯥꯏꯅ ꯑꯩꯈꯣꯏ ꯋꯥꯈꯜ ꯌꯥꯝꯅ ꯈꯜꯂꯤ꯫ ꯁꯔꯀꯥꯔꯒꯤ ꯃꯇꯦꯡ ꯂꯩꯕꯔ?",mni,meetei_mayek,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"wife gives birth next month, worried about hospital, medicine and vehicle costs"
+mni-3,"ꯑꯩꯒꯤ ꯏꯃꯥ ꯆꯍꯤ 72 ꯑꯣꯏꯔꯦ, ꯑꯣꯄꯦꯔꯦꯁꯟ ꯇꯧꯒꯗꯕꯅꯤ꯫ ꯑꯍꯜ ꯑꯣꯏꯔꯕ ꯃꯤꯁꯤꯡꯒꯤꯗꯃꯛ ꯍꯦꯜꯊ ꯀꯥꯔꯗ ꯑꯃ ꯂꯩꯕꯔ?",mni,meetei_mayek,in-pmjay-70plus;in-pmjay,in,IN,"mother aged 72 needs an operation, health card for old people"
+mni-4,ꯑꯩꯒꯤ ꯏꯆꯤꯜ ꯇꯤꯕꯤ ꯐꯥꯔꯦ꯫ ꯍꯤꯗꯥꯛ ꯂꯧꯕ ꯑꯃꯁꯨꯡ ꯆꯤꯟꯖꯥꯛꯀꯤ ꯃꯇꯦꯡ ꯀꯗꯥꯏꯗ ꯐꯡꯕ ꯌꯥꯕꯒꯦ?,mni,meetei_mayek,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"brother has TB, needs medicine and help with food"
+mni-5,ꯑꯩꯒꯤ ꯏꯄꯨꯒꯤ ꯃꯤꯠ ꯑꯉꯧꯕ ꯑꯣꯏꯔꯛꯇꯨꯅ ꯐꯖꯅ ꯎꯕ ꯉꯝꯗꯔꯦ꯫ ꯃꯤꯠ ꯑꯣꯄꯦꯔꯦꯁꯟ ꯑꯁꯤ ꯁꯦꯜ ꯄꯤꯗꯅ ꯀꯗꯥꯏꯗ ꯇꯧꯕꯒꯦ?,mni,meetei_mayek,in-cataract,in,IN,"grandfather's eyes cloudy, where is the operation free"
+mni-6,ꯏꯁꯤꯡ ꯏꯆꯥꯎꯒꯤ ꯃꯇꯨꯡꯗ ꯑꯩꯒꯤ ꯂꯧ ꯃꯥꯡꯈꯔꯦ꯫ ꯂꯧꯒꯤ ꯏꯟꯁꯨꯔꯦꯟꯁ ꯁꯦꯜ ꯀꯝꯗꯧꯅ ꯂꯧꯕ ꯌꯥꯕꯒꯦ?,mni,meetei_mayek,,out,IN,"crop insurance money after flood, out of scope"

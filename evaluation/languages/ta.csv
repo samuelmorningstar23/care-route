@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+ta-1,"எங்க அப்பாவுக்கு வாரத்துக்கு ரெண்டு மூணு தடவை டயாலிசிஸ் பண்ணணும்னு சொல்லிட்டாங்க. ஒவ்வொரு தடவையும் காசு கட்ட எங்களால முடியல, என்ன பண்றது",ta,tamil,in-pmndp,in,IN,"father needs dialysis several times a week, family cannot pay"
+ta-2,"என் மனைவிக்கு அடுத்த மாசம் டெலிவரி. ஆஸ்பத்திரி செலவு, மருந்து, வண்டி வாடகை எல்லாம் நினைச்சா பயமா இருக்கு. கவர்மெண்ட்ல ஏதாவது உதவி கிடைக்குமா",ta,tamil,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"wife gives birth next month, worried about hospital, medicine and vehicle costs"
+ta-3,"அம்மாவுக்கு 72 வயசு ஆகுது, ஆபரேஷன் பண்ணணும்னு டாக்டர் சொல்றாரு. வயசானவங்களுக்குன்னு ஏதாவது ஹெல்த் கார்டு இருக்கா",ta,tamil,in-pmjay-70plus;in-pmjay,in,IN,"mother aged 72 needs an operation, asks about a health card for old people"
+ta-4,"என் தம்பிக்கு டிபி வந்திருக்கு. மாத்திரை வாங்கவும் நல்ல சாப்பாடு கொடுக்கவும் கஷ்டமா இருக்கு, யார்கிட்ட உதவி கேக்கலாம்",ta,tamil,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"brother has TB, needs medicine and help with food"
+ta-5,"தாத்தாவுக்கு ரெண்டு கண்ணும் வெள்ளையா மங்கலா ஆயிடுச்சு, சரியா பார்க்க முடியல. ஃப்ரீயா கண் ஆபரேஷன் எங்க பண்ணுவாங்க",ta,tamil,in-cataract,in,IN,"grandfather's eyes have gone cloudy, asks where the operation is done free"
+ta-6,வெள்ளத்துல வயல் எல்லாம் மூழ்கி பயிர் நாசமாயிடுச்சு. பயிர் இன்சூரன்ஸ் பணம் எப்படி வாங்குறது,ta,tamil,,out,IN,"crop insurance after flood, not a health need"

@@ -1,0 +1,571 @@
+[
+  {
+    "id": "AN",
+    "name": {
+      "en": "Andaman and Nicobar Islands",
+      "hi": "अंडमान और निकोबार द्वीपसमूह"
+    },
+    "language": "hi",
+    "districts": []
+  },
+  {
+    "id": "AP",
+    "name": {
+      "en": "Andhra Pradesh",
+      "te": "ఆంధ్రప్రదేశ్",
+      "hi": "आंध्र प्रदेश"
+    },
+    "districts": [
+      {
+        "id": "Alluri Sitharama Raju",
+        "name": {
+          "en": "Alluri Sitharama Raju",
+          "te": "అల్లూరి సీతారామరాజు",
+          "hi": "अल्लूरी सीताराम राजू"
+        }
+      },
+      {
+        "id": "Anakapalli",
+        "name": {
+          "en": "Anakapalli",
+          "te": "అనకాపల్లి",
+          "hi": "अनकापल्ली"
+        }
+      },
+      {
+        "id": "Ananthapuramu",
+        "name": {
+          "en": "Ananthapuramu",
+          "te": "అనంతపురము",
+          "hi": "अनंतपुरमु"
+        }
+      },
+      {
+        "id": "Annamayya",
+        "name": {
+          "en": "Annamayya",
+          "te": "అన్నమయ్య",
+          "hi": "अन्नमय्या"
+        }
+      },
+      {
+        "id": "Bapatla",
+        "name": {
+          "en": "Bapatla",
+          "te": "బాపట్ల",
+          "hi": "बापटला"
+        }
+      },
+      {
+        "id": "Chittoor",
+        "name": {
+          "en": "Chittoor",
+          "te": "చిత్తూరు",
+          "hi": "चित्तूर"
+        }
+      },
+      {
+        "id": "Dr. B.R. Ambedkar Konaseema",
+        "name": {
+          "en": "Dr. B.R. Ambedkar Konaseema",
+          "te": "డా. బి.ఆర్. అంబేద్కర్ కోనసీమ",
+          "hi": "डॉ. बी.आर. अंबेडकर कोनसीमा"
+        }
+      },
+      {
+        "id": "East Godavari",
+        "name": {
+          "en": "East Godavari",
+          "te": "తూర్పు గోదావరి",
+          "hi": "पूर्वी गोदावरी"
+        }
+      },
+      {
+        "id": "Eluru",
+        "name": {
+          "en": "Eluru",
+          "te": "ఏలూరు",
+          "hi": "एलूरु"
+        }
+      },
+      {
+        "id": "Guntur",
+        "name": {
+          "en": "Guntur",
+          "te": "గుంటూరు",
+          "hi": "गुंटूर"
+        }
+      },
+      {
+        "id": "Kakinada",
+        "name": {
+          "en": "Kakinada",
+          "te": "కాకినాడ",
+          "hi": "काकीनाडा"
+        }
+      },
+      {
+        "id": "Krishna",
+        "name": {
+          "en": "Krishna",
+          "te": "కృష్ణా",
+          "hi": "कृष्णा"
+        }
+      },
+      {
+        "id": "Kurnool",
+        "name": {
+          "en": "Kurnool",
+          "te": "కర్నూలు",
+          "hi": "कुरनूल"
+        }
+      },
+      {
+        "id": "Markapuram",
+        "name": {
+          "en": "Markapuram",
+          "te": "మార్కాపురం",
+          "hi": "मार्कापुरम"
+        }
+      },
+      {
+        "id": "Nandyal",
+        "name": {
+          "en": "Nandyal",
+          "te": "నంద్యాల",
+          "hi": "नंद्याल"
+        }
+      },
+      {
+        "id": "NTR",
+        "name": {
+          "en": "NTR",
+          "te": "ఎన్టీఆర్",
+          "hi": "एनटीआर"
+        }
+      },
+      {
+        "id": "Palnadu",
+        "name": {
+          "en": "Palnadu",
+          "te": "పల్నాడు",
+          "hi": "पलनाडु"
+        }
+      },
+      {
+        "id": "Parvathipuram Manyam",
+        "name": {
+          "en": "Parvathipuram Manyam",
+          "te": "పార్వతీపురం మన్యం",
+          "hi": "पार्वतीपुरम मन्यम"
+        }
+      },
+      {
+        "id": "Polavaram",
+        "name": {
+          "en": "Polavaram",
+          "te": "పోలవరం",
+          "hi": "पोलावरम"
+        }
+      },
+      {
+        "id": "Prakasam",
+        "name": {
+          "en": "Prakasam",
+          "te": "ప్రకాశం",
+          "hi": "प्रकाशम"
+        }
+      },
+      {
+        "id": "Sri Potti Sriramulu Nellore",
+        "name": {
+          "en": "Sri Potti Sriramulu Nellore",
+          "te": "శ్రీ పొట్టి శ్రీరాములు నెల్లూరు",
+          "hi": "श्री पोट्टी श्रीरामुलु नेल्लोर"
+        }
+      },
+      {
+        "id": "Sri Sathya Sai",
+        "name": {
+          "en": "Sri Sathya Sai",
+          "te": "శ్రీ సత్యసాయి",
+          "hi": "श्री सत्य साई"
+        }
+      },
+      {
+        "id": "Srikakulam",
+        "name": {
+          "en": "Srikakulam",
+          "te": "శ్రీకాకుళం",
+          "hi": "श्रीकाकुलम"
+        }
+      },
+      {
+        "id": "Tirupati",
+        "name": {
+          "en": "Tirupati",
+          "te": "తిరుపతి",
+          "hi": "तिरुपति"
+        }
+      },
+      {
+        "id": "Visakhapatnam",
+        "name": {
+          "en": "Visakhapatnam",
+          "te": "విశాఖపట్నం",
+          "hi": "विशाखापत्तनम"
+        }
+      },
+      {
+        "id": "Vizianagaram",
+        "name": {
+          "en": "Vizianagaram",
+          "te": "విజయనగరం",
+          "hi": "विजयनगरम"
+        }
+      },
+      {
+        "id": "West Godavari",
+        "name": {
+          "en": "West Godavari",
+          "te": "పశ్చిమ గోదావరి",
+          "hi": "पश्चिमी गोदावरी"
+        }
+      },
+      {
+        "id": "Y.S.R. Kadapa",
+        "name": {
+          "en": "Y.S.R. Kadapa",
+          "te": "వై.ఎస్.ఆర్. కడప",
+          "hi": "वाई.एस.आर. कडपा"
+        }
+      }
+    ],
+    "language": "te"
+  },
+  {
+    "id": "AR",
+    "name": {
+      "en": "Arunachal Pradesh",
+      "hi": "अरुणाचल प्रदेश"
+    },
+    "language": "en",
+    "districts": []
+  },
+  {
+    "id": "AS",
+    "name": {
+      "en": "Assam",
+      "hi": "असम",
+      "as": "অসম"
+    },
+    "language": "as",
+    "districts": []
+  },
+  {
+    "id": "BR",
+    "name": {
+      "en": "Bihar",
+      "hi": "बिहार"
+    },
+    "language": "hi",
+    "districts": []
+  },
+  {
+    "id": "CH",
+    "name": {
+      "en": "Chandigarh",
+      "hi": "चंडीगढ़",
+      "pa": "ਚੰਡੀਗੜ੍ਹ"
+    },
+    "language": "pa",
+    "districts": []
+  },
+  {
+    "id": "CG",
+    "name": {
+      "en": "Chhattisgarh",
+      "hi": "छत्तीसगढ़"
+    },
+    "language": "hi",
+    "districts": []
+  },
+  {
+    "id": "DH",
+    "name": {
+      "en": "Dadra and Nagar Haveli and Daman and Diu",
+      "hi": "दादरा और नगर हवेली और दमन और दीव",
+      "gu": "દાદરા અને નગર હવેલી અને દમણ અને દીવ"
+    },
+    "language": "gu",
+    "districts": []
+  },
+  {
+    "id": "DL",
+    "name": {
+      "en": "Delhi",
+      "hi": "दिल्ली"
+    },
+    "language": "hi",
+    "districts": []
+  },
+  {
+    "id": "GA",
+    "name": {
+      "en": "Goa",
+      "hi": "गोवा",
+      "kok": "गोंय"
+    },
+    "language": "kok",
+    "districts": []
+  },
+  {
+    "id": "GJ",
+    "name": {
+      "en": "Gujarat",
+      "hi": "गुजरात",
+      "gu": "ગુજરાત"
+    },
+    "language": "gu",
+    "districts": []
+  },
+  {
+    "id": "HR",
+    "name": {
+      "en": "Haryana",
+      "hi": "हरियाणा"
+    },
+    "language": "hi",
+    "districts": []
+  },
+  {
+    "id": "HP",
+    "name": {
+      "en": "Himachal Pradesh",
+      "hi": "हिमाचल प्रदेश"
+    },
+    "language": "hi",
+    "districts": []
+  },
+  {
+    "id": "JK",
+    "name": {
+      "en": "Jammu and Kashmir",
+      "hi": "जम्मू और कश्मीर",
+      "ur": "جموں و کشمیر"
+    },
+    "language": "ur",
+    "districts": []
+  },
+  {
+    "id": "JH",
+    "name": {
+      "en": "Jharkhand",
+      "hi": "झारखंड"
+    },
+    "language": "hi",
+    "districts": []
+  },
+  {
+    "id": "KA",
+    "name": {
+      "en": "Karnataka",
+      "hi": "कर्नाटक",
+      "kn": "ಕರ್ನಾಟಕ"
+    },
+    "language": "kn",
+    "districts": []
+  },
+  {
+    "id": "KL",
+    "name": {
+      "en": "Kerala",
+      "hi": "केरल",
+      "ml": "കേരളം"
+    },
+    "language": "ml",
+    "districts": []
+  },
+  {
+    "id": "LA",
+    "name": {
+      "en": "Ladakh",
+      "hi": "लद्दाख"
+    },
+    "language": "hi",
+    "districts": []
+  },
+  {
+    "id": "LD",
+    "name": {
+      "en": "Lakshadweep",
+      "hi": "लक्षद्वीप",
+      "ml": "ലക്ഷദ്വീപ്"
+    },
+    "language": "ml",
+    "districts": []
+  },
+  {
+    "id": "MP",
+    "name": {
+      "en": "Madhya Pradesh",
+      "hi": "मध्य प्रदेश"
+    },
+    "language": "hi",
+    "districts": []
+  },
+  {
+    "id": "MH",
+    "name": {
+      "en": "Maharashtra",
+      "hi": "महाराष्ट्र",
+      "mr": "महाराष्ट्र"
+    },
+    "language": "mr",
+    "districts": []
+  },
+  {
+    "id": "MN",
+    "name": {
+      "en": "Manipur",
+      "hi": "मणिपुर",
+      "mni": "ꯃꯅꯤꯄꯨꯔ"
+    },
+    "language": "mni",
+    "districts": []
+  },
+  {
+    "id": "ML",
+    "name": {
+      "en": "Meghalaya",
+      "hi": "मेघालय"
+    },
+    "language": "en",
+    "districts": []
+  },
+  {
+    "id": "MZ",
+    "name": {
+      "en": "Mizoram",
+      "hi": "मिज़ोरम"
+    },
+    "language": "en",
+    "districts": []
+  },
+  {
+    "id": "NL",
+    "name": {
+      "en": "Nagaland",
+      "hi": "नागालैंड"
+    },
+    "language": "en",
+    "districts": []
+  },
+  {
+    "id": "OD",
+    "name": {
+      "en": "Odisha",
+      "hi": "ओडिशा",
+      "or": "ଓଡ଼ିଶା"
+    },
+    "language": "or",
+    "districts": []
+  },
+  {
+    "id": "PY",
+    "name": {
+      "en": "Puducherry",
+      "hi": "पुदुच्चेरी",
+      "ta": "புதுச்சேரி"
+    },
+    "language": "ta",
+    "districts": []
+  },
+  {
+    "id": "PB",
+    "name": {
+      "en": "Punjab",
+      "hi": "पंजाब",
+      "pa": "ਪੰਜਾਬ"
+    },
+    "language": "pa",
+    "districts": []
+  },
+  {
+    "id": "RJ",
+    "name": {
+      "en": "Rajasthan",
+      "hi": "राजस्थान"
+    },
+    "language": "hi",
+    "districts": []
+  },
+  {
+    "id": "SK",
+    "name": {
+      "en": "Sikkim",
+      "hi": "सिक्किम",
+      "ne": "सिक्किम"
+    },
+    "language": "ne",
+    "districts": []
+  },
+  {
+    "id": "TN",
+    "name": {
+      "en": "Tamil Nadu",
+      "hi": "तमिलनाडु",
+      "ta": "தமிழ்நாடு"
+    },
+    "language": "ta",
+    "districts": []
+  },
+  {
+    "id": "TS",
+    "name": {
+      "en": "Telangana",
+      "hi": "तेलंगाना",
+      "te": "తెలంగాణ"
+    },
+    "language": "te",
+    "districts": []
+  },
+  {
+    "id": "TR",
+    "name": {
+      "en": "Tripura",
+      "hi": "त्रिपुरा",
+      "bn": "ত্রিপুরা"
+    },
+    "language": "bn",
+    "districts": []
+  },
+  {
+    "id": "UP",
+    "name": {
+      "en": "Uttar Pradesh",
+      "hi": "उत्तर प्रदेश"
+    },
+    "language": "hi",
+    "districts": []
+  },
+  {
+    "id": "UK",
+    "name": {
+      "en": "Uttarakhand",
+      "hi": "उत्तराखंड"
+    },
+    "language": "hi",
+    "districts": []
+  },
+  {
+    "id": "WB",
+    "name": {
+      "en": "West Bengal",
+      "hi": "पश्चिम बंगाल",
+      "bn": "পশ্চিমবঙ্গ"
+    },
+    "language": "bn",
+    "districts": []
+  }
+]

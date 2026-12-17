@@ -1,0 +1,219 @@
+{
+ "group": "ks",
+ "saved_at": "2026-12-17 20:27 IST",
+ "rows": [
+  {
+   "query_id": "ks/ks-1",
+   "query_text": "میانِس مولس چھُ ہفتس منٛز زٕ ترٛےٚ لٹہٕ ڈایالِسِس کرُن پیوان، اَسہِ نِش چھُنہٕ اَتھ خٲطرٕ پونسہٕ، کیا کرو؟",
+   "query_language": "ks",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmndp"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 1513.0,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-pmndp",
+    "in-tb-nutrition",
+    "in-hmdg"
+   ],
+   "ranked_scores": [
+    0.5409,
+    0.4979,
+    0.4974
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": "close paraphrase: dialysis several times a week, cannot pay, what help (checked by a reviewer at 20:05 IST); like practice.csv (roman: amma ki dialysis kavali dabbulu levu; hi: maa ki kidney kharab hai hafte mein teen baar dialysis); data/examples.json ex-8"
+  },
+  {
+   "query_id": "ks/ks-2",
+   "query_text": "میٲنۍ آشنۍ ہٕنٛز ڈلیوری چھےٚ یِنہٕ وٲلِس رؠتس، ہسپتالُک، دوائیٚن ہُند تہٕ گاڑِ ہُند خرچہٕ کتہِ پیٹھٕ اَنو، کانٛہہ سرکٲری مدد چھا؟",
+   "query_language": "ks",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-jssk",
+    "in-jsy",
+    "in-pmsma",
+    "in-pmmvy"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1372.9,
+   "turned_away": false,
+   "returned_ids": [
+    "in-road-accident",
+    "in-hmdg",
+    "in-ran",
+    "in-esic",
+    "in-pmnrf"
+   ],
+   "ranked_ids": [
+    "in-road-accident",
+    "in-hmdg",
+    "in-ran",
+    "in-esic",
+    "in-pmnrf"
+   ],
+   "ranked_scores": [
+    0.6353,
+    0.6303,
+    0.6018,
+    0.5959,
+    0.5933
+   ],
+   "need": "emergency",
+   "route_ids": [
+    "in-road-accident",
+    "in-blood-bank",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": "close paraphrase: delivery due, who pays hospital, medicine and travel (checked 20:05 IST); like data/examples.json ex-2"
+  },
+  {
+   "query_id": "ks/ks-3",
+   "query_text": "ماجہِ ہٕنٛز عُمر چھےٚ 72 ؤری تہٕ ڈاکٹرو وُن آپریشن کرُن، بُزرگن خٲطرٕ چھا کانٛہہ ہیلتھ کارڈ؟",
+   "query_language": "ks",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 1395.6,
+   "turned_away": false,
+   "returned_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "ranked_ids": [
+    "in-pmjay-70plus",
+    "in-pmjay"
+   ],
+   "ranked_scores": [
+    0.6413,
+    0.5659
+   ],
+   "need": "heart",
+   "route_ids": [
+    "in-pmjay",
+    "in-ran",
+    "in-pmjay-hospitals",
+    "in-pmjay-documents",
+    "in-pmjay-helpline"
+   ],
+   "not_held_out": null
+  },
+  {
+   "query_id": "ks/ks-4",
+   "query_text": "میانِس بایس چھُ ٹی بی گوٚمُت، دوائیٚن ہٕنٛز تہٕ کھیٚنس چیٚنس خٲطرٕ چھےٚ مدد ضروٗری، کتہِ گژھو؟",
+   "query_language": "ks",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-tb-treatment",
+    "in-tb-nutrition",
+    "in-tb-helpline"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "found",
+   "cutoff": 0.55605,
+   "ms": 3809.4,
+   "turned_away": false,
+   "returned_ids": [
+    "in-tb-treatment",
+    "in-tb-helpline",
+    "in-tb-nutrition"
+   ],
+   "ranked_ids": [
+    "in-tb-treatment",
+    "in-tb-helpline",
+    "in-tb-nutrition"
+   ],
+   "ranked_scores": [
+    0.6818,
+    0.6756,
+    0.647
+   ],
+   "need": "tb",
+   "route_ids": [
+    "in-tb-nutrition",
+    "in-tb-treatment",
+    "in-tb-helpline"
+   ],
+   "not_held_out": "close paraphrase: family member has TB, help for medicine and food (checked 20:05 IST); like data/examples.json ex-4; practice.csv (hi: pitaji ko TB hai ilaaj aur khane ke liye)"
+  },
+  {
+   "query_id": "ks/ks-5",
+   "query_text": "بُڈِس ببس چھُ اَچھن جالہٕ آمُت، صاف چھُنہٕ کینٛہہ وُچھان، مُفت آپریشن کتہِ چھُ گژھان؟",
+   "query_language": "ks",
+   "query_scope": "in",
+   "state": "IN",
+   "expected": [
+    "in-cataract"
+   ],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 2072.3,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-rbsk",
+    "in-jssk",
+    "in-tb-treatment"
+   ],
+   "ranked_scores": [
+    0.555,
+    0.5459,
+    0.4719
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": "close paraphrase: grandparent with cloudy eyes, where is the free operation (checked 20:05 IST); like data/examples.json ex-7; practice.csv (hi: dadi ko motiyabind; en: cloudy eyes)"
+  },
+  {
+   "query_id": "ks/ks-6",
+   "query_text": "سیلابس منٛز گٔیہِ سٲنۍ فصل تباہ، فصلٕچ بیمہٕ رقم کِتھہٕ پٲٹھۍ مِلہِ؟",
+   "query_language": "ks",
+   "query_scope": "out",
+   "state": "IN",
+   "expected": [],
+   "error": null,
+   "tries": 1,
+   "match": "none",
+   "cutoff": 0.55605,
+   "ms": 1231.8,
+   "turned_away": true,
+   "returned_ids": [],
+   "ranked_ids": [
+    "in-road-accident",
+    "in-hmdg",
+    "in-ran"
+   ],
+   "ranked_scores": [
+    0.5211,
+    0.475,
+    0.4701
+   ],
+   "need": null,
+   "route_ids": [],
+   "not_held_out": null
+  }
+ ]
+}

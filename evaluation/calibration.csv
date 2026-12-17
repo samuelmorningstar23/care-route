@@ -1,0 +1,29 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+c01,"son bitten by snake in the field, which number to call for ambulance",en,latin,ap-108,in,AP,emergency
+c02,do private hospitals in vizag take the state health card,en,latin,ap-ntrvs-hospitals;ap-ntrvs;in-pmjay-hospitals,in,AP,network hospitals
+c03,"uddanam lo kidney patients kosam special hospital undi ani vinnanu, adi ekkada",te-Latn,latin,ap-palasa-kidney;ap-dialysis-centres;ap-ntrvs-dialysis,in,AP,Telugu in English letters
+c04,"sickle cell ki jaanch kahan hoti hai, bachche ko baar baar dard hota hai",hi-Latn,latin,in-sickle-cell,in,AP,Hindi in English letters
+c05,how to renew my driving licence online in AP,en,latin,,out,AP,not health
+c06,IPL match ki ticket kaise book kare,hi-Latn,latin,,out,AP,not health
+c07,క్యాన్సర్ మందులు తక్కువ రేటుకి ఎక్కడ దొరుకుతాయి? బయట మెడికల్ షాప్ లో చాలా ఎక్కువ,te,telugu,in-amrit;in-janaushadhi,in,AP,medicine prices
+c08,"చిన్న పిల్లలకి స్కూల్ లో ఫ్రీగా హెల్త్ చెకప్ చేస్తారా? పళ్ళు, కళ్ళు కూడా చూస్తారా",te,telugu,in-rbsk,in,AP,child screening
+c09,విశాఖపట్నం కేజీహెచ్ లో ఏ ఏ వైద్యం దొరుకుతుంది,te,telugu,ap-kgh-visakhapatnam,in,AP,place name
+c10,"రక్తం అర్జెంటుగా కావాలి, O నెగటివ్, బ్లడ్ బ్యాంక్ ఎక్కడ ఉంది",te,telugu,in-blood-bank,in,AP,urgent
+c11,ఇంటి స్థలం పట్టా కోసం ఎమ్మార్వో ఆఫీసులో ఎలా అప్లై చేయాలి,te,telugu,,out,AP,"land, not health"
+c12,ఓటర్ ఐడీ లో అడ్రస్ ఎలా మార్చాలి,te,telugu,,out,AP,"replaced 19:44 by eval reviewer, close to a practice question; not health"
+c13,"कर्नूल में बड़ा सरकारी अस्पताल कौन सा है, पेट का ऑपरेशन करवाना है",hi,devanagari,ap-ggh-kurnool;ap-ntrvs;ap-ntrvs-hospitals,in,AP,place name
+c14,"दुर्लभ बीमारी के इलाज के लिए सरकार 50 लाख तक देती है, ये सच है?",hi,devanagari,in-rare-diseases,in,AP,rare disease
+c15,प्रधानमंत्री राहत कोष से इलाज के लिए पैसा कैसे मिलता है,hi,devanagari,in-pmnrf;in-hmdg;in-ran;ap-cm-relief-fund,in,AP,relief fund
+c16,नेल्लोर या ओंगोल के सरकारी अस्पताल में डायलिसिस होता है?,hi,devanagari,ap-ggh-nellore;ap-ggh-ongole;ap-dialysis-centres;in-pmndp;ap-ntrvs-dialysis,in,AP,place names
+c17,गेहूं की फसल का बीमा कैसे करवाएं,hi,devanagari,,out,AP,farming
+c18,आज शाम विजयवाड़ा में मौसम कैसा रहेगा,hi,devanagari,,out,AP,weather
+c19,காசநோய்க்கு அரசு மருந்து இலவசமாக எங்கே கிடைக்கும்?,ta,tamil,in-tb-treatment;in-tb-helpline;in-tb-nutrition,in,IN,"all-India calibration, written 19:57 IST before any output"
+c20,আজ কলকাতায় বৃষ্টি হবে কি?,bn,bengali,,out,IN,"all-India calibration, written 19:57 IST before any output"
+c21,आयुष्मान भारत कार्ड कसे काढायचे?,mr,devanagari,in-pmjay;in-pmjay-documents,in,IN,"all-India calibration, written 19:57 IST before any output"
+c22,ગેસ સિલિન્ડર કેવી રીતે બુક કરવો?,gu,gujarati,,out,IN,"all-India calibration, written 19:57 IST before any output"
+c23,گردے کے مریض کے لیے ڈائیلاسز کہاں مفت ہوتا ہے؟,ur,arabic,in-pmndp,in,IN,"all-India calibration, written 19:57 IST before any output"
+c24,ಬೆಂಗಳೂರಿನಿಂದ ಮೈಸೂರಿಗೆ ರೈಲು ಎಷ್ಟು ಗಂಟೆಗೆ?,kn,kannada,,out,IN,"all-India calibration, written 19:57 IST before any output"
+c25,മനസ്സിന് വിഷമം തോന്നുമ്പോൾ സംസാരിക്കാൻ സർക്കാർ ഹെൽപ്‌ലൈൻ നമ്പർ ഉണ്ടോ?,ml,malayalam,in-telemanas,in,IN,"all-India calibration, written 19:57 IST before any output"
+c26,ਮੇਰੇ ਬੱਚੇ ਦਾ ਸਕੂਲ ਦਾਖਲਾ ਕਿਵੇਂ ਕਰਾਂ?,pa,gurmukhi,,out,IN,"all-India calibration, written 19:57 IST before any output"
+c27,ଗର୍ଭବତୀ ମହିଳାଙ୍କ ପାଇଁ ସରକାରୀ ଟଙ୍କା ସହାୟତା କ'ଣ ଅଛି?,or,odia,in-pmmvy;in-jsy;in-jssk;in-pmsma,in,IN,"all-India calibration, written 19:57 IST before any output"
+c28,পেন কাৰ্ড কেনেকৈ বনাব পাৰি?,as,bengali,,out,IN,"all-India calibration, written 19:57 IST before any output"

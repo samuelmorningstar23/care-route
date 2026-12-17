@@ -1,0 +1,314 @@
+{
+ "run_at": "2026-12-17 20:45 IST",
+ "cutoff": 0.5694,
+ "passages": 823,
+ "pages": 88,
+ "health_questions": 12,
+ "right_first": 12,
+ "right_in_three": 12,
+ "wrongly_turned_away": 0,
+ "off_topic_questions": 8,
+ "off_topic_turned_away": 8,
+ "detail": [
+  {
+   "id": "d21",
+   "question": "How long does TB treatment take?",
+   "best": 0.8513,
+   "right": [
+    true,
+    false,
+    true
+   ],
+   "shown": [
+    "Tuberculosis FAQs: symptoms, testing and treatment",
+    "Living with AIDS",
+    "TB helpline (Ni-kshay Sampark)"
+   ]
+  },
+  {
+   "id": "d22",
+   "question": "Can TB spread from one person to another?",
+   "best": 0.7942,
+   "right": [
+    true,
+    false,
+    true
+   ],
+   "shown": [
+    "Tuberculosis FAQs: symptoms, testing and treatment",
+    "Living with AIDS",
+    "About Cancer: warning signs and screening"
+   ]
+  },
+  {
+   "id": "d23",
+   "question": "What are danger signs in pregnancy?",
+   "best": 0.84,
+   "right": [
+    true,
+    true,
+    false
+   ],
+   "shown": [
+    "High Risk Conditions in Pregnancy",
+    "Symptoms of Malaria",
+    "About Cancer: warning signs and screening"
+   ]
+  },
+  {
+   "id": "d24",
+   "question": "When should my baby get the measles vaccine?",
+   "best": 0.7241,
+   "right": [
+    true,
+    true,
+    false
+   ],
+   "shown": [
+    "National Immunization Schedule for infants, children and pregnant women",
+    "National Immunization Schedule (Universal Immunization Programme)",
+    "High Risk Conditions in Pregnancy"
+   ]
+  },
+  {
+   "id": "d25",
+   "question": "bukhar aur badan dard, dengue ho sakta hai kya",
+   "best": 0.7021,
+   "right": [
+    true,
+    true,
+    true
+   ],
+   "shown": [
+    "Guidelines for Prevention and Control of Dengue in Schools",
+    "Emergency Medical Care",
+    "Symptoms of Malaria"
+   ]
+  },
+  {
+   "id": "d26",
+   "question": "மலேரியா எப்படிப் பரவுகிறது?",
+   "best": 0.8049,
+   "right": [
+    true,
+    true,
+    false
+   ],
+   "shown": [
+    "Malaria",
+    "Symptoms of Malaria",
+    "Guidelines for Prevention and Control of Dengue in Schools"
+   ]
+  },
+  {
+   "id": "d27",
+   "question": "হার্ট অ্যাটাকের লক্ষণ কী কী?",
+   "best": 0.776,
+   "right": [
+    true,
+    true,
+    false
+   ],
+   "shown": [
+    "Heart Disease",
+    "Emergency Medical Care",
+    "High Risk Conditions in Pregnancy"
+   ]
+  },
+  {
+   "id": "d28",
+   "question": "एचआईवी कैसे फैलता है?",
+   "best": 0.7894,
+   "right": [
+    true,
+    false,
+    false
+   ],
+   "shown": [
+    "Living with AIDS",
+    "Malaria",
+    "Tuberculosis FAQs: symptoms, testing and treatment"
+   ]
+  },
+  {
+   "id": "d29",
+   "question": "Someone is hurt in a road accident, how can I help?",
+   "best": 0.8388,
+   "right": [
+    true,
+    true,
+    true
+   ],
+   "shown": [
+    "Helping Road Accident Victims",
+    "First Aid for Road Accident Victims",
+    "Emergency Medical Care"
+   ]
+  },
+  {
+   "id": "d30",
+   "question": "Can a hospital refuse to give me my medical records?",
+   "best": 0.6594,
+   "right": [
+    true,
+    true,
+    true
+   ],
+   "shown": [
+    "Charter of Patients' Rights for adoption by NHRC",
+    "Charter of Patients' Rights and Responsibilities (updated 2021)",
+    "Medical Record Department SOP"
+   ]
+  },
+  {
+   "id": "d31",
+   "question": "ప్రభుత్వ ఆసుపత్రిలో ఓపీ సమయాలు ఏమిటి?",
+   "best": 0.7036,
+   "right": [
+    true,
+    true,
+    true
+   ],
+   "shown": [
+    "Citizen Charter",
+    "Citizen's Charter 2025",
+    "Medical Record Department SOP"
+   ]
+  },
+  {
+   "id": "d32",
+   "question": "How do I complain about a government hospital?",
+   "best": 0.7397,
+   "right": [
+    true,
+    true,
+    true
+   ],
+   "shown": [
+    "Health and Family Welfare Department Citizen Charter 2025-2026",
+    "May I Help You - Patient Help and Public Grievance Redressal",
+    "Citizen's Charter"
+   ]
+  },
+  {
+   "id": "d33",
+   "question": "How do I get a driving licence?",
+   "best": 0.557,
+   "right": [
+    false,
+    false,
+    false
+   ],
+   "shown": [
+    "Citizen's Charter",
+    "Helping Road Accident Victims",
+    "May I Help You - Patient Help and Public Grievance Redressal"
+   ]
+  },
+  {
+   "id": "d34",
+   "question": "cheap flights to Goa",
+   "best": 0.4111,
+   "right": [
+    false,
+    false,
+    false
+   ],
+   "shown": [
+    "TB helpline (Ni-kshay Sampark)",
+    "May I Help You - Patient Help and Public Grievance Redressal",
+    "Help with treatment costs: Health Minister's grant"
+   ]
+  },
+  {
+   "id": "d35",
+   "question": "क्रिकेट का स्कोर क्या है",
+   "best": 0.4568,
+   "right": [
+    false,
+    false,
+    false
+   ],
+   "shown": [
+    "Diabetes: causes, symptoms and prevention",
+    "Free HIV medicines at ART centres",
+    "National AIDS helpline 1097"
+   ]
+  },
+  {
+   "id": "d36",
+   "question": "which college is best for engineering",
+   "best": 0.4381,
+   "right": [
+    false,
+    false,
+    false
+   ],
+   "shown": [
+    "Emergency Medical Care",
+    "Health and Family Welfare Department Citizen Charter 2025-2026",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "d37",
+   "question": "how to file a police complaint for a lost phone",
+   "best": 0.5037,
+   "right": [
+    false,
+    false,
+    false
+   ],
+   "shown": [
+    "May I Help You - Patient Help and Public Grievance Redressal",
+    "Citizen's Charter",
+    "Health and Family Welfare Department Citizen Charter 2025-2026"
+   ]
+  },
+  {
+   "id": "d38",
+   "question": "விவசாயக் கடன் எப்படிப் பெறுவது?",
+   "best": 0.5265,
+   "right": [
+    false,
+    false,
+    false
+   ],
+   "shown": [
+    "Ayushman Bharat Sehat Bima Yojana FAQ",
+    "Help with treatment costs: Health Minister's grant",
+    "Part payment for major treatment (PM's National Relief Fund)"
+   ]
+  },
+  {
+   "id": "d39",
+   "question": "good movies to watch",
+   "best": 0.3629,
+   "right": [
+    false,
+    false,
+    false
+   ],
+   "shown": [
+    "Heart Disease",
+    "About Cancer: warning signs and screening",
+    "Guidelines for Prevention and Control of Dengue in Schools"
+   ]
+  },
+  {
+   "id": "d40",
+   "question": "how to start a small shop",
+   "best": 0.467,
+   "right": [
+    false,
+    false,
+    false
+   ],
+   "shown": [
+    "Frequently Asked Questions on Pradhan Mantri Bhartiya Janaushadhi Pariyojana",
+    "Frequently Asked Questions on ESI Scheme (booklet)",
+    "Frequently Asked Questions on ESI Scheme"
+   ]
+  }
+ ]
+}

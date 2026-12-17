@@ -1,0 +1,449 @@
+[
+ {
+  "id": "ka-cover",
+  "stop": "pay",
+  "record_type": "coverage",
+  "scheme_name": "Ayushman Bharat - Arogya Karnataka",
+  "state": "KA",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "surgery",
+   "any"
+  ],
+  "service_tags": [
+   "Arogya Karnataka card",
+   "ArKID",
+   "Suvarna Arogya Suraksha Trust",
+   "government health centre",
+   "referral",
+   "ration card",
+   "Aadhaar"
+  ],
+  "title": {
+   "en": "Hospital care cover: Ayushman Bharat Arogya Karnataka",
+   "hi": "अस्पताल इलाज की योजना: आयुष्मान भारत आरोग्य कर्नाटक",
+   "kn": "ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆಯ ಯೋಜನೆ: ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಆರೋಗ್ಯ ಕರ್ನಾಟಕ"
+  },
+  "summary": {
+   "en": "Karnataka's health scheme, run by the Suvarna Arogya Suraksha Trust. It covers primary care and listed secondary and tertiary hospital treatment.",
+   "hi": "यह कर्नाटक सरकार की स्वास्थ्य योजना है, जिसे सुवर्ण आरोग्य सुरक्षा ट्रस्ट चलाता है। इसमें प्राथमिक इलाज और सूची में दिए गए बड़े अस्पताल वाले इलाज आते हैं।",
+   "kn": "ಇದು ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಆರೋಗ್ಯ ಯೋಜನೆ. ಇದನ್ನು ಸುವರ್ಣ ಆರೋಗ್ಯ ಸುರಕ್ಷಾ ಟ್ರಸ್ಟ್ ನಡೆಸುತ್ತದೆ. ಪ್ರಾಥಮಿಕ ಚಿಕಿತ್ಸೆ ಮತ್ತು ಪಟ್ಟಿಯಲ್ಲಿರುವ ದೊಡ್ಡ ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆಗಳು ಇದರಲ್ಲಿ ಬರುತ್ತವೆ."
+  },
+  "gives": {
+   "en": "Listed hospital treatment",
+   "hi": "सूची वाले अस्पताल इलाज",
+   "kn": "ಪಟ್ಟಿಯಲ್ಲಿರುವ ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆ"
+  },
+  "who": {
+   "en": "Meant for residents of Karnataka. The ration card decides which patient group a person is enrolled in.",
+   "hi": "कर्नाटक के निवासियों के लिए। राशन कार्ड से तय होता है कि व्यक्ति किस मरीज़ श्रेणी में जुड़ेगा।",
+   "kn": "ಕರ್ನಾಟಕದ ನಿವಾಸಿಗಳಿಗಾಗಿ. ವ್ಯಕ್ತಿ ಯಾವ ರೋಗಿ ವರ್ಗಕ್ಕೆ ಸೇರುತ್ತಾರೆ ಎಂಬುದನ್ನು ಪಡಿತರ ಚೀಟಿ ನಿರ್ಧರಿಸುತ್ತದೆ."
+  },
+  "steps": {
+   "en": [
+    "Enrol once at a government health centre or hospital with your Aadhaar card.",
+    "Collect the Arogya Karnataka card with your ArKID number.",
+    "Show this card each time you go for treatment.",
+    "Carry your Aadhaar card if you are referred to a private hospital."
+   ],
+   "hi": [
+    "एक बार अपने आधार कार्ड के साथ किसी सरकारी स्वास्थ्य केंद्र या अस्पताल में नाम दर्ज कराएँ।",
+    "अपने ArKID नंबर वाला आरोग्य कर्नाटक कार्ड लें।",
+    "हर बार इलाज के लिए जाते समय यह कार्ड दिखाएँ।",
+    "प्राइवेट अस्पताल में रेफ़र होने पर आधार कार्ड साथ ले जाएँ।"
+   ],
+   "kn": [
+    "ನಿಮ್ಮ ಆಧಾರ್ ಕಾರ್ಡ್ ಜೊತೆ ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರ ಅಥವಾ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಒಮ್ಮೆ ಹೆಸರು ನೋಂದಾಯಿಸಿ.",
+    "ನಿಮ್ಮ ArKID ಸಂಖ್ಯೆ ಇರುವ ಆರೋಗ್ಯ ಕರ್ನಾಟಕ ಕಾರ್ಡ್ ಪಡೆಯಿರಿ.",
+    "ಚಿಕಿತ್ಸೆಗೆ ಹೋದಾಗಲೆಲ್ಲಾ ಈ ಕಾರ್ಡ್ ತೋರಿಸಿ.",
+    "ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗೆ ರೆಫರ್ ಆದಾಗ ಆಧಾರ್ ಕಾರ್ಡ್ ತೆಗೆದುಕೊಂಡು ಹೋಗಿ."
+   ]
+  },
+  "carry": {
+   "en": [
+    "Aadhaar card",
+    "Ration card",
+    "Arogya Karnataka card"
+   ],
+   "hi": [
+    "आधार कार्ड",
+    "राशन कार्ड",
+    "आरोग्य कर्नाटक कार्ड"
+   ],
+   "kn": [
+    "ಆಧಾರ್ ಕಾರ್ಡ್",
+    "ಪಡಿತರ ಚೀಟಿ",
+    "ಆರೋಗ್ಯ ಕರ್ನಾಟಕ ಕಾರ್ಡ್"
+   ]
+  },
+  "caveat": {
+   "en": "The scheme's website does not show the yearly limit. Ask the hospital desk how much is covered for your family.",
+   "hi": "योजना की वेबसाइट पर सालाना सीमा नहीं लिखी है। आपके परिवार के लिए कितना कवर है, यह अस्पताल डेस्क पर पूछें।",
+   "kn": "ಯೋಜನೆಯ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ವಾರ್ಷಿಕ ಮಿತಿ ತೋರಿಸಿಲ್ಲ. ನಿಮ್ಮ ಕುಟುಂಬಕ್ಕೆ ಎಷ್ಟು ಮೊತ್ತದವರೆಗೆ ಕವರ್ ಆಗುತ್ತದೆ ಎಂದು ಆಸ್ಪತ್ರೆಯ ಡೆಸ್ಕ್‌ನಲ್ಲಿ ಕೇಳಿ."
+  },
+  "contact": {
+   "phone": "1800 425 8330",
+   "url": "https://arogya.karnataka.gov.in/"
+  },
+  "source": {
+   "name": "Ayushman Bharat - Arogya Karnataka, Government of Karnataka",
+   "url": "https://arogya.karnataka.gov.in/Forms/Aboutus.aspx",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "ka-helpline"
+  ],
+  "translation_status": {
+   "kn": "agent_reviewed",
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "ka-helpline",
+  "stop": "call",
+  "record_type": "helpline",
+  "scheme_name": "Ayushman Bharat - Arogya Karnataka",
+  "state": "KA",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "any"
+  ],
+  "service_tags": [
+   "helpline",
+   "toll free",
+   "Arogya Karnataka",
+   "104"
+  ],
+  "title": {
+   "en": "Arogya Karnataka helpline: 1800 425 8330",
+   "hi": "आरोग्य कर्नाटक हेल्पलाइन: 1800 425 8330",
+   "kn": "ಆರೋಗ್ಯ ಕರ್ನಾಟಕ ಸಹಾಯವಾಣಿ: 1800 425 8330"
+  },
+  "summary": {
+   "en": "Help line for the Ayushman Bharat Arogya Karnataka scheme. The same contact page also lists the toll-free number 104.",
+   "hi": "आयुष्मान भारत आरोग्य कर्नाटक योजना की हेल्पलाइन। इसी संपर्क पेज पर टोल-फ़्री नंबर 104 भी दिया है।",
+   "kn": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಆರೋಗ್ಯ ಕರ್ನಾಟಕ ಯೋಜನೆಯ ಸಹಾಯವಾಣಿ. ಇದೇ ಸಂಪರ್ಕ ಪುಟದಲ್ಲಿ ಉಚಿತ ಸಂಖ್ಯೆ 104 ಕೂಡ ಇದೆ."
+  },
+  "gives": {
+   "en": "Call 1800 425 8330",
+   "hi": "1800 425 8330 पर फ़ोन करें",
+   "kn": "1800 425 8330ಗೆ ಕರೆ ಮಾಡಿ"
+  },
+  "who": {
+   "en": "Meant for anyone with a question about the Arogya Karnataka scheme.",
+   "hi": "आरोग्य कर्नाटक योजना के बारे में सवाल पूछने वाले किसी के लिए भी।",
+   "kn": "ಆರೋಗ್ಯ ಕರ್ನಾಟಕ ಯೋಜನೆ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಇರುವ ಯಾರಿಗಾದರೂ."
+  },
+  "steps": {
+   "en": [
+    "Call 1800 425 8330 for help with the scheme.",
+    "Or call the toll-free number 104."
+   ],
+   "hi": [
+    "योजना से जुड़ी मदद के लिए 1800 425 8330 पर फ़ोन करें।",
+    "या टोल-फ़्री नंबर 104 पर फ़ोन करें।"
+   ],
+   "kn": [
+    "ಯೋಜನೆ ಬಗ್ಗೆ ಸಹಾಯಕ್ಕೆ 1800 425 8330ಗೆ ಕರೆ ಮಾಡಿ.",
+    "ಅಥವಾ ಉಚಿತ ಸಂಖ್ಯೆ 104ಗೆ ಕರೆ ಮಾಡಿ."
+   ]
+  },
+  "carry": {
+   "en": [],
+   "hi": [],
+   "kn": []
+  },
+  "caveat": {
+   "en": "The contact page lists two numbers: 104 is toll free, 1800 425 8330 is the help line.",
+   "hi": "संपर्क पेज पर दो नंबर हैं: 104 टोल-फ़्री है, 1800 425 8330 हेल्पलाइन है।",
+   "kn": "ಸಂಪರ್ಕ ಪುಟದಲ್ಲಿ ಎರಡು ಸಂಖ್ಯೆಗಳಿವೆ: 104 ಉಚಿತ ಸಂಖ್ಯೆ, 1800 425 8330 ಸಹಾಯವಾಣಿ."
+  },
+  "contact": {
+   "phone": "1800 425 8330",
+   "url": "https://arogya.karnataka.gov.in/Forms/Contact.aspx"
+  },
+  "source": {
+   "name": "Ayushman Bharat - Arogya Karnataka, Government of Karnataka",
+   "url": "https://arogya.karnataka.gov.in/Forms/Contact.aspx",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "ka-cover"
+  ],
+  "translation_status": {
+   "kn": "agent_reviewed",
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "ts-cover",
+  "stop": "pay",
+  "record_type": "coverage",
+  "scheme_name": "Rajiv Aarogyasri",
+  "state": "TS",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "surgery",
+   "heart",
+   "cancer",
+   "kidney",
+   "child",
+   "any"
+  ],
+  "service_tags": [
+   "cashless treatment",
+   "network hospital",
+   "Aarogya Mithra help desk",
+   "Food Security card",
+   "Aarogyasri",
+   "PM-JAY"
+  ],
+  "title": {
+   "en": "Cashless hospital care for poor families: Rajiv Aarogyasri",
+   "hi": "गरीब परिवारों के लिए कैशलेस अस्पताल इलाज: राजीव आरोग्यश्री",
+   "te": "పేద కుటుంబాలకు క్యాష్‌లెస్ ఆసుపత్రి వైద్యం: రాజీవ్ ఆరోగ్యశ్రీ"
+  },
+  "summary": {
+   "en": "Telangana's health scheme for families below the poverty line. It covers 1,672 listed treatments, such as heart, cancer and kidney care, cashless at the hospital.",
+   "hi": "यह गरीबी रेखा से नीचे के परिवारों के लिए तेलंगाना की स्वास्थ्य योजना है। इसमें दिल, कैंसर और किडनी जैसे 1,672 सूची वाले इलाज आते हैं, और अस्पताल में कैशलेस इलाज होता है।",
+   "te": "ఇది దారిద్ర్య రేఖకు దిగువన ఉన్న కుటుంబాల కోసం తెలంగాణ ఆరోగ్య పథకం. గుండె, క్యాన్సర్, కిడ్నీ లాంటి 1,672 జాబితాలోని చికిత్సలు ఇందులో వస్తాయి. ఇవి ఆసుపత్రిలో క్యాష్‌లెస్‌గా జరుగుతాయి."
+  },
+  "gives": {
+   "en": "Up to ₹10 lakh a year per family",
+   "hi": "प्रति परिवार साल में ₹10 लाख तक",
+   "te": "ఒక్కో కుటుంబానికి ఏడాదికి ₹10 లక్షల వరకు"
+  },
+  "who": {
+   "en": "Meant for families below the poverty line who are listed on a Food Security card.",
+   "hi": "गरीबी रेखा से नीचे के उन परिवारों के लिए जिनके नाम फ़ूड सिक्योरिटी कार्ड में दर्ज हैं।",
+   "te": "ఫుడ్ సెక్యూరిటీ కార్డులో పేర్లు ఉన్న, దారిద్ర్య రేఖకు దిగువన ఉన్న కుటుంబాల కోసం."
+  },
+  "steps": {
+   "en": [
+    "Go to a network hospital or a government health centre.",
+    "Meet the Aarogya Mithra at the help desk.",
+    "Call 104 for information."
+   ],
+   "hi": [
+    "किसी नेटवर्क अस्पताल या सरकारी स्वास्थ्य केंद्र पर जाएँ।",
+    "हेल्प डेस्क पर आरोग्य मित्र से मिलें।",
+    "जानकारी के लिए 104 पर फ़ोन करें।"
+   ],
+   "te": [
+    "నెట్‌వర్క్ ఆసుపత్రికి లేదా ప్రభుత్వ ఆరోగ్య కేంద్రానికి వెళ్ళండి.",
+    "హెల్ప్ డెస్క్‌లో ఆరోగ్య మిత్రను కలవండి.",
+    "సమాచారం కోసం 104కి ఫోన్ చేయండి."
+   ]
+  },
+  "carry": {
+   "en": [
+    "Food Security card"
+   ],
+   "hi": [
+    "फ़ूड सिक्योरिटी कार्ड"
+   ],
+   "te": [
+    "ఫుడ్ సెక్యూరిటీ కార్డు"
+   ]
+  },
+  "caveat": {
+   "en": "Only listed treatments are covered. Ask the Aarogya Mithra if your treatment is on the list.",
+   "hi": "सिर्फ़ सूची वाले इलाज ही आते हैं। आरोग्य मित्र से पूछें कि आपका इलाज सूची में है या नहीं।",
+   "te": "జాబితాలో ఉన్న చికిత్సలు మాత్రమే వస్తాయి. మీ చికిత్స జాబితాలో ఉందో లేదో ఆరోగ్య మిత్రను అడగండి."
+  },
+  "contact": {
+   "phone": "104",
+   "url": "https://rajivaarogyasri.telangana.gov.in/ASRI2.0/"
+  },
+  "source": {
+   "name": "Rajiv Aarogyasri Health Care Trust, Government of Telangana",
+   "url": "https://rajivaarogyasri.telangana.gov.in/ASRI2.0/portal/aarogyasri-scheme.html",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "ts-helpline",
+   "ts-hospitals"
+  ],
+  "translation_status": {
+   "te": "agent_reviewed",
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "ts-helpline",
+  "stop": "call",
+  "record_type": "helpline",
+  "scheme_name": "Rajiv Aarogyasri",
+  "state": "TS",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "any"
+  ],
+  "service_tags": [
+   "call centre",
+   "helpline",
+   "Aarogyasri",
+   "104"
+  ],
+  "title": {
+   "en": "Rajiv Aarogyasri call centre: 104",
+   "hi": "राजीव आरोग्यश्री कॉल सेंटर: 104",
+   "te": "రాజీవ్ ఆరోగ్యశ్రీ కాల్ సెంటర్: 104"
+  },
+  "summary": {
+   "en": "Call centre of the Rajiv Aarogyasri Health Care Trust, Government of Telangana.",
+   "hi": "तेलंगाना सरकार के राजीव आरोग्यश्री हेल्थ केयर ट्रस्ट का कॉल सेंटर।",
+   "te": "తెలంగాణ ప్రభుత్వ రాజీవ్ ఆరోగ్యశ్రీ హెల్త్ కేర్ ట్రస్ట్ కాల్ సెంటర్."
+  },
+  "gives": {
+   "en": "Call 104",
+   "hi": "104 पर फ़ोन करें",
+   "te": "104కి ఫోన్ చేయండి"
+  },
+  "who": {
+   "en": "Meant for anyone with a question about Rajiv Aarogyasri.",
+   "hi": "राजीव आरोग्यश्री के बारे में सवाल पूछने वाले किसी के लिए भी।",
+   "te": "రాజీవ్ ఆరోగ్యశ్రీ గురించి ప్రశ్న ఉన్న ఎవరికైనా."
+  },
+  "steps": {
+   "en": [
+    "Call 104 and ask about Rajiv Aarogyasri.",
+    "For a complaint, use the Grievance link on the trust's website."
+   ],
+   "hi": [
+    "104 पर फ़ोन करें और राजीव आरोग्यश्री के बारे में पूछें।",
+    "शिकायत के लिए ट्रस्ट की वेबसाइट पर Grievance लिंक इस्तेमाल करें।"
+   ],
+   "te": [
+    "104కి ఫోన్ చేసి రాజీవ్ ఆరోగ్యశ్రీ గురించి అడగండి.",
+    "ఫిర్యాదు కోసం ట్రస్ట్ వెబ్‌సైట్‌లోని Grievance లింక్ వాడండి."
+   ]
+  },
+  "carry": {
+   "en": [],
+   "hi": [],
+   "te": []
+  },
+  "caveat": {
+   "en": "The trust's head office number, 040-23547107, is on its Contact Us page.",
+   "hi": "ट्रस्ट के मुख्य दफ़्तर का नंबर 040-23547107 उसके Contact Us पेज पर है।",
+   "te": "ట్రస్ట్ హెడ్ ఆఫీస్ నంబర్ 040-23547107 దాని Contact Us పేజీలో ఉంది."
+  },
+  "contact": {
+   "phone": "104",
+   "url": "https://rajivaarogyasri.telangana.gov.in/ASRI2.0/"
+  },
+  "source": {
+   "name": "Rajiv Aarogyasri Health Care Trust, Government of Telangana",
+   "url": "https://rajivaarogyasri.telangana.gov.in/ASRI2.0/",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "ts-cover",
+   "ts-hospitals"
+  ],
+  "translation_status": {
+   "te": "agent_reviewed",
+   "hi": "agent_reviewed"
+  }
+ },
+ {
+  "id": "ts-hospitals",
+  "stop": "go",
+  "record_type": "facility",
+  "scheme_name": "Rajiv Aarogyasri",
+  "state": "TS",
+  "districts": [
+   "all"
+  ],
+  "needs": [
+   "any"
+  ],
+  "service_tags": [
+   "network hospital",
+   "hospital list",
+   "government hospital",
+   "private hospital",
+   "search by locality"
+  ],
+  "title": {
+   "en": "Find a Rajiv Aarogyasri hospital",
+   "hi": "राजीव आरोग्यश्री अस्पताल खोजें",
+   "te": "రాజీవ్ ఆరోగ్యశ్రీ ఆసుపత్రిని వెతకండి"
+  },
+  "summary": {
+   "en": "The trust's website lists government and private hospitals in the scheme. You can also search by locality.",
+   "hi": "ट्रस्ट की वेबसाइट पर योजना वाले सरकारी और प्राइवेट अस्पतालों की सूची है। आप इलाके के हिसाब से भी खोज सकते हैं।",
+   "te": "ట్రస్ట్ వెబ్‌సైట్‌లో పథకంలోని ప్రభుత్వ, ప్రైవేట్ ఆసుపత్రుల జాబితా ఉంది. ప్రాంతం వారీగా కూడా వెతకవచ్చు."
+  },
+  "gives": {
+   "en": "List of network hospitals",
+   "hi": "नेटवर्क अस्पतालों की सूची",
+   "te": "నెట్‌వర్క్ ఆసుపత్రుల జాబితా"
+  },
+  "who": {
+   "en": "Meant for anyone looking for a hospital in the Rajiv Aarogyasri network.",
+   "hi": "राजीव आरोग्यश्री नेटवर्क में अस्पताल ढूँढ रहे किसी के लिए भी।",
+   "te": "రాజీవ్ ఆరోగ్యశ్రీ నెట్‌వర్క్‌లో ఆసుపత్రి కోసం చూస్తున్న ఎవరికైనా."
+  },
+  "steps": {
+   "en": [
+    "Open the trust's website.",
+    "Choose Hospitals, then Government Hospitals, Private Hospitals or Search by Locality."
+   ],
+   "hi": [
+    "ट्रस्ट की वेबसाइट खोलें।",
+    "Hospitals चुनें, फिर Government Hospitals, Private Hospitals या Search by Locality चुनें।"
+   ],
+   "te": [
+    "ట్రస్ట్ వెబ్‌సైట్ తెరవండి.",
+    "Hospitals ఎంచుకుని, తర్వాత Government Hospitals, Private Hospitals లేదా Search by Locality ఎంచుకోండి."
+   ]
+  },
+  "carry": {
+   "en": [],
+   "hi": [],
+   "te": []
+  },
+  "caveat": {
+   "en": "Some hospitals are delisted or suspended. Check that list on the same menu before you go.",
+   "hi": "कुछ अस्पताल सूची से हटाए या निलंबित किए गए हैं। जाने से पहले उसी मेन्यू में वह सूची देखें।",
+   "te": "కొన్ని ఆసుపత్రులను జాబితా నుంచి తొలగించారు లేదా సస్పెండ్ చేశారు. వెళ్ళే ముందు అదే మెనూలో ఆ జాబితా చూడండి."
+  },
+  "contact": {
+   "phone": "104",
+   "url": "https://rajivaarogyasri.telangana.gov.in/ASRI2.0/"
+  },
+  "source": {
+   "name": "Rajiv Aarogyasri Health Care Trust, Government of Telangana",
+   "url": "https://rajivaarogyasri.telangana.gov.in/ASRI2.0/",
+   "published": null,
+   "language": "en"
+  },
+  "checked_on": "2026-12-17",
+  "related_ids": [
+   "ts-cover",
+   "ts-helpline"
+  ],
+  "translation_status": {
+   "te": "agent_reviewed",
+   "hi": "agent_reviewed"
+  }
+ }
+]

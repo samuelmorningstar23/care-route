@@ -1,0 +1,7 @@
+query_id,query_text,query_language,script,expected_relevant_ids,query_scope,state,notes
+mai-1,"बाबूजीकेँ हप्तामे दू-तीन बेर डायलिसिस करबए पड़ैत छनि, घरमे एतेक पाइ नहि अछि, की करी",mai,devanagari,in-pmndp,in,IN,"father on dialysis several times a week, family cannot pay"
+mai-2,"कनियाँक अगिला मास बच्चा हेतनि, अस्पताल, दवाइ आ गाड़ी-भाड़ाक खर्चा कोना जुटत, बड़ चिंता अछि",mai,devanagari,in-jssk;in-jsy;in-pmsma;in-pmmvy,in,IN,"wife gives birth next month, worried about hospital, medicine and vehicle costs"
+mai-3,"माएक उमेर 72 बरख छनि, डॉक्टर ऑपरेशन करबए कहलनि अछि, बूढ़ लोकक लेल कोनो हेल्थ कार्ड बनैत छैक की",mai,devanagari,in-pmjay-70plus;in-pmjay,in,IN,"mother aged 72 needs an operation, asks about a health card for old people"
+mai-4,"भाइकेँ टीबी धऽ लेलकनि, दवाइ आ खाए-पीबाक लेल कतहुसँ मदति भेटि सकैत छैक की",mai,devanagari,in-tb-treatment;in-tb-nutrition;in-tb-helpline,in,IN,"brother has TB, needs medicine and help with food"
+mai-5,"बाबाकेँ आँखिसँ धुँधला-धुँधला देखाइत छनि, किछु साफ नहि सुझैत छनि, बिना पाइक ऑपरेशन कतए होइत छैक",mai,devanagari,in-cataract,in,IN,"grandfather's eyes gone cloudy, asks where the operation is free; cataract not named"
+mai-6,"बाढ़िमे सभटा धान दहा गेल, फसल बीमाक पाइ कोना भेटत",mai,devanagari,,out,IN,"crop insurance after flood, out of scope"

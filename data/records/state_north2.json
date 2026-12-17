@@ -1,0 +1,821 @@
+[
+  {
+    "id": "pb-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Mukh Mantri Sehat Yojana",
+    "state": "PB",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "empanelled hospital",
+      "Sehat card",
+      "CSC enrolment",
+      "MMSY",
+      "free hospital care"
+    ],
+    "title": {
+      "en": "Hospital cover for Punjab families: Mukh Mantri Sehat Yojana",
+      "hi": "पंजाब के परिवारों के लिए अस्पताल इलाज का कवर: मुख्यमंत्री सेहत योजना",
+      "pa": "ਪੰਜਾਬ ਦੇ ਪਰਿਵਾਰਾਂ ਲਈ ਹਸਪਤਾਲ ਇਲਾਜ ਕਵਰ: ਮੁੱਖ ਮੰਤਰੀ ਸਿਹਤ ਯੋਜਨਾ"
+    },
+    "summary": {
+      "en": "Punjab government scheme that gives cashless treatment in empanelled government and private hospitals in Punjab. It pays for the hospital stay and costs before and after admission.",
+      "hi": "यह पंजाब सरकार की योजना है। पंजाब के सूचीबद्ध सरकारी और निजी अस्पतालों में कैशलेस इलाज मिलता है। अस्पताल में भर्ती का खर्च और भर्ती से पहले और बाद का खर्च इसमें आता है।",
+      "pa": "ਇਹ ਪੰਜਾਬ ਸਰਕਾਰ ਦੀ ਯੋਜਨਾ ਹੈ। ਪੰਜਾਬ ਦੇ ਸੂਚੀਬੱਧ ਸਰਕਾਰੀ ਅਤੇ ਨਿੱਜੀ ਹਸਪਤਾਲਾਂ ਵਿੱਚ ਨਕਦ ਰਹਿਤ ਇਲਾਜ ਮਿਲਦਾ ਹੈ। ਹਸਪਤਾਲ ਦਾਖ਼ਲੇ ਦਾ ਖਰਚਾ ਅਤੇ ਦਾਖ਼ਲੇ ਤੋਂ ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਦਾ ਖਰਚਾ ਇਸ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+    },
+    "gives": {
+      "en": "Up to ₹10 lakh a year per family",
+      "hi": "हर परिवार को साल में ₹10 लाख तक",
+      "pa": "ਹਰ ਪਰਿਵਾਰ ਨੂੰ ਸਾਲ ਵਿੱਚ ₹10 ਲੱਖ ਤੱਕ"
+    },
+    "who": {
+      "en": "Meant for all residents of Punjab, including government employees and pensioners. The state page says there is no income limit.",
+      "hi": "पंजाब के सभी निवासियों के लिए, सरकारी कर्मचारी और पेंशनभोगी भी इसमें शामिल हैं। राज्य के पेज के अनुसार आय की कोई सीमा नहीं है।",
+      "pa": "ਪੰਜਾਬ ਦੇ ਸਾਰੇ ਵਸਨੀਕਾਂ ਲਈ, ਸਰਕਾਰੀ ਮੁਲਾਜ਼ਮ ਅਤੇ ਪੈਨਸ਼ਨਰ ਵੀ ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ। ਰਾਜ ਦੇ ਪੰਨੇ ਮੁਤਾਬਕ ਆਮਦਨ ਦੀ ਕੋਈ ਹੱਦ ਨਹੀਂ ਹੈ।"
+    },
+    "steps": {
+      "en": [
+        "Go to your nearest CSC with identity documents for all family members.",
+        "Wait for the SMS that confirms your registration.",
+        "Collect your Sehat card at the CSC in 2 to 3 weeks, or download it from the State Health Agency website.",
+        "Show your Sehat card at an empanelled government or private hospital."
+      ],
+      "hi": [
+        "परिवार के सभी सदस्यों के पहचान दस्तावेज़ लेकर नज़दीकी CSC पर जाएँ।",
+        "रजिस्ट्रेशन की पुष्टि वाले SMS का इंतज़ार करें।",
+        "2 से 3 हफ़्ते में CSC से सेहत कार्ड लें, या राज्य स्वास्थ्य एजेंसी की वेबसाइट से डाउनलोड करें।",
+        "सूचीबद्ध सरकारी या निजी अस्पताल में अपना सेहत कार्ड दिखाएँ।"
+      ],
+      "pa": [
+        "ਪਰਿਵਾਰ ਦੇ ਸਾਰੇ ਮੈਂਬਰਾਂ ਦੇ ਪਛਾਣ ਦਸਤਾਵੇਜ਼ ਲੈ ਕੇ ਨਜ਼ਦੀਕੀ CSC ਕੇਂਦਰ ’ਤੇ ਜਾਓ।",
+        "ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਦੀ ਪੁਸ਼ਟੀ ਵਾਲੇ SMS ਦੀ ਉਡੀਕ ਕਰੋ।",
+        "2 ਤੋਂ 3 ਹਫ਼ਤਿਆਂ ਵਿੱਚ CSC ਤੋਂ ਸਿਹਤ ਕਾਰਡ ਲਵੋ, ਜਾਂ ਰਾਜ ਸਿਹਤ ਏਜੰਸੀ ਦੀ ਵੈੱਬਸਾਈਟ ਤੋਂ ਡਾਊਨਲੋਡ ਕਰੋ।",
+        "ਸੂਚੀਬੱਧ ਸਰਕਾਰੀ ਜਾਂ ਨਿੱਜੀ ਹਸਪਤਾਲ ਵਿੱਚ ਆਪਣਾ ਸਿਹਤ ਕਾਰਡ ਦਿਖਾਓ।"
+      ]
+    },
+    "carry": {
+      "en": [
+        "Aadhaar card",
+        "Voter ID card"
+      ],
+      "hi": [
+        "आधार कार्ड",
+        "वोटर आईडी कार्ड"
+      ],
+      "pa": [
+        "ਆਧਾਰ ਕਾਰਡ",
+        "ਵੋਟਰ ਆਈਡੀ ਕਾਰਡ"
+      ]
+    },
+    "caveat": {
+      "en": "Cashless treatment is only at empanelled hospitals and only up to your family's yearly limit. Ask the hospital desk before admission.",
+      "hi": "कैशलेस इलाज सिर्फ़ सूचीबद्ध अस्पतालों में और परिवार की सालाना सीमा तक ही मिलता है। भर्ती से पहले अस्पताल की डेस्क पर पूछें।",
+      "pa": "ਨਕਦ ਰਹਿਤ ਇਲਾਜ ਸਿਰਫ਼ ਸੂਚੀਬੱਧ ਹਸਪਤਾਲਾਂ ਵਿੱਚ ਅਤੇ ਪਰਿਵਾਰ ਦੀ ਸਾਲਾਨਾ ਹੱਦ ਤੱਕ ਹੀ ਮਿਲਦਾ ਹੈ। ਦਾਖ਼ਲੇ ਤੋਂ ਪਹਿਲਾਂ ਹਸਪਤਾਲ ਦੀ ਡੈਸਕ ’ਤੇ ਪੁੱਛੋ।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": "https://sha.punjab.gov.in/"
+    },
+    "source": {
+      "name": "State Health Agency, Punjab",
+      "url": "https://sha.punjab.gov.in/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "pb-helpline",
+      "pb-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "pa": "agent_reviewed"
+    }
+  },
+  {
+    "id": "pb-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Mukh Mantri Sehat Yojana",
+    "state": "PB",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "helpline",
+      "104",
+      "complaints",
+      "grievance",
+      "Sehat card"
+    ],
+    "title": {
+      "en": "Punjab health scheme helpline: call 104",
+      "hi": "पंजाब स्वास्थ्य योजना हेल्पलाइन: 104 पर फ़ोन करें",
+      "pa": "ਪੰਜਾਬ ਸਿਹਤ ਯੋਜਨਾ ਹੈਲਪਲਾਈਨ: 104 ’ਤੇ ਫ਼ੋਨ ਕਰੋ"
+    },
+    "summary": {
+      "en": "The State Health Agency, Punjab lists 104 as its helpline for questions and complaints about Mukh Mantri Sehat Yojana.",
+      "hi": "पंजाब राज्य स्वास्थ्य एजेंसी ने मुख्यमंत्री सेहत योजना से जुड़े सवालों और शिकायतों के लिए 104 हेल्पलाइन दी है।",
+      "pa": "ਰਾਜ ਸਿਹਤ ਏਜੰਸੀ, ਪੰਜਾਬ ਨੇ ਮੁੱਖ ਮੰਤਰੀ ਸਿਹਤ ਯੋਜਨਾ ਬਾਰੇ ਸਵਾਲਾਂ ਅਤੇ ਸ਼ਿਕਾਇਤਾਂ ਲਈ 104 ਹੈਲਪਲਾਈਨ ਦਿੱਤੀ ਹੈ।"
+    },
+    "gives": {
+      "en": "Call 104",
+      "hi": "104 पर फ़ोन करें",
+      "pa": "104 ’ਤੇ ਫ਼ੋਨ ਕਰੋ"
+    },
+    "who": {
+      "en": "Meant for families in Punjab with questions or complaints about the scheme.",
+      "hi": "पंजाब के उन परिवारों के लिए जिनके योजना को लेकर सवाल या शिकायत हैं।",
+      "pa": "ਪੰਜਾਬ ਦੇ ਉਹਨਾਂ ਪਰਿਵਾਰਾਂ ਲਈ ਜਿਨ੍ਹਾਂ ਦੇ ਯੋਜਨਾ ਬਾਰੇ ਸਵਾਲ ਜਾਂ ਸ਼ਿਕਾਇਤ ਹੈ।"
+    },
+    "steps": {
+      "en": [
+        "Call 104.",
+        "Ask about the scheme, empanelled hospitals or a complaint."
+      ],
+      "hi": [
+        "104 पर फ़ोन करें।",
+        "योजना, सूचीबद्ध अस्पतालों या शिकायत के बारे में पूछें।"
+      ],
+      "pa": [
+        "104 ’ਤੇ ਫ਼ੋਨ ਕਰੋ।",
+        "ਯੋਜਨਾ, ਸੂਚੀਬੱਧ ਹਸਪਤਾਲਾਂ ਜਾਂ ਸ਼ਿਕਾਇਤ ਬਾਰੇ ਪੁੱਛੋ।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "pa": []
+    },
+    "caveat": {
+      "en": "",
+      "hi": "",
+      "pa": ""
+    },
+    "contact": {
+      "phone": "104",
+      "url": "https://sha.punjab.gov.in/"
+    },
+    "source": {
+      "name": "State Health Agency, Punjab",
+      "url": "https://sha.punjab.gov.in/",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "pb-cover",
+      "pb-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "pa": "agent_reviewed"
+    }
+  },
+  {
+    "id": "hr-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Ayushman Bharat PM-JAY and Chirayu Haryana",
+    "state": "HR",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "empanelled hospital",
+      "Ayushman card",
+      "Chirayu",
+      "Parivar Pehchan Patra",
+      "PM-JAY"
+    ],
+    "title": {
+      "en": "Hospital cover in Haryana: Ayushman Bharat and Chirayu",
+      "hi": "हरियाणा में अस्पताल इलाज का कवर: आयुष्मान भारत और चिरायु"
+    },
+    "summary": {
+      "en": "Haryana runs Ayushman Bharat PM-JAY together with its own Chirayu Haryana scheme. They give cashless treatment for listed hospital care in government and empanelled private hospitals.",
+      "hi": "हरियाणा आयुष्मान भारत PM-JAY के साथ अपनी चिरायु हरियाणा योजना चलाता है। इनमें सरकारी और सूचीबद्ध निजी अस्पतालों में सूची वाले इलाज कैशलेस मिलते हैं।"
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a year per family",
+      "hi": "हर परिवार को साल में ₹5 लाख तक"
+    },
+    "who": {
+      "en": "Meant for families listed under Ayushman Bharat PM-JAY, and under Chirayu Haryana for families with yearly income up to ₹1.80 lakh. Families with yearly income from ₹1.80 lakh to ₹3 lakh can join Chirayu by paying ₹1,500 a year.",
+      "hi": "आयुष्मान भारत PM-JAY की सूची वाले परिवारों के लिए, और चिरायु हरियाणा में ₹1.80 लाख तक सालाना आय वाले परिवारों के लिए। ₹1.80 लाख से ₹3 लाख तक सालाना आय वाले परिवार ₹1,500 सालाना देकर चिरायु में जुड़ सकते हैं।"
+    },
+    "steps": {
+      "en": [
+        "Ask for your Ayushman card at the Ayushman kiosk in an empanelled hospital or at a CSC.",
+        "Show the card at a government or empanelled private hospital.",
+        "Call 1800 180 2036 for questions about the scheme."
+      ],
+      "hi": [
+        "सूचीबद्ध अस्पताल के आयुष्मान कियोस्क या CSC पर अपना आयुष्मान कार्ड बनवाएँ।",
+        "सरकारी या सूचीबद्ध निजी अस्पताल में कार्ड दिखाएँ।",
+        "योजना से जुड़े सवालों के लिए 1800 180 2036 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [
+        "Parivar Pehchan Patra (family ID)",
+        "Ration card",
+        "Aadhaar card"
+      ],
+      "hi": [
+        "परिवार पहचान पत्र",
+        "राशन कार्ड",
+        "आधार कार्ड"
+      ]
+    },
+    "caveat": {
+      "en": "It does not pay for OPD visits. Costs above ₹5 lakh in a year are paid by the family.",
+      "hi": "OPD यानी बिना भर्ती वाला इलाज इसमें नहीं आता। साल में ₹5 लाख से ऊपर का खर्च परिवार को ख़ुद देना होता है।"
+    },
+    "contact": {
+      "phone": "1800 180 2036",
+      "url": "https://ayushmanbharat.haryana.gov.in/"
+    },
+    "source": {
+      "name": "Ayushman Bharat Haryana Health Protection Authority (State Health Agency, Haryana)",
+      "url": "https://ayushmanbharat.haryana.gov.in/haryana-ayushman-bharat-implementation-overview/",
+      "published": "2025-12-18",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "hr-helpline",
+      "hr-hospitals",
+      "in-pmjay"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "hr-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Ayushman Bharat PM-JAY and Chirayu Haryana",
+    "state": "HR",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "helpline",
+      "toll-free",
+      "call centre",
+      "14555",
+      "complaints"
+    ],
+    "title": {
+      "en": "Ayushman Bharat Haryana helpline: 1800 180 2036",
+      "hi": "आयुष्मान भारत हरियाणा हेल्पलाइन: 1800 180 2036"
+    },
+    "summary": {
+      "en": "Toll-free call centre of the State Health Agency, Haryana. The same page also lists the national PM-JAY call centre, 14555.",
+      "hi": "यह हरियाणा राज्य स्वास्थ्य एजेंसी का टोल-फ़्री कॉल सेंटर है। उसी पेज पर राष्ट्रीय PM-JAY कॉल सेंटर 14555 भी दिया है।"
+    },
+    "gives": {
+      "en": "Call 1800 180 2036",
+      "hi": "1800 180 2036 पर फ़ोन करें"
+    },
+    "who": {
+      "en": "Meant for families in Haryana with questions about Ayushman Bharat or Chirayu.",
+      "hi": "हरियाणा के उन परिवारों के लिए जिनके आयुष्मान भारत या चिरायु को लेकर सवाल हैं।"
+    },
+    "steps": {
+      "en": [
+        "Call 1800 180 2036, the toll-free state line.",
+        "Or call 14555, the national toll-free line."
+      ],
+      "hi": [
+        "राज्य की टोल-फ़्री लाइन 1800 180 2036 पर फ़ोन करें।",
+        "या राष्ट्रीय टोल-फ़्री लाइन 14555 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "To complain about a hospital, you can also use the online grievance portal cgrms.pmjay.gov.in.",
+      "hi": "किसी अस्पताल की शिकायत ऑनलाइन शिकायत पोर्टल cgrms.pmjay.gov.in पर भी कर सकते हैं।"
+    },
+    "contact": {
+      "phone": "1800 180 2036",
+      "url": "https://ayushmanbharat.haryana.gov.in/contact/"
+    },
+    "source": {
+      "name": "Ayushman Bharat Haryana Health Protection Authority (State Health Agency, Haryana)",
+      "url": "https://ayushmanbharat.haryana.gov.in/contact/",
+      "published": "2026-12-11",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "hr-cover",
+      "hr-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "hr-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Ayushman Bharat PM-JAY and Chirayu Haryana",
+    "state": "HR",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospitals",
+      "hospital list",
+      "district list",
+      "de-empanelled list"
+    ],
+    "title": {
+      "en": "Hospitals for Ayushman Bharat in Haryana: district lists",
+      "hi": "हरियाणा में आयुष्मान भारत वाले अस्पताल: ज़िलेवार सूची"
+    },
+    "summary": {
+      "en": "Ayushman Bharat Haryana publishes district-wise lists of empanelled hospitals as PDF files. The site also lists hospitals that were removed.",
+      "hi": "आयुष्मान भारत हरियाणा सूचीबद्ध अस्पतालों की ज़िलेवार सूची PDF फ़ाइलों में देता है। हटाए गए अस्पतालों की सूची भी वेबसाइट पर है।"
+    },
+    "gives": {
+      "en": "District hospital lists",
+      "hi": "ज़िलेवार अस्पताल सूची"
+    },
+    "who": {
+      "en": "Meant for families looking for a hospital that takes Ayushman Bharat in Haryana.",
+      "hi": "हरियाणा में आयुष्मान भारत कार्ड पर इलाज करने वाला अस्पताल ढूँढ रहे परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Open the list for your district.",
+        "Check the de-empanelled list too, since hospitals can be removed."
+      ],
+      "hi": [
+        "अपने ज़िले की सूची खोलें।",
+        "हटाए गए अस्पतालों की सूची भी देखें, क्योंकि अस्पताल हटाए जा सकते हैं।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Lists change. Ask the hospital help desk before admission.",
+      "hi": "सूची बदलती रहती है। भर्ती से पहले अस्पताल की हेल्प डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": "1800 180 2036",
+      "url": "https://ayushmanbharat.haryana.gov.in/pm-jay/"
+    },
+    "source": {
+      "name": "Ayushman Bharat Haryana Health Protection Authority (State Health Agency, Haryana)",
+      "url": "https://ayushmanbharat.haryana.gov.in/pm-jay/",
+      "published": "2026-08-03",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "hr-cover",
+      "hr-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "hp-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "Mukhya Mantri Himachal Health Care Scheme (HIMCARE)",
+    "state": "HP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "empanelled hospital",
+      "HIMCARE e-card",
+      "Lok Mitra Kendra",
+      "premium",
+      "PGIMER Chandigarh"
+    ],
+    "title": {
+      "en": "Hospital cover for Himachal families: HIMCARE",
+      "hi": "हिमाचल के परिवारों के लिए अस्पताल इलाज का कवर: हिमकेयर"
+    },
+    "summary": {
+      "en": "Himachal Pradesh scheme for families not covered by Ayushman Bharat. It gives cashless treatment in empanelled hospitals in the state, and also at PGIMER and GMCH Sector 32 in Chandigarh.",
+      "hi": "यह हिमाचल प्रदेश की योजना उन परिवारों के लिए है जो आयुष्मान भारत में नहीं हैं। राज्य के सूचीबद्ध अस्पतालों में, और चंडीगढ़ के PGIMER और GMCH सेक्टर 32 में भी कैशलेस इलाज मिलता है।"
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh a year per family",
+      "hi": "हर परिवार को साल में ₹5 लाख तक"
+    },
+    "who": {
+      "en": "Meant for Himachal families not covered by Ayushman Bharat, except government servants, pensioners and their families. BPL families, registered street vendors, MNREGA workers with 50 days of work and children in orphanages pay no premium. Others pay ₹365 or ₹1,000 a year, by category.",
+      "hi": "आयुष्मान भारत में शामिल न होने वाले हिमाचल के परिवारों के लिए। सरकारी कर्मचारी, पेंशनभोगी और उनके परिवार इसमें नहीं आते। BPL परिवार, पंजीकृत रेहड़ी-पटरी वाले, 50 दिन काम वाले मनरेगा मज़दूर और अनाथालय के बच्चे कोई प्रीमियम नहीं देते। बाकी परिवार श्रेणी के हिसाब से ₹365 या ₹1,000 सालाना देते हैं।"
+    },
+    "steps": {
+      "en": [
+        "Apply online at hpsbys.in, or at a Lok Mitra Kendra or Common Service Centre.",
+        "Upload the document for your category and pay the premium, if any.",
+        "Show your HIMCARE e-card at an empanelled hospital."
+      ],
+      "hi": [
+        "hpsbys.in पर ऑनलाइन, या लोक मित्र केंद्र या कॉमन सर्विस सेंटर पर आवेदन करें।",
+        "अपनी श्रेणी का दस्तावेज़ अपलोड करें और प्रीमियम हो तो भरें।",
+        "सूचीबद्ध अस्पताल में अपना हिमकेयर ई-कार्ड दिखाएँ।"
+      ]
+    },
+    "carry": {
+      "en": [
+        "BPL certificate attested by the Panchayat Secretary",
+        "MNREGA job card",
+        "Medical disability certificate",
+        "Certificate from your department, for contract, daily wage, part-time or outsourced workers"
+      ],
+      "hi": [
+        "पंचायत सचिव से सत्यापित BPL प्रमाण पत्र",
+        "मनरेगा जॉब कार्ड",
+        "मेडिकल विकलांगता प्रमाण पत्र",
+        "अनुबंध, दिहाड़ी, पार्ट-टाइम या आउटसोर्स कर्मचारियों के लिए अपने विभाग का प्रमाण पत्र"
+      ]
+    },
+    "caveat": {
+      "en": "The Lok Mitra Kendra or CSC charges ₹50 per family for the e-card. The premium is not refunded if you apply in the wrong category.",
+      "hi": "लोक मित्र केंद्र या CSC ई-कार्ड के लिए हर परिवार से ₹50 लेता है। गलत श्रेणी में आवेदन करने पर प्रीमियम वापस नहीं मिलता।"
+    },
+    "contact": {
+      "phone": "18002021311",
+      "url": "https://www.hpsbys.in/content/mmmn"
+    },
+    "source": {
+      "name": "Himachal Pradesh Swasthya Bima Yojna Society (State Health Agency)",
+      "url": "https://www.hpsbys.in/content/mmmn",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "hp-helpline",
+      "hp-hospitals",
+      "in-pmjay"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "hp-helpline",
+    "stop": "call",
+    "record_type": "helpline",
+    "scheme_name": "Mukhya Mantri Himachal Health Care Scheme (HIMCARE)",
+    "state": "HP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "helpline",
+      "toll-free",
+      "HIMCARE",
+      "PM-JAY",
+      "card approval"
+    ],
+    "title": {
+      "en": "HIMCARE and Ayushman Bharat helpline: 18002021311",
+      "hi": "हिमकेयर और आयुष्मान भारत हेल्पलाइन: 18002021311"
+    },
+    "summary": {
+      "en": "Toll-free helpdesk of the Himachal Pradesh Swasthya Bima Yojna Society for PM-JAY and HIMCARE.",
+      "hi": "हिमाचल प्रदेश स्वास्थ्य बीमा योजना सोसाइटी का PM-JAY और हिमकेयर के लिए टोल-फ़्री हेल्पडेस्क।"
+    },
+    "gives": {
+      "en": "Call 18002021311",
+      "hi": "18002021311 पर फ़ोन करें"
+    },
+    "who": {
+      "en": "Meant for families in Himachal Pradesh with questions about HIMCARE or Ayushman Bharat.",
+      "hi": "हिमाचल प्रदेश के उन परिवारों के लिए जिनके हिमकेयर या आयुष्मान भारत को लेकर सवाल हैं।"
+    },
+    "steps": {
+      "en": [
+        "Call 18002021311 for scheme questions.",
+        "For card approval questions, call 7018606884 or 7008605212."
+      ],
+      "hi": [
+        "योजना के सवालों के लिए 18002021311 पर फ़ोन करें।",
+        "कार्ड की मंज़ूरी के सवालों के लिए 7018606884 या 7008605212 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Only 18002021311 is marked toll-free on the page.",
+      "hi": "पेज पर सिर्फ़ 18002021311 को टोल-फ़्री लिखा गया है।"
+    },
+    "contact": {
+      "phone": "18002021311",
+      "url": "https://hpsbys.in/"
+    },
+    "source": {
+      "name": "Himachal Pradesh Swasthya Bima Yojna Society (State Health Agency)",
+      "url": "https://www.hpsbys.in/content/mmmn",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "hp-cover",
+      "hp-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "hp-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Mukhya Mantri Himachal Health Care Scheme (HIMCARE)",
+    "state": "HP",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospitals",
+      "hospital list",
+      "district",
+      "specialty codes",
+      "public and private"
+    ],
+    "title": {
+      "en": "Hospitals that take HIMCARE: official list",
+      "hi": "हिमकेयर वाले अस्पताल: आधिकारिक सूची"
+    },
+    "summary": {
+      "en": "The society's website lists HIMCARE hospitals by district, with hospital type and specialty codes. A separate list covers Ayushman Bharat hospitals.",
+      "hi": "सोसाइटी की वेबसाइट पर हिमकेयर अस्पतालों की ज़िलेवार सूची है, अस्पताल के प्रकार और स्पेशियलिटी कोड के साथ। आयुष्मान भारत अस्पतालों की अलग सूची है।"
+    },
+    "gives": {
+      "en": "Hospital list by district",
+      "hi": "ज़िलेवार अस्पताल सूची"
+    },
+    "who": {
+      "en": "Meant for families looking for a hospital that gives cashless treatment under HIMCARE.",
+      "hi": "हिमकेयर के तहत कैशलेस इलाज देने वाला अस्पताल ढूँढ रहे परिवारों के लिए।"
+    },
+    "steps": {
+      "en": [
+        "Find your district in the list.",
+        "Call 18002021311 to ask about hospitals near you."
+      ],
+      "hi": [
+        "सूची में अपना ज़िला ढूँढें।",
+        "अपने पास के अस्पतालों के बारे में पूछने के लिए 18002021311 पर फ़ोन करें।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": []
+    },
+    "caveat": {
+      "en": "Hospitals join and leave the list. Ask the hospital help desk before admission.",
+      "hi": "अस्पताल सूची में जुड़ते और हटते रहते हैं। भर्ती से पहले अस्पताल की हेल्प डेस्क पर पूछें।"
+    },
+    "contact": {
+      "phone": "18002021311",
+      "url": "https://hpsbys.in/content/iuu"
+    },
+    "source": {
+      "name": "Himachal Pradesh Swasthya Bima Yojna Society (State Health Agency)",
+      "url": "https://hpsbys.in/content/iuu",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "hp-cover",
+      "hp-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed"
+    }
+  },
+  {
+    "id": "pb-hospitals",
+    "stop": "go",
+    "record_type": "facility",
+    "scheme_name": "Mukh Mantri Sehat Yojana",
+    "state": "PB",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "any"
+    ],
+    "service_tags": [
+      "empanelled hospitals",
+      "hospital list",
+      "MMSY",
+      "government and private hospitals"
+    ],
+    "title": {
+      "en": "Hospitals that take Mukh Mantri Sehat Yojana: official list",
+      "hi": "मुख्यमंत्री सेहत योजना वाले अस्पताल: आधिकारिक सूची",
+      "pa": "ਮੁੱਖ ਮੰਤਰੀ ਸਿਹਤ ਯੋਜਨਾ ਵਾਲੇ ਹਸਪਤਾਲ: ਅਧਿਕਾਰਤ ਸੂਚੀ"
+    },
+    "summary": {
+      "en": "The State Health Agency, Punjab publishes the list of hospitals empanelled under Mukh Mantri Sehat Yojana as a PDF. The agency says more than 900 hospitals are empanelled.",
+      "hi": "पंजाब राज्य स्वास्थ्य एजेंसी मुख्यमंत्री सेहत योजना में सूचीबद्ध अस्पतालों की सूची PDF में देती है। एजेंसी के अनुसार 900 से ज़्यादा अस्पताल सूचीबद्ध हैं।",
+      "pa": "ਰਾਜ ਸਿਹਤ ਏਜੰਸੀ, ਪੰਜਾਬ ਮੁੱਖ ਮੰਤਰੀ ਸਿਹਤ ਯੋਜਨਾ ਵਿੱਚ ਸੂਚੀਬੱਧ ਹਸਪਤਾਲਾਂ ਦੀ ਸੂਚੀ PDF ਵਿੱਚ ਦਿੰਦੀ ਹੈ। ਏਜੰਸੀ ਮੁਤਾਬਕ 900 ਤੋਂ ਵੱਧ ਹਸਪਤਾਲ ਸੂਚੀਬੱਧ ਹਨ।"
+    },
+    "gives": {
+      "en": "Empanelled hospital list",
+      "hi": "सूचीबद्ध अस्पतालों की सूची",
+      "pa": "ਸੂਚੀਬੱਧ ਹਸਪਤਾਲਾਂ ਦੀ ਸੂਚੀ"
+    },
+    "who": {
+      "en": "Meant for families looking for a hospital that gives cashless treatment under Mukh Mantri Sehat Yojana.",
+      "hi": "मुख्यमंत्री सेहत योजना के तहत कैशलेस इलाज देने वाला अस्पताल ढूँढ रहे परिवारों के लिए।",
+      "pa": "ਮੁੱਖ ਮੰਤਰੀ ਸਿਹਤ ਯੋਜਨਾ ਹੇਠ ਨਕਦ ਰਹਿਤ ਇਲਾਜ ਦੇਣ ਵਾਲਾ ਹਸਪਤਾਲ ਲੱਭ ਰਹੇ ਪਰਿਵਾਰਾਂ ਲਈ।"
+    },
+    "steps": {
+      "en": [
+        "Open the hospital list and find a hospital near you.",
+        "Call 104 to ask about empanelled hospitals."
+      ],
+      "hi": [
+        "अस्पतालों की सूची खोलें और अपने पास का अस्पताल ढूँढें।",
+        "सूचीबद्ध अस्पतालों के बारे में पूछने के लिए 104 पर फ़ोन करें।"
+      ],
+      "pa": [
+        "ਹਸਪਤਾਲਾਂ ਦੀ ਸੂਚੀ ਖੋਲ੍ਹੋ ਅਤੇ ਆਪਣੇ ਨੇੜੇ ਦਾ ਹਸਪਤਾਲ ਲੱਭੋ।",
+        "ਸੂਚੀਬੱਧ ਹਸਪਤਾਲਾਂ ਬਾਰੇ ਪੁੱਛਣ ਲਈ 104 ’ਤੇ ਫ਼ੋਨ ਕਰੋ।"
+      ]
+    },
+    "carry": {
+      "en": [],
+      "hi": [],
+      "pa": []
+    },
+    "caveat": {
+      "en": "Hospitals join and leave the list. Ask the hospital help desk before admission.",
+      "hi": "अस्पताल सूची में जुड़ते और हटते रहते हैं। भर्ती से पहले अस्पताल की हेल्प डेस्क पर पूछें।",
+      "pa": "ਹਸਪਤਾਲ ਸੂਚੀ ਵਿੱਚ ਜੁੜਦੇ ਅਤੇ ਹਟਦੇ ਰਹਿੰਦੇ ਹਨ। ਦਾਖ਼ਲੇ ਤੋਂ ਪਹਿਲਾਂ ਹਸਪਤਾਲ ਦੀ ਹੈਲਪ ਡੈਸਕ ’ਤੇ ਪੁੱਛੋ।"
+    },
+    "contact": {
+      "phone": "104",
+      "url": "https://sha.punjab.gov.in/shapunjab/empanelled-hospitals"
+    },
+    "source": {
+      "name": "State Health Agency, Punjab",
+      "url": "https://sha.punjab.gov.in/shapunjab/empanelled-hospitals",
+      "published": null,
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "pb-cover",
+      "pb-helpline"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "pa": "agent_reviewed"
+    }
+  },
+  {
+    "id": "jk-cover",
+    "stop": "pay",
+    "record_type": "coverage",
+    "scheme_name": "AB-PMJAY SEHAT",
+    "state": "JK",
+    "districts": [
+      "all"
+    ],
+    "needs": [
+      "surgery",
+      "any"
+    ],
+    "service_tags": [
+      "cashless treatment",
+      "golden card",
+      "SEHAT",
+      "PM-JAY",
+      "all residents",
+      "CSC"
+    ],
+    "title": {
+      "en": "Hospital cover for all J&K residents: AB-PMJAY SEHAT",
+      "hi": "जम्मू-कश्मीर के सभी निवासियों के लिए अस्पताल इलाज का कवर: AB-PMJAY सेहत",
+      "ur": "جموں و کشمیر کے تمام باشندوں کے لیے ہسپتال علاج کا کور: AB-PMJAY صحت"
+    },
+    "summary": {
+      "en": "Jammu and Kashmir's extension of Ayushman Bharat PM-JAY. It gives free health insurance cover to all residents of the union territory, for treatment at hospitals registered under the scheme.",
+      "hi": "यह जम्मू-कश्मीर में आयुष्मान भारत PM-JAY का विस्तार है। केंद्र शासित प्रदेश के सभी निवासियों को योजना में रजिस्टर्ड अस्पतालों में इलाज के लिए मुफ़्त स्वास्थ्य बीमा कवर मिलता है।",
+      "ur": "یہ جموں و کشمیر میں آیوشمان بھارت PM-JAY کی توسیع ہے۔ یونین ٹیریٹری کے تمام باشندوں کو اسکیم میں رجسٹرڈ ہسپتالوں میں علاج کے لیے مفت ہیلتھ انشورنس کور ملتا ہے۔"
+    },
+    "gives": {
+      "en": "Up to ₹5 lakh per family",
+      "hi": "हर परिवार को ₹5 लाख तक",
+      "ur": "ہر خاندان کو ₹5 لاکھ تک"
+    },
+    "who": {
+      "en": "Meant for all residents of Jammu and Kashmir. The cover is shared by the whole family.",
+      "hi": "जम्मू-कश्मीर के सभी निवासियों के लिए। यह कवर पूरे परिवार के लिए मिलकर होता है।",
+      "ur": "جموں و کشمیر کے تمام باشندوں کے لیے۔ یہ کور پورے خاندان کے لیے مل کر ہوتا ہے۔"
+    },
+    "steps": {
+      "en": [
+        "Go to a hospital registered under SEHAT, or to a CSC, to apply.",
+        "Take your Aadhaar card and ration card with you."
+      ],
+      "hi": [
+        "आवेदन के लिए सेहत योजना में रजिस्टर्ड अस्पताल या CSC पर जाएँ।",
+        "अपना आधार कार्ड और राशन कार्ड साथ ले जाएँ।"
+      ],
+      "ur": [
+        "درخواست کے لیے صحت اسکیم میں رجسٹرڈ ہسپتال یا CSC پر جائیں۔",
+        "اپنا آدھار کارڈ اور راشن کارڈ ساتھ لے جائیں۔"
+      ]
+    },
+    "carry": {
+      "en": [
+        "Aadhaar card",
+        "Ration card"
+      ],
+      "hi": [
+        "आधार कार्ड",
+        "राशन कार्ड"
+      ],
+      "ur": [
+        "آدھار کارڈ",
+        "راشن کارڈ"
+      ]
+    },
+    "caveat": {
+      "en": "Free treatment is only at hospitals registered under the scheme. Ask the hospital help desk before admission.",
+      "hi": "मुफ़्त इलाज सिर्फ़ योजना में रजिस्टर्ड अस्पतालों में मिलता है। भर्ती से पहले अस्पताल की हेल्प डेस्क पर पूछें।",
+      "ur": "مفت علاج صرف اسکیم میں رجسٹرڈ ہسپتالوں میں ملتا ہے۔ داخلے سے پہلے ہسپتال کے ہیلپ ڈیسک پر پوچھیں۔"
+    },
+    "contact": {
+      "phone": null,
+      "url": "https://shopian.nic.in/?p=24296"
+    },
+    "source": {
+      "name": "District Shopian, Government of Jammu and Kashmir (NIC district site)",
+      "url": "https://shopian.nic.in/?p=24296",
+      "published": "2021-03-29",
+      "language": "en"
+    },
+    "checked_on": "2026-12-17",
+    "related_ids": [
+      "in-pmjay",
+      "in-pmjay-helpline",
+      "in-pmjay-hospitals"
+    ],
+    "translation_status": {
+      "hi": "agent_reviewed",
+      "ur": "agent_reviewed"
+    }
+  }
+]
